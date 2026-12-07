@@ -1,0 +1,4 @@
+node_modules/
+.privacy-terms.local
+*.local
+.DS_Store

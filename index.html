@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Monitor público e informativo de reformas y obligaciones regulatorias con impacto en 2027 en México. No es asesoría legal, fiscal ni financiera.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Monitor Regulatorio México 2027</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#vista">Ir al contenido</a>
+<header class="cab">
+  <div class="cab-in">
+    <div class="marca">
+      <svg class="sello" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="6" width="34" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M3 14h34M11 3v7M29 3v7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M12 25l5 5 11-11" fill="none" stroke="var(--acento)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h1>Monitor Regulatorio México 2027</h1>
+        <p class="autor-top">Creado por <strong>Héctor I. Hernández C.</strong> · Contador Público y Auditor</p>
+        <p class="corte">Fecha de corte: <span id="corte">—</span> · Herramienta informativa; no es asesoría legal, fiscal ni financiera.</p>
+      </div>
+    </div>
+    <button id="tema" class="btn fantasma" type="button">Tema oscuro</button>
+  </div>
+  <nav class="menu" aria-label="Módulos"><ul id="menu"></ul></nav>
+</header>
+<main id="vista" tabindex="-1">
+  <p class="cargando">Cargando datos…</p>
+</main>
+<dialog id="ficha" aria-labelledby="ficha-titulo">
+  <div class="ficha-cab"><h2 id="ficha-titulo">Ficha</h2><button class="btn sec cerrar" type="button">Cerrar ficha</button></div>
+  <div class="ficha-cuerpo"></div>
+</dialog>
+<footer class="pie">
+  <div class="firma">
+    <div class="firma-datos">
+      <p class="firma-nombre"><strong>Héctor I. Hernández</strong> <span class="firma-sep">|</span> Contador Público y Auditor</p>
+      <p class="firma-prop">Cumplimiento fiscal y contable en México, potenciado con inteligencia artificial.</p>
+      <p class="firma-exp">~20 años de experiencia en áreas fiscal, contable, financiera, auditoría y legal-corporativa.</p>
+    </div>
+    <a class="btn linkedin" href="https://www.linkedin.com/in/ivanhernandezcerda/" rel="noopener noreferrer" target="_blank">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      Contactar en LinkedIn
+    </a>
+  </div>
+  <p class="legal">Herramienta de carácter informativo; no sustituye la asesoría profesional ni la consulta de las disposiciones fiscales vigentes. © 2026 Héctor I. Hernández. Todos los derechos reservados. Prohibida su reproducción total o parcial; para licencias o versiones personalizadas, contacta al autor en LinkedIn.</p>
+  <p class="legal">Información general basada en fuentes oficiales identificadas en cada ficha. Puede contener omisiones; verifica el texto oficial antes de tomar decisiones. Los perfiles son genéricos y no implican cumplimiento ni incumplimiento de ninguna persona o empresa.</p>
+  <p class="legal recordar"><label class="chk" for="recordar-global"><input type="checkbox" id="recordar-global"> Recordar mis datos en este navegador (perfiles, supuestos, checklist y valores de simuladores)</label></p>
+  <p class="legal">Versión 0.5.2 · Sin analítica ni cookies. Sin activar "Recordar", tus datos solo viven mientras la página está abierta; la preferencia de tema claro u oscuro se guarda aparte. <button id="borrar-local" class="enlace" type="button">Borrar todo lo guardado en este navegador</button></p>
+</footer>
+<div id="aviso-vivo" class="sr" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

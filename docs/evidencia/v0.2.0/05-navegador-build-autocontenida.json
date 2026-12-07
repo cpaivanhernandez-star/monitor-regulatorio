@@ -1,0 +1,195 @@
+{
+ "base": "http://localhost:8000/dist/monitor-regulatorio-2027.html",
+ "console": [],
+ "csp": [],
+ "rutas": {
+  "light:inicio": {
+   "h2": "El próximo plazo verificado vence el 14 dic 2026",
+   "desborda": false
+  },
+  "light:fiscal": {
+   "h2": "Biblioteca fiscal",
+   "desborda": false
+  },
+  "light:seguridad-social": {
+   "h2": "Seguridad social",
+   "desborda": false
+  },
+  "light:laboral": {
+   "h2": "Laboral y nómina",
+   "desborda": false
+  },
+  "light:financiero": {
+   "h2": "Sector financiero",
+   "desborda": false
+  },
+  "light:pagos": {
+   "h2": "Medios de pago",
+   "desborda": false
+  },
+  "light:cumplimiento": {
+   "h2": "Cumplimiento",
+   "desborda": false
+  },
+  "light:contabilidad": {
+   "h2": "Contabilidad",
+   "desborda": false
+  },
+  "light:calendario": {
+   "h2": "Calendario de plazos",
+   "desborda": false
+  },
+  "light:riesgos": {
+   "h2": "Índice de exposición regulatoria",
+   "desborda": false
+  },
+  "light:comparativo": {
+   "h2": "Comparativo 2026 vs 2027",
+   "desborda": false
+  },
+  "light:simuladores": {
+   "h2": "Simuladores",
+   "desborda": false
+  },
+  "light:checklist": {
+   "h2": "Checklist de cumplimiento",
+   "desborda": false
+  },
+  "light:fuentes": {
+   "h2": "Biblioteca jurídica: fuentes y parámetros",
+   "desborda": false
+  },
+  "light:historial": {
+   "h2": "Historial de cambios",
+   "desborda": false
+  },
+  "dark:inicio": {
+   "h2": "El próximo plazo verificado vence el 14 dic 2026",
+   "desborda": false
+  },
+  "dark:fiscal": {
+   "h2": "Biblioteca fiscal",
+   "desborda": false
+  },
+  "dark:seguridad-social": {
+   "h2": "Seguridad social",
+   "desborda": false
+  },
+  "dark:laboral": {
+   "h2": "Laboral y nómina",
+   "desborda": false
+  },
+  "dark:financiero": {
+   "h2": "Sector financiero",
+   "desborda": false
+  },
+  "dark:pagos": {
+   "h2": "Medios de pago",
+   "desborda": false
+  },
+  "dark:cumplimiento": {
+   "h2": "Cumplimiento",
+   "desborda": false
+  },
+  "dark:contabilidad": {
+   "h2": "Contabilidad",
+   "desborda": false
+  },
+  "dark:calendario": {
+   "h2": "Calendario de plazos",
+   "desborda": false
+  },
+  "dark:riesgos": {
+   "h2": "Índice de exposición regulatoria",
+   "desborda": false
+  },
+  "dark:comparativo": {
+   "h2": "Comparativo 2026 vs 2027",
+   "desborda": false
+  },
+  "dark:simuladores": {
+   "h2": "Simuladores",
+   "desborda": false
+  },
+  "dark:checklist": {
+   "h2": "Checklist de cumplimiento",
+   "desborda": false
+  },
+  "dark:fuentes": {
+   "h2": "Biblioteca jurídica: fuentes y parámetros",
+   "desborda": false
+  },
+  "dark:historial": {
+   "h2": "Historial de cambios",
+   "desborda": false
+  }
+ },
+ "axe": {
+  "inicio": [],
+  "fiscal": [],
+  "seguridad-social": [],
+  "laboral": [],
+  "financiero": [],
+  "pagos": [],
+  "cumplimiento": [],
+  "contabilidad": [],
+  "calendario": [],
+  "riesgos": [],
+  "comparativo": [],
+  "simuladores": [],
+  "checklist": [],
+  "fuentes": [],
+  "historial": []
+ },
+ "i": {
+  "ficha_abre": true,
+  "ficha_tiene_pendientes_o_localizador": 5,
+  "busqueda": [
+   11,
+   1
+  ],
+  "ficha_cierra_esc": true,
+  "indice": {
+   "top_con_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
+   "top_sin_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
+   "resumen": "Bajo: 5 · Medio: 3 · Alto: 4 · Crítico: 2 · No determinado: 15 · 3 con sustento provisional",
+   "provisional": 11
+  },
+  "capx_default": "$1,998,000.00",
+  "capx_escenarios_difieren": 2,
+  "capx_causal_total": true,
+  "capx_causal_parcial_aviso": 1,
+  "capx_vacio_error": 1,
+  "jornada_error_negativo": 1,
+  "jornada_resultado": "$234,782.61",
+  "ceav_2027": "Cuota patronal diaria estimada 2027\n$77.43\n8.603% del SBC · rango 4.01 UMA en adelante · 7.50 veces la UMA",
+  "ceav_2026": "Cuota patronal diaria estimada 2026\n$67.62\n7.513% del SBC · rango 4.01 UMA en adelante · 7.50 veces la UMA",
+  "coef": "Coeficiente ajustado\n0.0916\nFactor 2.6162 · sin redondeo: 0.09156700000000001",
+  "isr_deshabilitado": 1,
+  "storage_sin_recordar": [],
+  "ics": {
+   "eventos": 57,
+   "inicio": true,
+   "max_octetos": 75,
+   "uids_unicos": true
+  },
+  "csv": {
+   "filas": 75,
+   "encabezado": "fecha,registro,tipo,descripcion,fundamento,localizador,sujetos,condicion,verificado,derivado,fuente",
+   "formula_sin_neutralizar": false
+  },
+  "checklist_sin_recordar_tras_recarga": "pendiente",
+  "checklist_con_recordar_tras_recarga": "hecho",
+  "storage_con_recordar": [
+   "mrm27:checklist",
+   "mrm27:recordar",
+   "mrm27:seleccion"
+  ],
+  "storage_tras_desactivar": [],
+  "storage_tras_borrar": [],
+  "primer_enlace_dom": "Ir al contenido",
+  "primer_foco": "Ir al contenido",
+  "pie": "Héctor I. Hernández | Contador Público y Auditor\n\nCumplimiento fiscal y contable en México, potenciado con inteligencia artificial.\n\n~20 años de experiencia en áreas fiscal, contable, financiera, auditoría y legal-corporativa.\n\nContactar en LinkedIn\n\nHerramienta de carácter informativo; no sustituye la asesoría profesional ni la consulta de las disposiciones fiscales vigentes. © 2026 Héctor I. Her",
+  "csp_meta": "default-src 'self'; script-src 'sha256-NXRLaUwtUAQzLDw9m7IiplZdldsNRlgc1Gcvd/TLgDg=' 'sha256-zo/AxafUK4FX1Sf++X69Uy3xdORFqjk9DnB8/mvnbOE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+ }
+}

@@ -1,0 +1,4 @@
+# Ejecutado: 2026-12-06 17:57 CST · escaneo con la lista de términos del titular pasada por variable de entorno (no se guarda en el repositorio)
+Registros: 29 (verificados 23, en revisión 6); cola activa: 19 (+4 incorporados); fuentes: 33; parámetros: 35
+Términos privados cargados: 12
+Validación OK

@@ -1,0 +1,297 @@
+{
+  "schema_version": "3.0.0",
+  "nota": "Perfiles sectoriales genéricos. Seleccionar un perfil no acredita autorización, registro ni legalidad de una actividad, ni implica incumplimiento.",
+  "perfiles": [
+    {
+      "id": "pm_general",
+      "nombre": "Persona moral — régimen general",
+      "grupo": "Fiscal",
+      "descripcion": "Persona moral residente en México que tributa en el Título II de la LISR.",
+      "condicion_legal": null
+    },
+    {
+      "id": "pf_empresarial",
+      "nombre": "Persona física con actividad empresarial",
+      "grupo": "Fiscal",
+      "descripcion": "Persona física con actividades empresariales o profesionales.",
+      "condicion_legal": null
+    },
+    {
+      "id": "empleador",
+      "nombre": "Empleador",
+      "grupo": "Laboral",
+      "descripcion": "Cualquier patrón con personas trabajadoras subordinadas.",
+      "condicion_legal": null
+    },
+    {
+      "id": "servicios_especializados",
+      "nombre": "Prestador de servicios especializados (REPSE)",
+      "grupo": "Laboral",
+      "descripcion": "Presta servicios u obras especializadas en términos de la LFT.",
+      "condicion_legal": null
+    },
+    {
+      "id": "comercio",
+      "nombre": "Comercio físico o electrónico",
+      "grupo": "Comercial",
+      "descripcion": "Enajena bienes o presta servicios al público, en tienda o en línea.",
+      "condicion_legal": null
+    },
+    {
+      "id": "plataforma_digital",
+      "nombre": "Plataforma digital",
+      "grupo": "Comercial",
+      "descripcion": "Opera plataforma tecnológica de intermediación de bienes o servicios.",
+      "condicion_legal": null
+    },
+    {
+      "id": "agregador",
+      "nombre": "Agregador de pagos",
+      "grupo": "Pagos",
+      "descripcion": "Agrega comercios para la aceptación de pagos con tarjeta u otros medios, por cuenta de un adquirente.",
+      "condicion_legal": "Actividades y relaciones en redes de medios de disposición"
+    },
+    {
+      "id": "adquirente",
+      "nombre": "Adquirente",
+      "grupo": "Pagos",
+      "descripcion": "Entidad que celebra contratos con comercios para aceptar pagos con tarjetas y participa en cámaras de compensación.",
+      "condicion_legal": "Carácter de adquirente en la red de pagos con tarjetas"
+    },
+    {
+      "id": "transmisor_dinero",
+      "nombre": "Transmisor de dinero",
+      "grupo": "Financiero",
+      "descripcion": "Realiza transmisión de fondos en términos de la regulación aplicable (régimen distinto de IFPE).",
+      "condicion_legal": "Registro y régimen de la LGOAAC (art. 95 Bis); distinto de IFPE"
+    },
+    {
+      "id": "remesas",
+      "nombre": "Proveedor de remesas",
+      "grupo": "Financiero",
+      "descripcion": "Paga o envía remesas nacionales o internacionales.",
+      "condicion_legal": "Figura y régimen bajo el que opera (no se presume)"
+    },
+    {
+      "id": "ifpe",
+      "nombre": "Institución de fondos de pago electrónico (IFPE)",
+      "grupo": "Financiero",
+      "descripcion": "Entidad autorizada en términos de la Ley para Regular las Instituciones de Tecnología Financiera.",
+      "condicion_legal": "Autorización como IFPE y régimen de la LRITF"
+    },
+    {
+      "id": "spei_directo",
+      "nombre": "Participante directo SPEI",
+      "grupo": "Pagos",
+      "descripcion": "Participa directamente en el SPEI conforme a las Reglas del SPEI de Banxico.",
+      "condicion_legal": "Carácter de participante del SPEI y servicios autorizados por Banxico"
+    },
+    {
+      "id": "spei_indirecto",
+      "nombre": "Participante indirecto SPEI",
+      "grupo": "Pagos",
+      "descripcion": "Accede al SPEI a través de un participante directo con relación contractual.",
+      "condicion_legal": "Condiciones de participación indirecta y relación contractual con un participante"
+    },
+    {
+      "id": "camara_compensacion",
+      "nombre": "Cámara de compensación",
+      "grupo": "Pagos",
+      "descripcion": "Cámara de compensación para pagos con tarjetas autorizada por Banxico.",
+      "condicion_legal": "Autorización de Banxico como cámara de compensación"
+    },
+    {
+      "id": "fintech_sin_custodia",
+      "nombre": "Proveedor tecnológico sin custodia de fondos",
+      "grupo": "Pagos",
+      "descripcion": "Presta tecnología a entidades reguladas sin recibir ni custodiar recursos de terceros.",
+      "condicion_legal": "Obligación propia o contractual; no se presume autorización financiera"
+    },
+    {
+      "id": "actividad_vulnerable",
+      "nombre": "Sujeto de actividad vulnerable",
+      "grupo": "Cumplimiento",
+      "descripcion": "Realiza alguna actividad del art. 17 de la LFPIORPI.",
+      "condicion_legal": "Supuesto del art. 17 de la LFPIORPI"
+    },
+    {
+      "id": "holding",
+      "nombre": "Sociedad holding",
+      "grupo": "Corporativo",
+      "descripcion": "Sociedad tenedora de acciones de un grupo.",
+      "condicion_legal": null
+    },
+    {
+      "id": "internacional",
+      "nombre": "Empresa con operaciones internacionales",
+      "grupo": "Corporativo",
+      "descripcion": "Realiza operaciones con partes en el extranjero o en moneda extranjera.",
+      "condicion_legal": null
+    },
+    {
+      "id": "reporta_nif",
+      "nombre": "Entidad que reporta bajo NIF",
+      "grupo": "Contable",
+      "descripcion": "Prepara estados financieros conforme a las NIF del CINIF.",
+      "condicion_legal": null
+    },
+    {
+      "id": "reporta_niif",
+      "nombre": "Entidad que reporta bajo NIIF completas",
+      "grupo": "Contable",
+      "descripcion": "Prepara estados financieros conforme a las NIIF del IASB (por obligación o elección).",
+      "condicion_legal": null
+    },
+    {
+      "id": "reporta_niif_pymes",
+      "nombre": "Entidad que reporta bajo NIIF para PYMES",
+      "grupo": "Contable",
+      "descripcion": "Prepara estados financieros conforme a la NIIF para PYMES.",
+      "condicion_legal": null
+    },
+    {
+      "id": "emisor_tarjetas",
+      "nombre": "Emisor de tarjetas (red de pagos con tarjetas)",
+      "grupo": "Pagos",
+      "descripcion": "Entidad que emite tarjetas u otros medios de disposición y participa como Emisor en una red de pagos con tarjetas.",
+      "condicion_legal": "Debe tener el carácter de Emisor conforme al art. 2 fr. XV de las disposiciones de redes de medios de disposición; elegir el perfil no lo acredita."
+    },
+    {
+      "id": "titular_marca",
+      "nombre": "Titular de marca (red de pagos con tarjetas)",
+      "grupo": "Pagos",
+      "descripcion": "Titular de la marca bajo la que operan los medios de disposición de una red de pagos con tarjetas.",
+      "condicion_legal": "Debe tener el carácter de Titular de Marca conforme al art. 2 fr. XV de las disposiciones de redes de medios de disposición."
+    },
+    {
+      "id": "empresa_especializada",
+      "nombre": "Empresa especializada (red de pagos con tarjetas)",
+      "grupo": "Pagos",
+      "descripcion": "Participante que presta servicios especializados en una red de pagos con tarjetas.",
+      "condicion_legal": "Debe tener el carácter de Empresa Especializada conforme al art. 2 fr. XV de las disposiciones de redes de medios de disposición."
+    },
+    {
+      "id": "entidad_colegiada",
+      "nombre": "Entidad colegiada (LFPIORPI)",
+      "grupo": "Cumplimiento",
+      "descripcion": "Agrupación que presenta avisos por cuenta de sus integrantes que realizan actividades vulnerables.",
+      "condicion_legal": "Entidad colegiada a que se refiere el art. 27 de la LFPIORPI."
+    }
+  ],
+  "supuestos": [
+    {
+      "id": "ingresos_50mdp",
+      "nombre": "Ingresos acumulables del ejercicio superiores a 50 millones de pesos",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "tiene_empleados",
+      "nombre": "Tiene personas trabajadoras subordinadas",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "custodia_fondos",
+      "nombre": "Recibe o custodia fondos de terceros",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "usa_tarjetas",
+      "nombre": "Acepta, procesa o compensa pagos con tarjetas",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "participa_spei",
+      "nombre": "Participa en SPEI (directa o indirectamente) o envía transferencias desde apps",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "realiza_av",
+      "nombre": "Realiza una actividad vulnerable (art. 17 LFPIORPI)",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "operaciones_internacionales",
+      "nombre": "Operaciones internacionales o pagos al extranjero",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "regimen_integracion",
+      "nombre": "Tributa en el régimen opcional para grupos de sociedades",
+      "default": false,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "aplica_niif",
+      "nombre": "Aplica NIIF completas o NIIF para PYMES",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "sector_estrategico",
+      "nombre": "Opera en un sector que la SHCP podría declarar estratégico para pagos digitales",
+      "default": true,
+      "tipo": "aplicabilidad"
+    },
+    {
+      "id": "redes_sin_clave",
+      "nombre": "Operaba en una red de pagos con tarjetas sin Clave de Registro al 03/12/2026",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "redes_cobros_registrados",
+      "nombre": "Tiene comisiones, tasas de descuento u otras contraprestaciones registradas ante Banxico con las disposiciones anteriores",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "titular_marca_operando",
+      "nombre": "Ya operaba como titular de marca al 03/12/2026",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "pld_alta_90_dias",
+      "nombre": "Completó alta y registro (art. 12 del Reglamento LFPIORPI) y ya venció su plazo de 90 días del art. 37",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "pld_fraccion_xvi",
+      "nombre": "Realiza la actividad de la fr. XVI del art. 17 LFPIORPI y está dado de alta en el Portal",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "redes_a2701_no_exceptuada",
+      "tipo": "condicion",
+      "default": null,
+      "nombre": "No es institución de crédito, sociedad financiera popular, SOFOM entidad regulada, IFPE ni sociedad cooperativa de ahorro y crédito (esas entidades observan su regulación financiera para el reporte de reclamaciones A-2701)"
+    }
+  ],
+  "filtros_adicionales": {
+    "entidades": [
+      "Nacional",
+      "Nuevo León"
+    ],
+    "rangos_empleados": [
+      "0",
+      "1-10",
+      "11-50",
+      "51-250",
+      "251+"
+    ],
+    "marcos_contables": [
+      "NIF",
+      "NIIF",
+      "NIIF PYMES"
+    ]
+  }
+}

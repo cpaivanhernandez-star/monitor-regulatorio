@@ -1,0 +1,232 @@
+{
+ "base": "http://localhost:8000/index.html",
+ "console": [],
+ "csp": [],
+ "rutas": {
+  "light:inicio": {
+   "h2": "El próximo plazo verificado vence el 14 dic 2026",
+   "desborda": false
+  },
+  "light:fiscal": {
+   "h2": "Biblioteca fiscal",
+   "desborda": false
+  },
+  "light:seguridad-social": {
+   "h2": "Seguridad social",
+   "desborda": false
+  },
+  "light:laboral": {
+   "h2": "Laboral y nómina",
+   "desborda": false
+  },
+  "light:financiero": {
+   "h2": "Sector financiero",
+   "desborda": false
+  },
+  "light:pagos": {
+   "h2": "Medios de pago",
+   "desborda": false
+  },
+  "light:cumplimiento": {
+   "h2": "Cumplimiento",
+   "desborda": false
+  },
+  "light:contabilidad": {
+   "h2": "Contabilidad",
+   "desborda": false
+  },
+  "light:calendario": {
+   "h2": "Calendario de plazos",
+   "desborda": false
+  },
+  "light:riesgos": {
+   "h2": "Índice de exposición regulatoria",
+   "desborda": false
+  },
+  "light:comparativo": {
+   "h2": "Comparativo 2026 vs 2027",
+   "desborda": false
+  },
+  "light:simuladores": {
+   "h2": "Simuladores",
+   "desborda": false
+  },
+  "light:checklist": {
+   "h2": "Checklist de cumplimiento",
+   "desborda": false
+  },
+  "light:fuentes": {
+   "h2": "Biblioteca jurídica: fuentes y parámetros",
+   "desborda": false
+  },
+  "light:historial": {
+   "h2": "Historial de cambios",
+   "desborda": false
+  },
+  "dark:inicio": {
+   "h2": "El próximo plazo verificado vence el 14 dic 2026",
+   "desborda": false
+  },
+  "dark:fiscal": {
+   "h2": "Biblioteca fiscal",
+   "desborda": false
+  },
+  "dark:seguridad-social": {
+   "h2": "Seguridad social",
+   "desborda": false
+  },
+  "dark:laboral": {
+   "h2": "Laboral y nómina",
+   "desborda": false
+  },
+  "dark:financiero": {
+   "h2": "Sector financiero",
+   "desborda": false
+  },
+  "dark:pagos": {
+   "h2": "Medios de pago",
+   "desborda": false
+  },
+  "dark:cumplimiento": {
+   "h2": "Cumplimiento",
+   "desborda": false
+  },
+  "dark:contabilidad": {
+   "h2": "Contabilidad",
+   "desborda": false
+  },
+  "dark:calendario": {
+   "h2": "Calendario de plazos",
+   "desborda": false
+  },
+  "dark:riesgos": {
+   "h2": "Índice de exposición regulatoria",
+   "desborda": false
+  },
+  "dark:comparativo": {
+   "h2": "Comparativo 2026 vs 2027",
+   "desborda": false
+  },
+  "dark:simuladores": {
+   "h2": "Simuladores",
+   "desborda": false
+  },
+  "dark:checklist": {
+   "h2": "Checklist de cumplimiento",
+   "desborda": false
+  },
+  "dark:fuentes": {
+   "h2": "Biblioteca jurídica: fuentes y parámetros",
+   "desborda": false
+  },
+  "dark:historial": {
+   "h2": "Historial de cambios",
+   "desborda": false
+  }
+ },
+ "axe": {
+  "inicio": [],
+  "fiscal": [],
+  "seguridad-social": [],
+  "laboral": [],
+  "financiero": [],
+  "pagos": [],
+  "cumplimiento": [],
+  "contabilidad": [],
+  "calendario": [],
+  "riesgos": [],
+  "comparativo": [],
+  "simuladores": [],
+  "checklist": [],
+  "fuentes": [],
+  "historial": []
+ },
+ "i": {
+  "ficha_abre": true,
+  "ficha_tiene_pendientes_o_localizador": 10,
+  "busqueda": [
+   11,
+   1
+  ],
+  "ficha_cierra_esc": true,
+  "emisor_pag006": "PAG-2026-006 — Disposiciones de carácter general aplicables a las redes de medios de disposición (CNBV y Banxico)\t\n✓\nVerificada\t5\t5\t25 · Crítico\t3 · 147 días (2027-05-03)\n6 plazo(s) condicionado(s) sin confirmar; 1 vence(n) antes del próximo, el primero el 2027-03-30. Confírmalos en \"Condiciones de ",
+  "r4_005_aviso_condicional": [
+   "6 plazo(s) condicionado(s) sin confirmar; 1 vence(n) antes del próximo, el primero el 2027-03-30. Confírmalos en \"Condiciones de plazos específicos\"."
+  ],
+  "r5_001_select_a2701": [
+   "No sé",
+   "Sí",
+   "No"
+  ],
+  "r3_001_select_existe": 1,
+  "r3_001_opciones": [
+   "No sé",
+   "Sí",
+   "No"
+  ],
+  "emisor_pag006_condicion_si": "PAG-2026-006 — Disposiciones de carácter general aplicables a las redes de medios de disposición (CNBV y Banxico)\t\n✓\nVerificada\t5\t5\t25 · Crítico\t3 · 113 días (2027-03-30)\n2 plazo(s) condicionado(s) sin confirmar; el primero el 2028-02-29. Confírmalos en \"Condiciones de plazos específicos\".\n\t\nPor qué",
+  "indice": {
+   "top_con_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
+   "top_sin_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
+   "resumen": "Bajo: 5 · Medio: 3 · Alto: 4 · Crítico: 2 · No determinado: 15 · 1 con sustento provisional",
+   "provisional": 6
+  },
+  "formato_captura": {
+   "x-i": "120,000,000",
+   "j-s": "18,000",
+   "j-n": "25",
+   "c-cu": "0.035",
+   "prefijo_pesos_en_importes": 5,
+   "prefijo_en_empleados": 0,
+   "prefijo_en_tasa": 0
+  },
+  "formato_al_salir": "1,234,567.5",
+  "capx_default": "$1,998,000.00",
+  "capx_no_concluyente_por_defecto": 1,
+  "capx_concluyente_con_ninguna": true,
+  "capx_fr_IX_no_concluyente": 1,
+  "capx_escenarios_difieren": 2,
+  "capx_causal_total": true,
+  "capx_causal_parcial_aviso": 1,
+  "capx_vacio_error": 1,
+  "jornada_error_negativo": 1,
+  "jornada_1e320_error": 1,
+  "jornada_sin_infinity": true,
+  "jornada_resultado": "$234,782.61",
+  "simuladores_sin_texto_null": true,
+  "ceav_200_49": "Cuota patronal diaria estimada 2027 — rango no determinado\n$12.34\n6.157% del SBC · rango 2.01 a 2.50 UMA · 2.0049 veces la UMA",
+  "ceav_aviso_no_oficial": 1,
+  "r3_002_clasificacion_no_determinada": true,
+  "r3_002_texto": "Clasificación no determinada: el SBC cae entre dos rangos publicados. Cuota posible: $10.58 (5.276%) o $12.34 (6.157%).",
+  "ceav_2027": "Cuota patronal diaria estimada 2027\n$77.43\n8.603% del SBC · rango 4.01 UMA en adelante · 7.5000 veces la UMA",
+  "ceav_2026": "Cuota patronal diaria estimada 2026\n$67.62\n7.513% del SBC · rango 4.01 UMA en adelante · 7.5000 veces la UMA",
+  "coef": "Coeficiente ajustado — no concluyente\n0.0916\nFactor 2.6162 · sin redondeo: 0.09156700000000001",
+  "isr_deshabilitado": 1,
+  "storage_sin_recordar": [],
+  "ics": {
+   "eventos": 70,
+   "inicio": true,
+   "max_octetos": 75,
+   "uids_unicos": true
+  },
+  "csv": {
+   "filas": 92,
+   "encabezado": "fecha,registro,tipo,descripcion,fundamento,localizador,naturaleza,sujetos,perfiles,condicion,verificado,derivado,fuente",
+   "formula_sin_neutralizar": false
+  },
+  "checklist_renglones_plazo": 53,
+  "checklist_sin_recordar_tras_recarga": "pendiente",
+  "checklist_con_recordar_tras_recarga": "hecho",
+  "storage_con_recordar": [
+   "mrm27:checklist",
+   "mrm27:recordar",
+   "mrm27:seleccion"
+  ],
+  "storage_tras_desactivar": [],
+  "storage_tras_borrar": [],
+  "primer_enlace_dom": "Ir al contenido",
+  "primer_foco": "Ir al contenido",
+  "pie": "Héctor I. Hernández | Contador Público y Auditor\n\nCumplimiento fiscal y contable en México, potenciado con inteligencia artificial.\n\n~20 años de experiencia en áreas fiscal, contable, financiera, auditoría y legal-corporativa.\n\nContactar en LinkedIn\n\nHerramienta de carácter informativo; no sustituye la asesoría profesional ni la consulta de las disposiciones fiscales vigentes. © 2026 Héctor I. Her",
+  "csp_meta": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+ }
+}

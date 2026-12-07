@@ -1,0 +1,5 @@
+# Ejecutado: 2026-12-07 12:53 CST · node v22.23.5 · npm 10.9.9 · con node_modules instalado por npm ci
+Registros: 29 (verificados 26, en revisión 3); cola activa: 18 (+5 incorporados); fuentes: 33; parámetros: 35
+Términos privados cargados: 0
+Validación OK
+exit 0

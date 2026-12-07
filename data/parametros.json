@@ -1,0 +1,675 @@
+{
+  "schema_version": "3.0.0",
+  "fecha_corte": "2026-12-06",
+  "nota": "null significa valor desconocido o no verificado. Nunca se usa 0 para representar un valor desconocido.",
+  "parametros": [
+    {
+      "id": "P-JORNADA-MAX-2026",
+      "nombre": "Jornada máxima ordinaria semanal 2026",
+      "valor": 48,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2026-01-01",
+      "fin_vigencia": "2026-12-31",
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, transitorio Segundo",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-JORNADA-MAX-2027",
+      "nombre": "Jornada máxima ordinaria semanal 2027",
+      "valor": 46,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, transitorio Segundo",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-JORNADA-MAX-2028",
+      "nombre": "Jornada máxima ordinaria semanal 2028",
+      "valor": 44,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2028-01-01",
+      "fin_vigencia": "2028-12-31",
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, transitorio Segundo",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-JORNADA-MAX-2029",
+      "nombre": "Jornada máxima ordinaria semanal 2029",
+      "valor": 42,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2029-01-01",
+      "fin_vigencia": "2029-12-31",
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, transitorio Segundo",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-JORNADA-MAX-2030",
+      "nombre": "Jornada máxima ordinaria semanal 2030",
+      "valor": 40,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2030-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, art. 59 y transitorio Segundo",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-HEXTRA-LIM-2026",
+      "nombre": "Límite semanal de horas extraordinarias 2026",
+      "valor": 9,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2026-01-01",
+      "fin_vigencia": "2026-12-31",
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, transitorio Cuarto",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-HEXTRA-LIM-2027",
+      "nombre": "Límite semanal de horas extraordinarias 2027",
+      "valor": 9,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, transitorio Cuarto",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-HEXTRA-LIM-2028",
+      "nombre": "Límite semanal de horas extraordinarias 2028",
+      "valor": 10,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2028-01-01",
+      "fin_vigencia": "2028-12-31",
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, transitorio Cuarto",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-HEXTRA-LIM-2030",
+      "nombre": "Límite semanal de horas extraordinarias 2030",
+      "valor": 12,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2030-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, art. 66 y transitorio Cuarto",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LFT-MULTA-REGISTRO",
+      "nombre": "Multa por no registrar electrónicamente la jornada (rango)",
+      "valor": [
+        250,
+        5000
+      ],
+      "unidad": "UMA",
+      "region": "Nacional",
+      "inicio_vigencia": "2026-05-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, art. 994 fr. IV Bis",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": "La conversión a pesos requiere la UMA vigente."
+    },
+    {
+      "id": "P-LISR-UMBRAL-78A",
+      "nombre": "Umbral de ingresos acumulables — Capítulo X LISR",
+      "valor": 50000000,
+      "unidad": "MXN",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 78-A",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": "Superiores a 50 millones de pesos."
+    },
+    {
+      "id": "P-LISR-78B-UMBRAL",
+      "nombre": "Factor de comparación deducciones/ingresos (art. 78-B, A)",
+      "valor": 0.9667,
+      "unidad": "factor",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 78-B, apartado A",
+      "redondeo": 4,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LISR-78B-FACTOR",
+      "nombre": "Factor límite de deducciones cuando están por debajo del umbral (art. 78-B, A, fr. I)",
+      "valor": 0.99,
+      "unidad": "factor",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 78-B, apartado A, fr. I",
+      "redondeo": 4,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LISR-78C-FACTOR",
+      "nombre": "Factor límite de pérdidas (anual y pagos provisionales)",
+      "valor": 0.5,
+      "unidad": "factor",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR arts. 78-C y 78-D",
+      "redondeo": 4,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LISR-CU-FACTOR-A",
+      "nombre": "Factor del coeficiente de utilidad 2027 (deducciones ≤ ingresos × 0.9667)",
+      "valor": 1.0658,
+      "unidad": "factor",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-DOF-5803758",
+      "localizador": "Art. Segundo transitorio, fr. I, inciso a), i.",
+      "redondeo": 4,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LISR-CU-FACTOR-B",
+      "nombre": "Factor del coeficiente de utilidad 2027 (deducciones > ingresos × 0.9667)",
+      "valor": 2.6162,
+      "unidad": "factor",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-DOF-5803758",
+      "localizador": "Art. Segundo transitorio, fr. I, inciso a), ii.",
+      "redondeo": 4,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LIF-RET-INTERESES-2027",
+      "nombre": "Tasa anual de retención ISR sobre intereses (arts. 54 y 135 LISR)",
+      "valor": 0.68,
+      "unidad": "% anual",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-CD-LIF2027",
+      "localizador": "LIF 2027, art. 24",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LIF-RECARGO-PRORROGA-2027",
+      "nombre": "Recargos por prórroga (saldos insolutos)",
+      "valor": 1.38,
+      "unidad": "% mensual",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-CD-LIF2027",
+      "localizador": "LIF 2027, art. 11 fr. I",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "Prórroga; no es la tasa de recargos por mora."
+    },
+    {
+      "id": "P-SM-2026-GENERAL",
+      "nombre": "Salario mínimo general 2026",
+      "valor": 315.04,
+      "unidad": "MXN/día",
+      "region": "Resto del país",
+      "inicio_vigencia": "2026-01-01",
+      "fin_vigencia": "2026-12-31",
+      "fuente": "F-DOF-5775534",
+      "localizador": "Resolutivo Tercero",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-SM-2026-ZLFN",
+      "nombre": "Salario mínimo ZLFN 2026",
+      "valor": 440.87,
+      "unidad": "MXN/día",
+      "region": "Zona Libre de la Frontera Norte",
+      "inicio_vigencia": "2026-01-01",
+      "fin_vigencia": "2026-12-31",
+      "fuente": "F-DOF-5775534",
+      "localizador": "Resolutivo Tercero",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "Conflicto con fuente secundaria (440.88) resuelto por la resolución oficial."
+    },
+    {
+      "id": "P-SM-2027-GENERAL",
+      "nombre": "Salario mínimo general 2027",
+      "valor": null,
+      "unidad": "MXN/día",
+      "region": "Resto del país",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": null,
+      "localizador": null,
+      "redondeo": 2,
+      "estado": "pendiente",
+      "observaciones": "Aprobado por la CONASAMI el 07/12/2026 (348.12 pesos diarios, según su comunicado); sin valor hasta cotejar la resolución publicada en el DOF."
+    },
+    {
+      "id": "P-UMA-2027",
+      "nombre": "UMA diaria 2027",
+      "valor": null,
+      "unidad": "MXN/día",
+      "region": "Nacional",
+      "inicio_vigencia": null,
+      "fin_vigencia": null,
+      "fuente": null,
+      "localizador": null,
+      "redondeo": 2,
+      "estado": "pendiente",
+      "observaciones": "El INEGI la publica en enero."
+    },
+    {
+      "id": "P-ISN-NL-2027",
+      "nombre": "Tasa del impuesto sobre nóminas — Nuevo León 2027",
+      "valor": null,
+      "unidad": "%",
+      "region": "Nuevo León",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": null,
+      "localizador": null,
+      "redondeo": 2,
+      "estado": "pendiente",
+      "observaciones": "Paquete fiscal estatal 2027 no verificado."
+    },
+    {
+      "id": "P-ISR-NOMINA-2027",
+      "nombre": "Tarifa de retención ISR nómina 2027 (art. 96 LISR)",
+      "valor": null,
+      "unidad": "tabla",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": null,
+      "localizador": null,
+      "redondeo": null,
+      "estado": "pendiente",
+      "observaciones": "Sin fuente oficial verificada; el simulador de ISR nómina queda deshabilitado."
+    },
+    {
+      "id": "P-CEAV-TABLA",
+      "nombre": "Cuota patronal de cesantía en edad avanzada y vejez por rango de SBC y ejercicio",
+      "valor": [
+        {
+          "rango": "1.00 SM",
+          "base": "SM",
+          "desde": null,
+          "hasta": 1.0,
+          "por_ejercicio": {
+            "2026": 3.15,
+            "2027": 3.15
+          }
+        },
+        {
+          "rango": "1.01 SM a 1.50 UMA",
+          "base": "UMA",
+          "desde": 1.01,
+          "hasta": 1.5,
+          "por_ejercicio": {
+            "2026": 3.676,
+            "2027": 3.807
+          }
+        },
+        {
+          "rango": "1.51 a 2.00 UMA",
+          "base": "UMA",
+          "desde": 1.51,
+          "hasta": 2.0,
+          "por_ejercicio": {
+            "2026": 4.851,
+            "2027": 5.276
+          }
+        },
+        {
+          "rango": "2.01 a 2.50 UMA",
+          "base": "UMA",
+          "desde": 2.01,
+          "hasta": 2.5,
+          "por_ejercicio": {
+            "2026": 5.556,
+            "2027": 6.157
+          }
+        },
+        {
+          "rango": "2.51 a 3.00 UMA",
+          "base": "UMA",
+          "desde": 2.51,
+          "hasta": 3.0,
+          "por_ejercicio": {
+            "2026": 6.026,
+            "2027": 6.745
+          }
+        },
+        {
+          "rango": "3.01 a 3.50 UMA",
+          "base": "UMA",
+          "desde": 3.01,
+          "hasta": 3.5,
+          "por_ejercicio": {
+            "2026": 6.361,
+            "2027": 7.164
+          }
+        },
+        {
+          "rango": "3.51 a 4.00 UMA",
+          "base": "UMA",
+          "desde": 3.51,
+          "hasta": 4.0,
+          "por_ejercicio": {
+            "2026": 6.613,
+            "2027": 7.479
+          }
+        },
+        {
+          "rango": "4.01 UMA en adelante",
+          "base": "UMA",
+          "desde": 4.01,
+          "hasta": null,
+          "por_ejercicio": {
+            "2026": 7.513,
+            "2027": 8.603
+          }
+        }
+      ],
+      "unidad": "% del SBC",
+      "region": "Nacional",
+      "inicio_vigencia": "2026-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-DOF-5607729",
+      "localizador": "LSS art. 168 fr. II inciso a); Artículo Segundo transitorio, tabla de cuota patronal 2023-2030 (columnas 2026 y 2027)",
+      "redondeo": 3,
+      "estado": "verificado",
+      "observaciones": "Ejercicios incluidos: 2026 y 2027. Los 16 porcentajes se cotejaron el 07/12/2026 contra la tabla oficial del Segundo transitorio (PDF del decreto del 16/12/2020). El primer rango se expresa en salarios mínimos (1.0 SM) y los demás en veces la UMA, tal como la tabla oficial."
+    },
+    {
+      "id": "P-HEXTRA-LIM-2029",
+      "nombre": "Límite semanal de horas extraordinarias 2029",
+      "valor": 11,
+      "unidad": "horas/semana",
+      "region": "Nacional",
+      "inicio_vigencia": "2029-01-01",
+      "fin_vigencia": "2029-12-31",
+      "fuente": "F-DOF-5786537",
+      "localizador": "LFT, transitorio Cuarto",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LIF-RECARGO-PLAZOS-1",
+      "nombre": "Recargos por pago a plazos: hasta 12 meses",
+      "valor": 1.42,
+      "unidad": "% mensual",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-CD-LIF2027",
+      "localizador": "LIF 2027, art. 11 fr. II",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "Incluye la actualización del CFF."
+    },
+    {
+      "id": "P-LIF-RECARGO-PLAZOS-2",
+      "nombre": "Recargos por pago a plazos: más de 12 y hasta 24 meses",
+      "valor": 1.63,
+      "unidad": "% mensual",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-CD-LIF2027",
+      "localizador": "LIF 2027, art. 11 fr. II",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "Incluye la actualización del CFF."
+    },
+    {
+      "id": "P-LIF-RECARGO-PLAZOS-3",
+      "nombre": "Recargos por pago a plazos: más de 24 meses o pago diferido",
+      "valor": 1.97,
+      "unidad": "% mensual",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-CD-LIF2027",
+      "localizador": "LIF 2027, art. 11 fr. II",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "Incluye la actualización del CFF."
+    },
+    {
+      "id": "P-RESICO-PF-LIMITE",
+      "nombre": "Límite de ingresos del ejercicio anterior — RESICO personas físicas",
+      "valor": 5000000,
+      "unidad": "MXN",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 113-E",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-RESICO-PF-MENSUAL",
+      "nombre": "Tabla mensual RESICO personas físicas (art. 113-E)",
+      "valor": [
+        {
+          "hasta": 25000,
+          "tasa": 1.0
+        },
+        {
+          "hasta": 50000,
+          "tasa": 1.1
+        },
+        {
+          "hasta": 83333.33,
+          "tasa": 1.5
+        },
+        {
+          "hasta": 208333.33,
+          "tasa": 2.0
+        },
+        {
+          "hasta": 5000000,
+          "tasa": 2.5
+        }
+      ],
+      "unidad": "tabla",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 113-E",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-RESICO-PF-ANUAL",
+      "nombre": "Tabla anual RESICO personas físicas (art. 113-F)",
+      "valor": [
+        {
+          "hasta": 300000,
+          "tasa": 1.0
+        },
+        {
+          "hasta": 600000,
+          "tasa": 1.1
+        },
+        {
+          "hasta": 1000000,
+          "tasa": 1.5
+        },
+        {
+          "hasta": 2500000,
+          "tasa": 2.0
+        },
+        {
+          "hasta": 5000000,
+          "tasa": 2.5
+        }
+      ],
+      "unidad": "tabla",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 113-F",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-RESICO-PM-LIMITE",
+      "nombre": "Límite de ingresos del ejercicio anterior — régimen del art. 206",
+      "valor": 50000000,
+      "unidad": "MXN",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 206 párr. primero",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LISR-INTERESES-UFA",
+      "nombre": "Límite de intereses netos deducibles (% de la utilidad fiscal ajustada)",
+      "valor": 20,
+      "unidad": "%",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 28 fr. XXXII",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-LISR-78E-CAUSALES",
+      "nombre": "Causales de exclusión del Capítulo X y su efecto (art. 78-E)",
+      "valor": [
+        {
+          "fraccion": "I",
+          "descripcion": "Régimen de Coordinados",
+          "efecto": "total"
+        },
+        {
+          "fraccion": "II",
+          "descripcion": "Actividades agrícolas, ganaderas, silvícolas y pesqueras",
+          "efecto": "total"
+        },
+        {
+          "fraccion": "III",
+          "descripcion": "Maquila (art. 182) o depósito fiscal automotriz",
+          "efecto": "condicionado",
+          "nota": "No abarca ingresos por enajenación de mercancías en territorio nacional."
+        },
+        {
+          "fraccion": "IV",
+          "descripcion": "Declarados en quiebra",
+          "efecto": "total"
+        },
+        {
+          "fraccion": "V",
+          "descripcion": "Deducción inmediata o deducción adicional",
+          "efecto": "parcial",
+          "nota": "Solo \"durante la vigencia del beneficio otorgado y exclusivamente respecto a dicho beneficio\"."
+        },
+        {
+          "fraccion": "VI",
+          "descripcion": "Menos de cinco ejercicios desde la inscripción en el RFC",
+          "efecto": "condicionado",
+          "nota": "Cláusula antiabuso por sucesión de activos, socios o control de una persona moral preexistente."
+        },
+        {
+          "fraccion": "VII",
+          "descripcion": "Fusión o escisión dentro del plazo de la fr. VI",
+          "efecto": "condicionado",
+          "nota": "Solo por el plazo restante de la sociedad con más antigüedad."
+        },
+        {
+          "fraccion": "VIII",
+          "descripcion": "Instituciones de seguros (operaciones propias de su objeto)",
+          "efecto": "parcial",
+          "nota": "El texto la limita a \"la realización de las operaciones propias de su objeto\"; otras operaciones no quedan excluidas."
+        },
+        {
+          "fraccion": "IX",
+          "descripcion": "Expendio o comercialización de gasolinas y diésel con permiso",
+          "efecto": "indeterminado",
+          "nota": "El texto no precisa si la exclusión alcanza a todo el contribuyente o solo a esa actividad (a diferencia de la fr. III)."
+        }
+      ],
+      "unidad": "tabla",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": null,
+      "fuente": "F-DOF-5803758",
+      "localizador": "LISR art. 78-E",
+      "redondeo": null,
+      "estado": "verificado",
+      "observaciones": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+name: Validar datos y pruebas
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Instalar dependencias bloqueadas (package-lock.json)
+        run: npm ci --no-audit --no-fund
+      - name: Validar JSON Schema, integridad referencial y privacidad
+        run: node scripts/validate-data.mjs
+        env:
+          # Términos privados opcionales configurados como secreto del repositorio (separados por comas).
+          PRIVACY_TERMS: ${{ secrets.PRIVACY_TERMS }}
+      - name: Pruebas unitarias, de integración, seguridad y regresión
+        run: node --test tests/*.test.mjs
+      - name: Generar versión autocontenida
+        run: node scripts/build-standalone.mjs
+      - name: Verificar la versión autocontenida contra las fuentes
+        run: node scripts/verificar-build.mjs
+      - name: Revisar fechas de verificación antiguas (aviso, no bloquea)
+        run: |
+          node -e "
+          const r=require('./data/reformas.json').reformas;
+          const lim=new Date(Date.now()-90*864e5).toISOString().slice(0,10);
+          const v=r.filter(x=>x.fecha_ultima_verificacion && x.fecha_ultima_verificacion<lim);
+          v.forEach(x=>console.log('::warning::'+x.id+' sin verificar desde '+x.fecha_ultima_verificacion));
+          "
+      # La revisión de enlaces externos no se incluye por defecto: los portales oficiales
+      # (DOF, SIDOF) pueden bloquear tráfico automatizado. Ver README, sección "Vigilancia".

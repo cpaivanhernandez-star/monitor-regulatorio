@@ -1,0 +1,40 @@
+{
+  "version": "0.5.2",
+  "generado": "2026-12-07T18:53:10.857Z",
+  "node": "v22.23.5",
+  "revision": false,
+  "herramientas": {
+    "esbuild": "0.28.2",
+    "javascript-obfuscator": "4.2.2"
+  },
+  "ofuscado": true,
+  "salida": {
+    "archivo": "monitor-regulatorio-2027.html",
+    "sha256": "273618c72ec4b134ebcd40514d06bf67f440394835bacb7078701db36d1a0fd1",
+    "bytes": 476018
+  },
+  "csp_script_src": [
+    "'sha256-bAhSQtKVG8OYrzFpfEp640/udZtvs2dFm3zskT6S1C4='",
+    "'sha256-MFTynomexLBwnDsBWA8omMD0rDdvt7lV6RFruyFWUBs='"
+  ],
+  "fuentes": {
+    "index.html": "49155bc3270a4527851ed9918f15446785a933398fb3b95a3cc2c8bbbb8ef3f3",
+    "css/styles.css": "d6c667e1670cab5622b221b5673edfa282ad287c4fa4e4e7109a59e0429ce1be",
+    "js/app.js": "a543108d1feb896cc23e7ee5b94f4b055a2805ce33a2abacbfbceebffbdc3006",
+    "js/calc.js": "8354a234495eda4329a41eb57788c1ad39090b0a04580ab170a430b98def90de",
+    "js/calendario.js": "40e533170b53d0394c23c751ce1f9f1d224dc68eed1e094be10e41f5de48f89a",
+    "js/datos.js": "466937f4e1b7b0946fd9190428381895ffb18fe9c0fb18f112c38682f2dad3bf",
+    "js/filtros.js": "b4451078d40f70a5bdab2136b4e44cf6fa5137fc9a99c843a6bd61c4828883c2",
+    "js/proteccion.js": "515013e0a90f31b4aec00ef64ed280ea5f88fbce0643b301599dfbe662941508",
+    "js/riesgos.js": "ed2f865fcbac1797b32a69a7eae4579d9b893fafd158a19f58eaaf722f3e0b23",
+    "js/simuladores.js": "4594500545a50e1839f0c8394a7c1e172d8c78b18384547d2e4343930ba013d1",
+    "js/util.js": "3b4699bd1cf99c36b6373bd31be515195755354eb967d6d7b078575f368564f8",
+    "js/vistas.js": "726746ab8a43bb5889b116e8c35b3412f99a70f4765b2c4b01fc15683e189106",
+    "data/reformas.json": "36f63ef3ab12ade235cef2fd9d4aa16f282c925f84348fdd20d98963b8fc4628",
+    "data/pendientes.json": "d5feded4a456a1ccf4310788068c8ef7c78041638a97dce6bab40cfc6783d917",
+    "data/fuentes.json": "d5e10d528c8bb5898f7b8ca35f3ce47da7a0d398044749b7d804f7eae3610d15",
+    "data/perfiles.json": "9fcefffae342c18f904b091d7e576b21fef81d22ab2f5f4d3887f2ce52c23b35",
+    "data/parametros.json": "a17588d1edaff7fb49c9dc1287782e77b1f66d76d4fd2b04503ae9e3043b9759",
+    "data/historial.json": "20bf1f7a435bbab56399e1315044b2c057d628bfb7808305ef9292c99f2f998e"
+  }
+}

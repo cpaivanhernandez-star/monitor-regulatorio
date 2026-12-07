@@ -1,0 +1,101 @@
+{
+  "schema_version": "3.0.0",
+  "entradas": [
+    {
+      "fecha": "2026-12-06",
+      "version": "0.1.0",
+      "registro": "*",
+      "tipo": "alta",
+      "descripcion": "Versión inicial del dataset con 20 registros (12 verificados con fuente oficial; 8 marcados como requiere revisión) y 23 líneas en cola de investigación.",
+      "motivo": "Primera ejecución del prompt maestro v0.1."
+    },
+    {
+      "fecha": "2026-12-06",
+      "version": "0.1.0",
+      "registro": "FIS-2027-001",
+      "tipo": "verificacion",
+      "descripcion": "Factores 0.9667, 0.9900, 0.5000, 1.0658 y 2.6162 cotejados contra el texto publicado. Exclusión del art. 78-E fr. III limitada a maquila y depósito fiscal automotriz (no IMMEX genérico).",
+      "motivo": "Corrección de lecturas periodísticas previas."
+    },
+    {
+      "fecha": "2026-12-06",
+      "version": "0.1.0",
+      "registro": "NOM-2025-001",
+      "tipo": "conflicto",
+      "descripcion": "Registrado conflicto de fuentes secundarias en el salario mínimo ZLFN 2026 (440.87 vs 440.88).",
+      "motivo": "No se resuelve por suposición."
+    },
+    {
+      "fecha": "2026-12-06",
+      "version": "0.1.0",
+      "registro": "RET-2020-001",
+      "tipo": "verificacion",
+      "descripcion": "Tabla de cesantía y vejez marcada como requiere revisión: la fuente oficial la publica como imagen.",
+      "motivo": "Sin transcripción oficial verificable."
+    },
+    {
+      "fecha": "2026-12-06",
+      "version": "0.2.0",
+      "registro": "*",
+      "tipo": "correccion",
+      "descripcion": "Remediación de la auditoría independiente v0.1.0 (64 hallazgos). Ver docs/matriz-hallazgos.md.",
+      "motivo": "Orden de remediación del titular."
+    },
+    {
+      "fecha": "2026-12-06",
+      "version": "0.3.0",
+      "registro": "*",
+      "tipo": "correccion",
+      "descripcion": "Remediación de la auditoría R2 (64 IDs originales y R2-001 a R2-003). Ver docs/matriz-hallazgos.md.",
+      "motivo": "Orden de remediación del titular."
+    },
+    {
+      "fecha": "2026-12-07",
+      "version": "0.3.0",
+      "registro": "RET-2020-001",
+      "tipo": "verificacion",
+      "descripcion": "Tabla CEAV 2026 y 2027 cotejada contra el decreto oficial; registro y parámetro P-CEAV-TABLA verificados.",
+      "motivo": "PDF del decreto aportado por el titular."
+    },
+    {
+      "fecha": "2026-12-07",
+      "version": "0.3.0",
+      "registro": "CNT-2025-004",
+      "tipo": "verificacion",
+      "descripcion": "Carta de promulgación del CINIF del 18/12/2025 cotejada; registro verificado (JUR-018).",
+      "motivo": "PDF de la carta aportado por el titular."
+    },
+    {
+      "fecha": "2026-12-07",
+      "version": "0.4.0",
+      "registro": "*",
+      "tipo": "correccion",
+      "descripcion": "Remediación de la auditoría R3 (JUR-006, JUR-011, JUR-020, JUR-021, R2-001, R3-001 a R3-004).",
+      "motivo": "Informe R3."
+    },
+    {
+      "fecha": "2026-12-07",
+      "version": "0.5.0",
+      "registro": "*",
+      "tipo": "correccion",
+      "descripcion": "Remediación de la auditoría R4 (R4-001 a R4-005 y revisión de los 12 identificadores parcialmente atendidos).",
+      "motivo": "Informe R4."
+    },
+    {
+      "fecha": "2026-12-07",
+      "version": "0.5.1",
+      "registro": "PAG-2026-006",
+      "tipo": "correccion",
+      "descripcion": "Remediación focalizada de R5-001 (excepción del A-2701, Anexo 1, Serie R27).",
+      "motivo": "Informe R5."
+    },
+    {
+      "fecha": "2026-12-07",
+      "version": "0.5.2",
+      "registro": "NOM-2025-001",
+      "tipo": "verificacion",
+      "descripcion": "Cola de investigación (PEN-NOM-001): la CONASAMI aprobó los salarios mínimos 2027 (348.12 general; 462.91 ZLFN). Pendiente de publicación en el DOF; sin cambios en registros verificados ni simuladores.",
+      "motivo": "Comunicado oficial de la CONASAMI del 07/12/2026."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Hallazgos no resueltos por completo y motivos (v0.5.1)
+
+No se rechazó ningún hallazgo. R5 (ronda integral final) dejó un bloqueante, R5-001, corregido en v0.5.1 y pendiente de su verificación focalizada. Quedan **cuatro** pendientes, todos clasificados por R5 como **no bloqueantes** (mejoras posteriores):
+
+| ID | Sev. | Qué se hizo | Qué falta | Motivo | Cómo se señala al usuario |
+|---|---|---|---|---|---|
+| TEC-004 | Media | El coeficiente se calcula sin redondear y lo indica en una nota. | Regla de redondeo aplicable. | No hay fuente localizada; implementarla sería inventarla (regla 5). R4 recomienda mantenerlo como limitación explícita. | Nota visible en el simulador. |
+| R5-002 | Media | — | Advertencia visible de que P24 a P26 son fechas derivadas bajo una interpretación declarada (calendario, checklist, riesgos). | Remediación focalizada solo de R5-001, según R5. | La interpretación ya está en la ficha (pendiente de interpretación) y en esta lista. |
+| R5-003 | Baja | — | Estado interno propio para obligaciones continuas implementadas y advertencia en escenarios mixtos. | Ídem. | El texto visible ya aclara que la implementación no acredita cumplimiento permanente. |
+| QA-004 | Media | Workflow con `npm ci`; `validate`, `test` y `verify:standalone` corren sin registro npm. | Ejecución real en GitHub Actions. | Regla 13: no se publica sin autorización expresa. | `qa-report.md` lo marca como no ejecutado. |
+
+## Limitados por el entorno del auditor (no son defectos)
+
+TEC-019, SEG-005, PRO-003 y QA-002: el auditor no tiene navegador, registro npm ni la lista privada del titular. Claude aporta la evidencia en `docs/evidencia/` (04, 05, 02, 08), pero el auditor no puede reproducirla.
+
+## Interpretación declarada (no bloquea la verificación del registro)
+
+- **PAG-2026-006:** si los reportes con información anterior a la entrada en vigor (A-2701 de diciembre de 2027; I-2491 e I-2492 del cuarto trimestre de 2027, que vencerían el 31/01/2028) son exigibles. El texto no lo resuelve; el monitor toma como primera entrega la del primer periodo (mes o trimestre) de 2028, en que entra en vigor la obligación, por analogía con el transitorio Décimo Primero (P24 a P26, fechas derivadas).
+
+## Datos que siguen pendientes por publicaciones o cotejos externos
+
+- **ADU-2026-001 (en revisión):** faltan las infracciones de las fracciones I a III del art. 185 y las disposiciones del transitorio Segundo.
+- **FIS-2027-002 y FIS-2027-005 (en revisión):** sin cambio.
+- **Salario mínimo 2027:** la CONASAMI lo aprobó el 07/12/2026 (348.12 general; 462.91 ZLFN); falta su publicación en el DOF para cotejarlo e incorporarlo.
+- **UMA 2027, ISN Nuevo León 2027, tarifas de ISR de nómina 2027, RMF 2027 y reglas del art. 78-F:** sin publicación verificada; parámetros sin valor; el simulador de ISR de nómina sigue deshabilitado.
+
+## Cobertura temática
+
+Siguen sin cobertura suficiente: IMSS e INFONAVIT (más allá de CEAV), transmisores de dinero, IFPE, CONDUSEF y PROFECO, protección de datos y contribuciones estatales. La cola de investigación (18 líneas activas) lo señala; el titular debe aceptar expresamente este alcance antes de publicar (condición de liberación de R4).

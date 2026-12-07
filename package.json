@@ -1,0 +1,19 @@
+{
+  "name": "monitor-regulatorio-mexico",
+  "version": "0.5.2",
+  "private": true,
+  "description": "Monitor público de reformas y obligaciones regulatorias con impacto en 2027 (México). Herramienta informativa; no es asesoría.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-data.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build:standalone": "node scripts/build-standalone.mjs",
+    "check": "npm run validate && npm test && npm run verify:standalone",
+    "verify:standalone": "node scripts/verificar-build.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "esbuild": "0.28.2",
+    "javascript-obfuscator": "4.2.2"
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schema_version": "3.0.0",
+  "fecha_corte": "2026-12-06",
+  "nota": "Cola de investigación. Ningún elemento de esta lista se cuenta como reforma verificada ni tiene fecha o valor confirmado.",
+  "pendientes": [
+    {
+      "id": "PEN-FIS-001",
+      "materia": "FIS",
+      "titulo": "Resolución Miscelánea Fiscal 2027 y anexos",
+      "descripcion": "Incluye reglas del art. 78-F LISR (Capítulo X), actualización de cuotas LFD y facilidades.",
+      "motivo": "No publicada al 06/12/2026.",
+      "fuente_a_consultar": "https://www.sat.gob.mx/",
+      "esperado": "Publicación habitual a fines de diciembre; sin fecha confirmada",
+      "prioridad": "alta",
+      "relacionado": [
+        "FIS-2027-001",
+        "FIS-2027-005"
+      ],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-FIS-002",
+      "materia": "FIS",
+      "titulo": "Cifras exactas de RESICO y del límite de intereses 2027",
+      "descripcion": "Cotejar arts. 113-E, 113-F, 113-H y 28 fr. XXXII contra el decreto.",
+      "motivo": "Cifras de RESICO, intereses y anticipos cotejadas e incorporadas (FIS-2027-006 a FIS-2027-009); queda el art. 153 (FIS-2027-010) y los arts. del FIS-2027-002.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5803758",
+      "esperado": "Revisión interna",
+      "prioridad": "alta",
+      "relacionado": [
+        "FIS-2027-002",
+        "FIS-2027-006"
+      ],
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "FIS-2027-006"
+    },
+    {
+      "id": "PEN-FIS-003",
+      "materia": "FIS",
+      "titulo": "Código Fiscal de la Federación, LIVA y LIEPS 2027",
+      "descripcion": "Confirmar si el Paquete Económico 2027 incluyó reformas a CFF, LIVA o LIEPS.",
+      "motivo": "Las fuentes localizadas mencionan solo LIF, LISR y LFD.",
+      "fuente_a_consultar": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+      "esperado": "Revisión interna",
+      "prioridad": "media",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-NOM-001",
+      "materia": "NOM",
+      "titulo": "Salario mínimo general y de la ZLFN 2027",
+      "descripcion": "Resolución del Consejo de Representantes de la CONASAMI que fija los salarios mínimos general y de la ZLFN para 2027.",
+      "motivo": "La CONASAMI informó el 07/12/2026 que, a partir del 01/01/2027, el salario mínimo general pasa de 315.04 a 348.12 pesos diarios (+10.5%) y el de la ZLFN de 440.87 a 462.91 (+5%). Falta la publicación de la resolución en el DOF; el monitor no usa estas cifras en registros ni simuladores hasta cotejarlas.",
+      "fuente_a_consultar": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2027?idiom=es",
+      "esperado": "Publicación en el DOF en diciembre de 2026, para regir desde el 01/01/2027",
+      "prioridad": "alta",
+      "relacionado": [
+        "NOM-2025-001"
+      ],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "parcial",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-NOM-002",
+      "materia": "NOM",
+      "titulo": "UMA 2027",
+      "descripcion": "Valor diario, mensual y anual publicado por el INEGI.",
+      "motivo": "Se publica en enero con vigencia desde febrero.",
+      "fuente_a_consultar": "https://www.inegi.org.mx/temas/uma/",
+      "esperado": "Enero de 2027 (sin fecha confirmada)",
+      "prioridad": "alta",
+      "relacionado": [
+        "LAB-2026-002",
+        "RET-2020-001"
+      ],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-NOM-003",
+      "materia": "NOM",
+      "titulo": "Tarifas de retención ISR nómina 2027 (art. 96 LISR) y subsidio para el empleo",
+      "descripcion": "Verificar si hay actualización de tarifas en RMF/anexos y decreto de subsidio para 2027.",
+      "motivo": "Sin fuente oficial localizada.",
+      "fuente_a_consultar": "https://www.sat.gob.mx/",
+      "esperado": "Sin fecha confirmada",
+      "prioridad": "alta",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-NOM-004",
+      "materia": "VIV",
+      "titulo": "UMI 2027 y parámetros INFONAVIT",
+      "descripcion": "Valor de la UMI y efectos de la reforma a la Ley del INFONAVIT en descuentos y aportaciones.",
+      "motivo": "No investigado en esta versión.",
+      "fuente_a_consultar": "https://portalmx.infonavit.org.mx/",
+      "esperado": "Sin fecha confirmada",
+      "prioridad": "media",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-LAB-001",
+      "materia": "LAB",
+      "titulo": "Disposiciones generales de la STPS sobre registro electrónico de jornada",
+      "descripcion": "Ámbito de aplicación y excepciones del art. 132 fr. XXXIV LFT; vigencia 1/01/2027 según transitorio Quinto.",
+      "motivo": "No localizadas al 06/12/2026.",
+      "fuente_a_consultar": "https://www.gob.mx/stps",
+      "esperado": "Antes de o en enero de 2027 (sin fecha confirmada)",
+      "prioridad": "alta",
+      "relacionado": [
+        "LAB-2026-002"
+      ],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-SEG-001",
+      "materia": "SEG",
+      "titulo": "Tabla oficial de cesantía y vejez 2027 (imagen DOF 16/12/2020)",
+      "descripcion": "Transcribir y cotejar la columna 2027 de la tabla del Segundo transitorio.",
+      "motivo": "Tabla del Segundo transitorio cotejada el 07/12/2026 contra el PDF del decreto (16 porcentajes 2026 y 2027 coinciden); incorporada en RET-2020-001 y P-CEAV-TABLA.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/imagenes/5607729",
+      "esperado": "Revisión interna",
+      "prioridad": "alta",
+      "relacionado": [
+        "RET-2020-001"
+      ],
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "RET-2020-001"
+    },
+    {
+      "id": "PEN-PAG-001",
+      "materia": "PAG",
+      "titulo": "Determinación de la SHCP de sectores estratégicos (Ley de Economía Digital)",
+      "descripcion": "Publicación prevista en el transitorio Tercero (15 días hábiles desde la vigencia).",
+      "motivo": "Publicado el 27/11/2026 (Acuerdo 177/2026); incorporado como PAG-2026-005.",
+      "fuente_a_consultar": "https://www.gob.mx/shcp",
+      "esperado": "Plazo en días hábiles; sin fecha confirmada",
+      "prioridad": "alta",
+      "relacionado": [
+        "PAG-2026-001",
+        "PAG-2026-005"
+      ],
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "PAG-2026-005"
+    },
+    {
+      "id": "PEN-PAG-002",
+      "materia": "PAG",
+      "titulo": "Disposiciones Banxico/CNBV sobre QR en terminales y homologación de apps",
+      "descripcion": "Facultades del art. 19 de la Ley de Economía Digital.",
+      "motivo": "Sin plazo legal; no localizadas.",
+      "fuente_a_consultar": "https://www.banxico.org.mx/",
+      "esperado": "Sin fecha",
+      "prioridad": "media",
+      "relacionado": [
+        "PAG-2026-001"
+      ],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-PAG-003",
+      "materia": "PAG",
+      "titulo": "Disposiciones de redes de medios de disposición",
+      "descripcion": "Banxico informó al Congreso sobre disposiciones en estas materias; localizar circulares 2026.",
+      "motivo": "Publicadas el 02/12/2026; incorporadas como PAG-2026-006.",
+      "fuente_a_consultar": "https://www.banxico.org.mx/marco-normativo/",
+      "esperado": "Sin fecha",
+      "prioridad": "media",
+      "relacionado": [
+        "PAG-2026-006"
+      ],
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "PAG-2026-006"
+    },
+    {
+      "id": "PEN-FIN-001",
+      "materia": "FIN",
+      "titulo": "Disposiciones CNBV para IFPE, transmisores de dinero y remesas con efecto en 2027",
+      "descripcion": "Autorizaciones, reportes regulatorios, segregación de fondos.",
+      "motivo": "No investigado en esta versión.",
+      "fuente_a_consultar": "https://www.gob.mx/cnbv",
+      "esperado": "Sin fecha",
+      "prioridad": "media",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-FIN-002",
+      "materia": "FIN",
+      "titulo": "Activos virtuales y stablecoins",
+      "descripcion": "Estado de la regulación de Banxico para operaciones con activos virtuales.",
+      "motivo": "No investigado en esta versión.",
+      "fuente_a_consultar": "https://www.banxico.org.mx/",
+      "esperado": "Sin fecha",
+      "prioridad": "baja",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-PLD-001",
+      "materia": "PLD",
+      "titulo": "Resolución de formatos oficiales de avisos LFPIORPI",
+      "descripcion": "Condiciona los avisos de los arts. 26 Bis, 26 Bis 1, 26 Bis 2 y 27 (transitorio Quinto del Acuerdo 115/2026).",
+      "motivo": "Sin fecha de publicación.",
+      "fuente_a_consultar": "https://sppld.sat.gob.mx/",
+      "esperado": "Sin fecha",
+      "prioridad": "media",
+      "relacionado": [
+        "PLD-2026-003"
+      ],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-USF-001",
+      "materia": "USF",
+      "titulo": "Disposiciones CONDUSEF/PROFECO con efecto 2027",
+      "descripcion": "Transparencia, contratos de adhesión, comercio electrónico.",
+      "motivo": "No investigado.",
+      "fuente_a_consultar": "https://www.condusef.gob.mx/",
+      "esperado": "Sin fecha",
+      "prioridad": "baja",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-DAT-001",
+      "materia": "DAT",
+      "titulo": "Protección de datos personales: obligaciones vigentes en 2027",
+      "descripcion": "Ley aplicable, autoridad competente, avisos de privacidad, transferencias, biometría.",
+      "motivo": "No investigado.",
+      "fuente_a_consultar": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+      "esperado": "Sin fecha",
+      "prioridad": "media",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-ECO-001",
+      "materia": "ECO",
+      "titulo": "Inversión extranjera y Secretaría de Economía",
+      "descripcion": "Reformas a la LIE y registros con efecto en 2027.",
+      "motivo": "No investigado.",
+      "fuente_a_consultar": "https://www.gob.mx/se",
+      "esperado": "Sin fecha",
+      "prioridad": "baja",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-EST-001",
+      "materia": "EST",
+      "titulo": "Impuesto sobre nóminas Nuevo León 2027",
+      "descripcion": "Tasa, base, exenciones y estímulos según Paquete Fiscal 2027 del Estado.",
+      "motivo": "Paquete fiscal estatal 2027 no verificado en fuente oficial.",
+      "fuente_a_consultar": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/paquete_fiscal/",
+      "esperado": "Diciembre de 2026 (sin fecha confirmada)",
+      "prioridad": "alta",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-ADU-001",
+      "materia": "ADU",
+      "titulo": "Reforma a la Ley Aduanera (DOF 23/10/2026)",
+      "descripcion": "La compilación de la Cámara de Diputados indica una reforma con fecha DOF 23/10/2026; revisar contenido y vigencias.",
+      "motivo": "Publicada el 23/10/2026; incorporada como ADU-2026-001.",
+      "fuente_a_consultar": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+      "esperado": "Revisión interna",
+      "prioridad": "media",
+      "relacionado": [
+        "ADU-2026-001"
+      ],
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "ADU-2026-001"
+    },
+    {
+      "id": "PEN-JUR-001",
+      "materia": "JUR",
+      "titulo": "Jurisprudencias SCJN/TFJA relevantes 2026",
+      "descripcion": "Criterios con efecto en obligaciones 2027.",
+      "motivo": "No investigado.",
+      "fuente_a_consultar": "https://sjf2.scjn.gob.mx/",
+      "esperado": "Sin fecha",
+      "prioridad": "baja",
+      "relacionado": [],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-INT-001",
+      "materia": "INT",
+      "titulo": "Precios de transferencia y partes relacionadas 2027",
+      "descripcion": "Cambios derivados del Paquete 2027 y de la RMF.",
+      "motivo": "No investigado.",
+      "fuente_a_consultar": "https://www.sat.gob.mx/",
+      "esperado": "Sin fecha",
+      "prioridad": "baja",
+      "relacionado": [
+        "FIS-2027-002"
+      ],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-CNT-001",
+      "materia": "CNT",
+      "titulo": "Mejoras a las NIF 2027 (CINIF)",
+      "descripcion": "Documento anual de mejoras y fechas de vigencia; confirmar NIF B-1/B-3.",
+      "motivo": "La auditoría reporta una etapa de auscultación localizada; no verificado por el desarrollador.",
+      "fuente_a_consultar": "https://www.cinif.org.mx/",
+      "esperado": "Sin fecha confirmada",
+      "prioridad": "media",
+      "relacionado": [
+        "CNT-2025-004"
+      ],
+      "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    }
+  ]
+}
