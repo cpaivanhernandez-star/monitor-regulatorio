@@ -2,6 +2,16 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.5.3] — 2026-12-07 (cotejo de las fichas en revisión con documentos oficiales)
+
+Documentos aportados por el titular: decreto de la Ley Federal de Derechos (SIDOF), LISR y Ley Aduanera vigentes (Cámara de Diputados). El PDF del decreto de la LISR (DOF) llegó incompleto (5 MiB, sin tabla final); se usó el texto vigente, que incluye el decreto y sus transitorios.
+
+- **FIS-2027-005 (LFD) → verificada:** vigencia 01/01/2027 (transitorio Primero); transitorios Segundo (AFORES, art. 31-B) y Tercero (espectro, arts. 244-A y 244-H); cuotas de ejemplo con evidencia. La fecha de publicación (13/11/2026) se confirmó en la Cámara de Diputados.
+- **FIS-2027-002 (LISR) → verificada:** arts. 22, 36, 74, 77, 78, 209 y 214 y Artículo Segundo fr. IV y VI cotejados; acciones depuradas (los temas de RESICO y pagos al extranjero están en otras fichas).
+- **ADU-2026-001 (Aduanera):** multas del art. 185 fr. I a III y párrafo de hidrocarburos y petrolíferos cotejados; **sigue en revisión** porque las disposiciones del transitorio Segundo no se han publicado (plazo: 31/12/2026).
+- **Cola:** nueva línea PEN-FIS-004 por los estímulos del Artículo Tercero del decreto de la LISR (Plan México, economía circular y región sureste), localizados al cotejar y aún no incorporados.
+- Cobertura: 28 verificados y 1 en revisión. Pruebas: 168 (+4 en `tests/regresion-v053.test.mjs`); una expectativa de `validador` usa ADU-2026-001 en lugar de FIS-2027-002, comentada.
+
 ## [0.5.2] — 2026-12-07 (actualización de la cola de investigación; versión autorizada para publicar)
 
 Base: `monitor-regulatorio-mexico-v0.5.1.zip` (SHA-256 `af1a56f243188490265ae81aa65c53f7e407626673b378eb6b0ebde1cb03c7f5`), con R5-001 cerrado por la verificación focalizada de ChatGPT (`docs/auditorias/R5-cierre-R5-001.md`).

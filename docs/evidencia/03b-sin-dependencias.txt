@@ -1,10 +1,10 @@
-# Ejecutado: 2026-12-07 12:53 CST · SIN node_modules y sin npm ci (simula el entorno de R2 sin acceso al registro npm)
+# Ejecutado: 2026-12-07 16:07 CST · SIN node_modules y sin npm ci (simula el entorno de R2 sin acceso al registro npm)
 ## npm run validate
 
-> monitor-regulatorio-mexico@0.5.2 validate
+> monitor-regulatorio-mexico@0.5.3 validate
 > node scripts/validate-data.mjs
 
-Registros: 29 (verificados 26, en revisión 3); cola activa: 18 (+5 incorporados); fuentes: 33; parámetros: 35
+Registros: 29 (verificados 28, en revisión 1); cola activa: 19 (+5 incorporados); fuentes: 35; parámetros: 35
 Términos privados cargados: 0
 Validación OK
 exit 0
@@ -263,91 +263,99 @@ ok 125 - R5-001: la excepción no se extiende a la Serie R24 ni es una exención
 ok 126 - R5-001: el ICS de P10 y el checklist llevan la excepción
 # Subtest: R5-001 (validador): perfil exceptuado inexistente o que también es destinatario se rechaza
 ok 127 - R5-001 (validador): perfil exceptuado inexistente o que también es destinatario se rechaza
+# Subtest: v0.5.3: FIS-2027-005 (LFD) verificado con vigencia del transitorio Primero y evidencia del decreto
+ok 128 - v0.5.3: FIS-2027-005 (LFD) verificado con vigencia del transitorio Primero y evidencia del decreto
+# Subtest: v0.5.3: FIS-2027-002 (LISR) verificado; cada artículo de la ficha tiene evidencia
+ok 129 - v0.5.3: FIS-2027-002 (LISR) verificado; cada artículo de la ficha tiene evidencia
+# Subtest: v0.5.3: ADU-2026-001 completa el art. 185 pero sigue en revisión por el transitorio Segundo
+ok 130 - v0.5.3: ADU-2026-001 completa el art. 185 pero sigue en revisión por el transitorio Segundo
+# Subtest: v0.5.3: los estímulos del Artículo Tercero del decreto LISR quedan en la cola, no como contenido verificado
+ok 131 - v0.5.3: los estímulos del Artículo Tercero del decreto LISR quedan en la cola, no como contenido verificado
 # Subtest: safeUrl: solo https sin credenciales y anclas internas simples
-ok 128 - safeUrl: solo https sin credenciales y anclas internas simples
+ok 132 - safeUrl: solo https sin credenciales y anclas internas simples
 # Subtest: h: los atributos on* en texto se descartan; solo se aceptan funciones como listener
-ok 129 - h: los atributos on* en texto se descartan; solo se aceptan funciones como listener
+ok 133 - h: los atributos on* en texto se descartan; solo se aceptan funciones como listener
 # Subtest: h: bloquea srcdoc, formaction, action, src, xlink:href; filtra href y style peligrosos
-ok 130 - h: bloquea srcdoc, formaction, action, src, xlink:href; filtra href y style peligrosos
+ok 134 - h: bloquea srcdoc, formaction, action, src, xlink:href; filtra href y style peligrosos
 # Subtest: h: el contenido de datos entra como nodo de texto, nunca como HTML
-ok 131 - h: el contenido de datos entra como nodo de texto, nunca como HTML
+ok 135 - h: el contenido de datos entra como nodo de texto, nunca como HTML
 # Subtest: hostOficial: coincidencia exacta o subdominio; rechaza suplantaciones
-ok 132 - hostOficial: coincidencia exacta o subdominio; rechaza suplantaciones
+ok 136 - hostOficial: coincidencia exacta o subdominio; rechaza suplantaciones
 # Subtest: almacenamiento: sin "Recordar" no se guardan datos; el tema sí
-ok 133 - almacenamiento: sin "Recordar" no se guardan datos; el tema sí
+ok 137 - almacenamiento: sin "Recordar" no se guardan datos; el tema sí
 # Subtest: almacenamiento: con "Recordar" se guardan; al desactivarlo se borran de inmediato salvo el tema
-ok 134 - almacenamiento: con "Recordar" se guardan; al desactivarlo se borran de inmediato salvo el tema
+ok 138 - almacenamiento: con "Recordar" se guardan; al desactivarlo se borran de inmediato salvo el tema
 # Subtest: almacenamiento: "Borrar datos locales" elimina todo, incluido el tema
-ok 135 - almacenamiento: "Borrar datos locales" elimina todo, incluido el tema
+ok 139 - almacenamiento: "Borrar datos locales" elimina todo, incluido el tema
 # Subtest: almacenamiento: no toca claves ajenas al prefijo de la herramienta
-ok 136 - almacenamiento: no toca claves ajenas al prefijo de la herramienta
+ok 140 - almacenamiento: no toca claves ajenas al prefijo de la herramienta
 # Subtest: hostAutorizado: coincidencia exacta; ya no acepta cualquier subdominio de github.io
-ok 137 - hostAutorizado: coincidencia exacta; ya no acepta cualquier subdominio de github.io
+ok 141 - hostAutorizado: coincidencia exacta; ya no acepta cualquier subdominio de github.io
 # Subtest: hostAutorizado: hosts de revisión del titular por sufijo de dominio y no por subcadena (build de revisión)
-ok 138 - hostAutorizado: hosts de revisión del titular por sufijo de dominio y no por subcadena (build de revisión)
+ok 142 - hostAutorizado: hosts de revisión del titular por sufijo de dominio y no por subcadena (build de revisión)
 # Subtest: PRO-002 (R3): la build de publicación NO acepta hosts de revisión de Claude
-ok 139 - PRO-002 (R3): la build de publicación NO acepta hosts de revisión de Claude
+ok 143 - PRO-002 (R3): la build de publicación NO acepta hosts de revisión de Claude
 # Subtest: index.html: CSP restrictiva y sin scripts en línea
-ok 140 - index.html: CSP restrictiva y sin scripts en línea
+ok 144 - index.html: CSP restrictiva y sin scripts en línea
 # Subtest: proteccion.js: declara expresamente que no proporciona confidencialidad (PRO-001)
-ok 141 - proteccion.js: declara expresamente que no proporciona confidencialidad (PRO-001)
+ok 145 - proteccion.js: declara expresamente que no proporciona confidencialidad (PRO-001)
 # Subtest: datos reales: sin errores
-ok 142 - datos reales: sin errores
+ok 146 - datos reales: sin errores
 # Subtest: esquema: campo obligatorio ausente y enumeración inválida
-ok 143 - esquema: campo obligatorio ausente y enumeración inválida
+ok 147 - esquema: campo obligatorio ausente y enumeración inválida
 # Subtest: DAT-006: fechas imposibles y posteriores al corte
-ok 144 - DAT-006: fechas imposibles y posteriores al corte
+ok 148 - DAT-006: fechas imposibles y posteriores al corte
 # Subtest: referencias: fuente, perfil y supuesto inexistentes
-ok 145 - referencias: fuente, perfil y supuesto inexistentes
+ok 149 - referencias: fuente, perfil y supuesto inexistentes
 # Subtest: DAT-003: fuente oficial con dominio no oficial; URL con credenciales o http
-ok 146 - DAT-003: fuente oficial con dominio no oficial; URL con credenciales o http
+ok 150 - DAT-003: fuente oficial con dominio no oficial; URL con credenciales o http
 # Subtest: DAT-001: registro verificado con vigencia no verificada o con plazo sin verificar
-ok 147 - DAT-001: registro verificado con vigencia no verificada o con plazo sin verificar
+ok 151 - DAT-001: registro verificado con vigencia no verificada o con plazo sin verificar
 # Subtest: DAT-002: plazo verificado sin localizador
-ok 148 - DAT-002: plazo verificado sin localizador
+ok 152 - DAT-002: plazo verificado sin localizador
 # Subtest: DAT-005: aplicabilidad duplicada, plazo anterior a publicación e historial desordenado
-ok 149 - DAT-005: aplicabilidad duplicada, plazo anterior a publicación e historial desordenado
+ok 153 - DAT-005: aplicabilidad duplicada, plazo anterior a publicación e historial desordenado
 # Subtest: IDs duplicados de registros y plazos
-ok 150 - IDs duplicados de registros y plazos
+ok 154 - IDs duplicados de registros y plazos
 # Subtest: DAT-004: tipo de valor incoherente con la unidad; pendiente con valor inventado
-ok 151 - DAT-004: tipo de valor incoherente con la unidad; pendiente con valor inventado
+ok 155 - DAT-004: tipo de valor incoherente con la unidad; pendiente con valor inventado
 # Subtest: cola de pendientes: incorporado sin destino válido
-ok 152 - cola de pendientes: incorporado sin destino válido
+ok 156 - cola de pendientes: incorporado sin destino válido
 # Subtest: SEG-005: el escaneo detecta correos y términos privados en un repositorio de prueba
-ok 153 - SEG-005: el escaneo detecta correos y términos privados en un repositorio de prueba
+ok 157 - SEG-005: el escaneo detecta correos y términos privados en un repositorio de prueba
 # Subtest: DAT-001 (R2): un registro verificado no puede tener un pendiente sustantivo
-ok 154 - DAT-001 (R2): un registro verificado no puede tener un pendiente sustantivo
+ok 158 - DAT-001 (R2): un registro verificado no puede tener un pendiente sustantivo
 # Subtest: DAT-001 (R2): un registro en revisión debe declarar qué elemento sustantivo falta
-ok 155 - DAT-001 (R2): un registro en revisión debe declarar qué elemento sustantivo falta
+ok 159 - DAT-001 (R2): un registro en revisión debe declarar qué elemento sustantivo falta
 # Subtest: DAT-002 (R2): verificado sin evidencia por afirmación, evidencia con fuente ajena o no oficial
-ok 156 - DAT-002 (R2): verificado sin evidencia por afirmación, evidencia con fuente ajena o no oficial
+ok 160 - DAT-002 (R2): verificado sin evidencia por afirmación, evidencia con fuente ajena o no oficial
 # Subtest: DAT-004 (R2): filas de tabla mal formadas, rangos traslapados, límites no crecientes y efecto desconocido
-ok 157 - DAT-004 (R2): filas de tabla mal formadas, rangos traslapados, límites no crecientes y efecto desconocido
+ok 161 - DAT-004 (R2): filas de tabla mal formadas, rangos traslapados, límites no crecientes y efecto desconocido
 # Subtest: DAT-006 (R2): fechas imposibles en historiales y fecha de corte inconsistente
-ok 158 - DAT-006 (R2): fechas imposibles en historiales y fecha de corte inconsistente
+ok 162 - DAT-006 (R2): fechas imposibles en historiales y fecha de corte inconsistente
 # Subtest: JUR-021 (R2): plazo con perfil inexistente, plazo de autoridad asignado a particulares y fecha derivada sin explicación
-ok 159 - JUR-021 (R2): plazo con perfil inexistente, plazo de autoridad asignado a particulares y fecha derivada sin explicación
+ok 163 - JUR-021 (R2): plazo con perfil inexistente, plazo de autoridad asignado a particulares y fecha derivada sin explicación
 # Subtest: SEG-005 (R2): el escaneo cubre package-lock.json, .py, .jsonl y cualquier archivo de texto
-ok 160 - SEG-005 (R2): el escaneo cubre package-lock.json, .py, .jsonl y cualquier archivo de texto
+ok 164 - SEG-005 (R2): el escaneo cubre package-lock.json, .py, .jsonl y cualquier archivo de texto
 # Subtest: vendor/ajv2020.mjs coincide con el SHA-256 declarado en vendor/README.md
-ok 161 - vendor/ajv2020.mjs coincide con el SHA-256 declarado en vendor/README.md
+ok 165 - vendor/ajv2020.mjs coincide con el SHA-256 declarado en vendor/README.md
 # Subtest: la versión incluida es la misma que fija package-lock.json
-ok 162 - la versión incluida es la misma que fija package-lock.json
+ok 166 - la versión incluida es la misma que fija package-lock.json
 # Subtest: Ajv incluido compila y valida un esquema 2020-12
-ok 163 - Ajv incluido compila y valida un esquema 2020-12
+ok 167 - Ajv incluido compila y valida un esquema 2020-12
 # Subtest: si node_modules está instalado, su ajv es la misma versión
-ok 164 - si node_modules está instalado, su ajv es la misma versión # SKIP node_modules no instalado
-# tests 164
+ok 168 - si node_modules está instalado, su ajv es la misma versión # SKIP node_modules no instalado
+# tests 168
 # suites 0
-# pass 162
+# pass 166
 # fail 0
 # cancelled 0
 # skipped 2
 # todo 0
-# duration_ms 2893.725053
+# duration_ms 2694.532709
 ## npm run verify:standalone
 
-> monitor-regulatorio-mexico@0.5.2 verify:standalone
+> monitor-regulatorio-mexico@0.5.3 verify:standalone
 > node scripts/verificar-build.mjs
 
 OK: SHA-256 del HTML coincide con el manifiesto
@@ -358,8 +366,8 @@ OK: Datos incrustados idénticos a data/ (6 archivos)
 OK: Contiene autoría
 OK: Contiene LinkedIn
 OK: Contiene aviso de derechos
-OK: Contiene versión 0.5.2
-Build 0.5.2 generada 2026-12-07T18:53:10.857Z con node v22.23.5, esbuild 0.28.2, ofuscada: true
+OK: Contiene versión 0.5.3
+Build 0.5.3 generada 2026-12-07T22:07:27.749Z con node v22.23.5, esbuild 0.28.2, ofuscada: true
 Verificación de la build OK
 exit 0
 ## npm run build:standalone (se espera fallo: requiere esbuild)

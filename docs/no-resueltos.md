@@ -19,8 +19,9 @@ TEC-019, SEG-005, PRO-003 y QA-002: el auditor no tiene navegador, registro npm 
 
 ## Datos que siguen pendientes por publicaciones o cotejos externos
 
-- **ADU-2026-001 (en revisión):** faltan las infracciones de las fracciones I a III del art. 185 y las disposiciones del transitorio Segundo.
-- **FIS-2027-002 y FIS-2027-005 (en revisión):** sin cambio.
+- **ADU-2026-001 (en revisión):** el art. 185 ya está cotejado; faltan las disposiciones del transitorio Segundo, que deben publicarse a más tardar el 31/12/2026.
+- **FIS-2027-002 y FIS-2027-005:** verificados en v0.5.3.
+- **PEN-FIS-004:** estímulos del Artículo Tercero del decreto de la LISR, localizados y pendientes de análisis.
 - **Salario mínimo 2027:** la CONASAMI lo aprobó el 07/12/2026 (348.12 general; 462.91 ZLFN); falta su publicación en el DOF para cotejarlo e incorporarlo.
 - **UMA 2027, ISN Nuevo León 2027, tarifas de ISR de nómina 2027, RMF 2027 y reglas del art. 78-F:** sin publicación verificada; parámetros sin valor; el simulador de ISR de nómina sigue deshabilitado.
 

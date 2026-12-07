@@ -96,6 +96,14 @@
       "tipo": "verificacion",
       "descripcion": "Cola de investigación (PEN-NOM-001): la CONASAMI aprobó los salarios mínimos 2027 (348.12 general; 462.91 ZLFN). Pendiente de publicación en el DOF; sin cambios en registros verificados ni simuladores.",
       "motivo": "Comunicado oficial de la CONASAMI del 07/12/2026."
+    },
+    {
+      "fecha": "2026-12-07",
+      "version": "0.5.3",
+      "registro": "FIS-2027-002",
+      "tipo": "verificacion",
+      "descripcion": "FIS-2027-002 y FIS-2027-005 pasan a verificados; ADU-2026-001 completa el art. 185 y sigue en revisión por el transitorio Segundo. Nueva línea PEN-FIS-004 (estímulos del Artículo Tercero).",
+      "motivo": "Documentos oficiales aportados por el titular."
     }
   ]
 }

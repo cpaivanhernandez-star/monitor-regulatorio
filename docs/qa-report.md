@@ -1,4 +1,4 @@
-# Reporte de QA — v0.5.2 (R5-001 cerrado; actualización de la cola)
+# Reporte de QA — v0.5.3 (R5-001 cerrado; actualización de la cola)
 
 **Fecha:** 7 de diciembre de 2026 · **Entorno de Claude:** Node 22, npm, Google Chrome sin interfaz vía Playwright, axe-core 4.10.2.
 
@@ -13,10 +13,10 @@ Son corridas de Claude, no de la verificación focalizada posterior a R5. R5 rep
 
 | Prueba | Comando | Resultado | Registro |
 |---|---|---|---|
-| Validación de esquemas, integridad y reglas de evidencia | `npm run validate` | OK: 29 registros (26 verificados, 3 en revisión), 18 pendientes activos y 5 incorporados, 33 fuentes, 35 parámetros | `01-validacion-datos.txt` |
+| Validación de esquemas, integridad y reglas de evidencia | `npm run validate` | OK: 29 registros (28 verificados, 1 en revisión), 19 pendientes activos y 5 incorporados, 33 fuentes, 35 parámetros | `01-validacion-datos.txt` |
 | Escaneo de privacidad de **todo** el proyecto con la lista del titular (69 términos por variable de entorno, ampliada el 07/12/2026), ejecutado al final | `PRIVACY_TERMS=… npm run validate` | 0 coincidencias; sin RFC, CURP ni correos fuera de la excepción de licencia documentada | `02-escaneo-privacidad.txt` |
-| Suite completa con dependencias instaladas | `npm test` | **164 pruebas: 164 aprobadas, 0 fallidas, 0 omitidas** | `03-pruebas.txt` |
-| Suite completa **sin `node_modules` ni `npm ci`** (entorno del auditor) | `npm run validate`, `npm test`, `npm run verify:standalone` | Validación OK. **164 pruebas: 162 aprobadas, 0 fallidas, 2 omitidas con su motivo** (n.º 58, reconstrucción con esbuild: no instalado; n.º 164, versión de Ajv de `node_modules`: no instalado). Verificación OK. `build:standalone` falla como se espera sin esbuild. | `03b-sin-dependencias.txt` |
+| Suite completa con dependencias instaladas | `npm test` | **168 pruebas: 168 aprobadas, 0 fallidas, 0 omitidas** | `03-pruebas.txt` |
+| Suite completa **sin `node_modules` ni `npm ci`** (entorno del auditor) | `npm run validate`, `npm test`, `npm run verify:standalone` | Validación OK. **168 pruebas: 166 aprobadas, 0 fallidas, 2 omitidas con su motivo** (n.º 58, reconstrucción con esbuild: no instalado; n.º 168, versión de Ajv de `node_modules`: no instalado). Verificación OK. `build:standalone` falla como se espera sin esbuild. | `03b-sin-dependencias.txt` |
 | Navegador, versión modular: 15 módulos, escritorio claro (1280×900) y móvil oscuro (390×844) | `python3 docs/evidencia/scripts/e2e_v051.py <url> <carpeta>` | 30 cargas; 0 errores o advertencias de consola; 0 violaciones de CSP; 0 desbordes; 0 violaciones axe (WCAG 2.0/2.1/2.2 A y AA) | `04-navegador-modular.json` |
 | Navegador, archivo único (build de publicación) | ídem | Mismos resultados | `05-navegador-build-autocontenida.json` |
 | CSP negativa, copia con atribución y host no autorizado | `csp_neg.py` | El script inyectado no se ejecuta y se reporta el bloqueo; al copiar se añade la atribución; en un host no autorizado aparece "Copia no autorizada" | `06-csp-y-proteccion.json` |
@@ -24,7 +24,7 @@ Son corridas de Claude, no de la verificación focalizada posterior a R5. R5 rep
 | Dependencias | `npm audit` | 0 vulnerabilidades | `08-npm-audit.txt` |
 | Hosts autorizados, build de publicación (PRO-002) | `prot.py` | Bloquea `evil-copia.example.com`, `otro-usuario.github.io`, `cpaivanhernandez-star.github.io.evil.example`, `abc123.claudeusercontent.com` y `claude.ai`; permite solo el dominio del titular | `09-dominios-autorizados.jsonl` |
 
-### Desglose de las 164 pruebas (salida real de `node --test`)
+### Desglose de las 168 pruebas (salida real de `node --test`)
 
 | Archivo | Pruebas | Cubre |
 |---|---:|---|
@@ -33,6 +33,7 @@ Son corridas de Claude, no de la verificación focalizada posterior a R5. R5 rep
 | `tests/regresion-r3.test.mjs` | 16 | **Nuevo.** R3-001 (condiciones con tres estados, perfiles vacíos, PLD por actividad vulnerable), JUR-011 (P5, P10, P12, P15, P23, empresas especializadas, titular de marca), R3-002 (SBC 200.49 sin clasificación determinada), R3-003 (cumplimiento anticipado y obligación continua), R2-001, JUR-020, negativas del validador para condiciones y build de revisión rechazada (PRO-002). |
 | `tests/regresion-r4.test.mjs` | 20 | **Nuevo.** 15 por los hallazgos de R4 y 5 por la revisión cruzada previa a R5 (redacción del Décimo Primero y del Quinto, observación de FIS-2027-010, obligaciones continuas en vigor, condicionados marcados o transcurridos, exposición de la entidad colegiada). R4-001 (cinco reportes del art. 67, destinatarios, periodicidad, fechas derivadas fuera del ICS, alcance del Quinto, evidencia y pendiente de interpretación), R4-002 (obligación continua antes, el día y después de su fecha; entrega única anticipada y cumplida; manual de PLD), R4-003 (consistencia documental del art. 153), R4-004 (art. 41 y transitorio Tercero), R4-005 (aviso de condicionados con próximo plazo, vencidos y condicionados a la vez, interfaz). |
 | `tests/regresion-r5.test.mjs` | 7 | **Nuevo.** R5-001: cinco figuras exceptuadas del A-2701 en P10, P24 y evidencia; condición ternaria; IFPE que actúa como emisor; emisor, adquirente y agregador no exceptuados (Sí / No sé / No); Serie R24 sin cambio; ICS de P10 y checklist; validador de perfiles exceptuados. |
+| `tests/regresion-v053.test.mjs` | 4 | **Nuevo (v0.5.3).** FIS-2027-005 y FIS-2027-002 verificados con evidencia; ADU-2026-001 con art. 185 y aún en revisión; PEN-FIS-004 en la cola. |
 | `tests/validador.test.mjs` | 19 | Negativas del validador. |
 | `tests/seguridad.test.mjs` | 14 | +1: el modo de publicación rechaza los hosts de Claude. |
 | `tests/datos.test.mjs` | 10 | Regresión de v0.1.0 y v0.2.0 (29 registros y todos sus plazos conservados). |

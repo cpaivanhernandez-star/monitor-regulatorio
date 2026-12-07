@@ -143,7 +143,7 @@
  },
  "i": {
   "ficha_abre": true,
-  "ficha_tiene_pendientes_o_localizador": 10,
+  "ficha_tiene_pendientes_o_localizador": 11,
   "busqueda": [
    11,
    1
@@ -168,8 +168,8 @@
   "indice": {
    "top_con_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
    "top_sin_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
-   "resumen": "Bajo: 5 · Medio: 3 · Alto: 4 · Crítico: 2 · No determinado: 15 · 1 con sustento provisional",
-   "provisional": 6
+   "resumen": "Bajo: 5 · Medio: 3 · Alto: 4 · Crítico: 2 · No determinado: 15",
+   "provisional": 2
   },
   "formato_captura": {
    "x-i": "120,000,000",
@@ -204,7 +204,7 @@
   "isr_deshabilitado": 1,
   "storage_sin_recordar": [],
   "ics": {
-   "eventos": 70,
+   "eventos": 71,
    "inicio": true,
    "max_octetos": 75,
    "uids_unicos": true

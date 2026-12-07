@@ -85,7 +85,8 @@ test('DAT-001 (R2): un registro verificado no puede tener un pendiente sustantiv
 });
 test('DAT-001 (R2): un registro en revisión debe declarar qué elemento sustantivo falta', () => {
   // v0.4.0: PLD-2026-002 pasó a verificada (JUR-020); se usa otro registro en revisión con la misma regla.
-  const d = copia(); reg(d, 'FIS-2027-002').elementos_pendientes = []; espera(d, /en revisión sin declarar/);
+  // v0.5.3: FIS-2027-002 pasó a verificada (cotejo con la LISR vigente); se usa ADU-2026-001, que sigue en revisión.
+  const d = copia(); reg(d, 'ADU-2026-001').elementos_pendientes = []; espera(d, /en revisión sin declarar/);
 });
 test('DAT-002 (R2): verificado sin evidencia por afirmación, evidencia con fuente ajena o no oficial', () => {
   const d = copia(); reg(d, 'FIS-2027-008').evidencia = []; espera(d, /verificada sin evidencia por afirmación/);

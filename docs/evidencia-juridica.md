@@ -1,6 +1,14 @@
-# Evidencia oficial de las correcciones jurídicas (v0.5.1)
+# Evidencia oficial de las correcciones jurídicas (v0.5.3)
 
-Fechas de consulta: 6 y 7 de diciembre de 2026. `dof.gob.mx` bloquea la lectura automatizada; se usaron SIDOF (Secretaría de Gobernación, que publica el mismo texto del DOF), el Banco de México y la Cámara de Diputados. Las citas textuales son breves; lo demás es paráfrasis del texto oficial. Las tablas de anexos se generan desde `data/` con `herramientas/evidencia_juridica_v051.py` (fuera del ZIP); si el dato cambia, se regeneran.
+Fechas de consulta: 6 y 7 de diciembre de 2026. `dof.gob.mx` bloquea la lectura automatizada; se usaron SIDOF (Secretaría de Gobernación, que publica el mismo texto del DOF), el Banco de México y la Cámara de Diputados. Las citas textuales son breves; lo demás es paráfrasis del texto oficial. Las tablas de anexos se generan desde `data/` con `herramientas/evidencia_juridica_v053.py` (fuera del ZIP); si el dato cambia, se regeneran.
+
+## 00. Cotejo v0.5.3 con documentos aportados por el titular (07/12/2026)
+
+| ID | Registro o dato | Disposición | Fuente oficial | Resultado del cotejo |
+|---|---|---|---|---|
+| FIS-2027-005 | Ley Federal de Derechos 2027 | Artículo Único; transitorios Primero a Tercero | [F-DOF-5803759](https://sidof.segob.gob.mx/notas/docFuente/5803759) | Texto del decreto (SIDOF) aportado por el titular: vigencia "a partir del 1 de enero de 2027" (Primero); el derecho de inspección y vigilancia de AFORES no puede ser inferior al del ejercicio anterior (Segundo); en 2027 no se actualizan las cuotas de los arts. 244-A y 244-H y se pagan las de 2026 (Tercero). Cuotas de ejemplo: art. 8o. fr. I $1,158.00; art. 22 fr. III inciso d) $1,639.80. Publicación del 13/11/2026 confirmada en la Cámara de Diputados (Decreto 63). Pasa a verificado. |
+| FIS-2027-002 | LISR arts. 22, 36, 74, 77, 78, 209 y 214 | Artículo Primero; Artículo Segundo fr. IV y VI; transitorio Único | [F-CD-LISR-2026](https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf) | Texto vigente de la LISR (Cámara de Diputados, última reforma DOF 13-11-2026), con cada párrafo marcado "DOF 13-11-2026" y el decreto con sus transitorios. Se cotejaron las reformas a los arts. 22, 77, 78, 209 y 214, la derogación del art. 36 fr. III párrafo cuarto y del art. 74 párrafo segundo, y el Artículo Segundo fr. IV y VI. Pasa a verificado. El Artículo Tercero (estímulos) se registró en la cola como PEN-FIS-004. |
+| ADU-2026-001 | Ley Aduanera art. 185 fr. I a III | Arts. 184 fr. I, III y IV; 185 fr. I a III; transitorios del decreto DOF 23-10-2026 | [F-CD-LADUA-2026](https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf) | Texto vigente (Cámara de Diputados, última reforma DOF 23-10-2026): multas de $4,790.00 a $7,190.00, $2,640.00 a $3,750.00 por documento y $4,520.00 a $7,560.00; cada fracción añade, para hidrocarburos y petrolíferos, multa del 50% al 100% del valor comercial. El transitorio Segundo exige publicar las disposiciones del art. 151 fr. VII a más tardar el 31/12/2026; al 07/12/2026 no se localizaron. Sigue en revisión. |
 
 ## 0. Cotejo de la remediación focalizada R5 (07/12/2026)
 
@@ -52,9 +60,7 @@ La fila JUR-020 de R2 se sustituye por las de las secciones 1 y 2. La fila JUR-0
 
 | Registro | Motivo | Tratamiento |
 |---|---|---|
-| ADU-2026-001 | Las infracciones de las fr. I a III del art. 185 no aparecen en el decreto; faltan las disposiciones del transitorio Segundo. | En revisión. |
-| FIS-2027-002 | Porcentajes del art. 209 y texto de los arts. 22, 77, 78 y 214 sin cotejo literal. | En revisión. |
-| FIS-2027-005 | Vigencia y cuotas del decreto de la LFD. | En revisión. |
+| ADU-2026-001 | Disposiciones del transitorio Segundo (art. 151 fr. VII), no publicadas al 07/12/2026. | En revisión. |
 
 ## Anexo A. Plazos verificados: naturaleza, condiciones, destinatarios y localizador (generado desde `data/reformas.json`)
 
@@ -74,6 +80,7 @@ La fila JUR-020 de R2 se sustituye por las de las secciones 1 y 2. La fila JUR-0
 | FIS-2027-003-P3 | 2027-12-31 | Obligación | — | según aplicabilidad | Artículo Segundo transitorio, fr. V | F-DOF-5803758 |
 | FIS-2027-004-P1 | 2027-01-01 | Vigencia | — | según aplicabilidad | Transitorio Primero | F-CD-LIF2027 |
 | FIS-2027-004-P2 | 2027-07-01 | Vigencia | — | según aplicabilidad | Transitorio Primero | F-CD-LIF2027 |
+| FIS-2027-005-P1 | 2027-01-01 | Vigencia | — | según aplicabilidad | Transitorio Primero | F-DOF-5803759 |
 | FIS-2027-006-P1 | 2027-01-01 | Vigencia | — | según aplicabilidad | Transitorio Único | F-DOF-5803758 |
 | FIS-2027-007-P1 | 2027-01-01 | Vigencia | — | según aplicabilidad | Transitorio Único | F-DOF-5803758 |
 | FIS-2027-008-P1 | 2027-01-01 | Vigencia | — | según aplicabilidad | Transitorio Único | F-DOF-5803758 |
@@ -209,12 +216,26 @@ La fila JUR-020 de R2 se sustituye por las de las secciones 1 y 2. La fila JUR-0
 | FIS-2027-001 | Pérdidas amortizables hasta 50% de la utilidad fiscal | Arts. 78-C y 78-D | F-DOF-5803758 |
 | FIS-2027-001 | Exclusiones | Art. 78-E fr. I a IX | F-DOF-5803758 |
 | FIS-2027-001 | Factores 1.0658 y 2.6162 para el coeficiente de 2027 | Artículo Segundo transitorio, fr. I | F-DOF-5803758 |
+| FIS-2027-002 | Intereses devengados no pagados e IVA de pasivos capitalizados no forman parte del costo de acciones; aportaciones en especie de cuentas por cobrar se suman al cobrarse | Art. 22, fr. II inciso a), párrafos tercero y cuarto (adicionados) | F-CD-LISR-2026 |
+| FIS-2027-002 | La utilidad fiscal neta resta las partidas no deducibles y las que no cumplan requisitos fiscales | Art. 77, párrafo tercero, fr. II, y párrafo quinto | F-CD-LISR-2026 |
+| FIS-2027-002 | Las reglas del art. 78 aplican al reembolso, la amortización de pérdidas o la reducción de capital, haya o no cancelación de acciones | Art. 78, párrafos décimo primero y décimo séptimo | F-CD-LISR-2026 |
+| FIS-2027-002 | Se derogan el art. 36 fr. III párrafo cuarto y el art. 74 párrafo segundo | Decreto DOF 13-11-2026, Artículo Primero | F-CD-LISR-2026 |
+| FIS-2027-002 | Porcientos del art. 209, p. ej.: B fr. VI 50% automóviles, autobuses, camiones de carga; B fr. VII 100% equipo de cómputo; C fr. XIV 40% otras actividades | Art. 209, párrafo segundo, apartados A, B y C | F-CD-LISR-2026 |
+| FIS-2027-002 | Quien deje el régimen cumple con el Título II a partir del ejercicio inmediato siguiente | Art. 214, párrafo primero | F-CD-LISR-2026 |
+| FIS-2027-002 | Las inversiones realizadas hasta el 31/12/2026 conservan los porcientos de deducción que correspondían | Decreto DOF 13-11-2026, Artículo Segundo fr. IV | F-CD-LISR-2026 |
+| FIS-2027-002 | Tratamientos que no pueden aplicarse con los estímulos de los arts. 189, 190, 202 y 203: maquila (art. 182) y fideicomisos inmobiliarios (art. 187) | Decreto DOF 13-11-2026, Artículo Segundo fr. VI | F-CD-LISR-2026 |
+| FIS-2027-002 | El decreto entra en vigor el 1 de enero de 2027 | Decreto DOF 13-11-2026, transitorio Único | F-CD-LISR-2026 |
 | FIS-2027-003 | Derogación del Capítulo VI del Título II | Decreto, arts. 59 a 71 | F-DOF-5803758 |
 | FIS-2027-003 | Desintegración al 01/01/2027 y pagos al 31/03 y 31/12/2027 | Artículo Segundo transitorio, fr. V | F-DOF-5803758 |
 | FIS-2027-004 | Recargos por prórroga 1.38% mensual | LIF 2027 art. 11 fr. I | F-CD-LIF2027 |
 | FIS-2027-004 | Recargos por pago a plazos 1.42%, 1.63% y 1.97% | LIF 2027 art. 11 fr. II | F-CD-LIF2027 |
 | FIS-2027-004 | Retención anual sobre intereses 0.68% | LIF 2027 art. 24 | F-CD-LIF2027 |
 | FIS-2027-004 | Vigencia 01/01/2027; art. 25 fr. XIX desde 01/07/2027 | LIF 2027 transitorio Primero | F-CD-LIF2027 |
+| FIS-2027-005 | El decreto entra en vigor el 1 de enero de 2027 | Transitorio Primero | F-DOF-5803759 |
+| FIS-2027-005 | Visitante sin permiso para realizar actividades remuneradas: $1,158.00 | Art. 8o. fr. I | F-DOF-5803759 |
+| FIS-2027-005 | Visas ordinarias en pasaportes extranjeros: $1,639.80 | Art. 22 fr. III inciso d) | F-DOF-5803759 |
+| FIS-2027-005 | El derecho de inspección y vigilancia de AFORES e instituciones similares no podrá ser inferior al pagado en el ejercicio inmediato anterior | Transitorio Segundo (art. 31-B fr. I) | F-DOF-5803759 |
+| FIS-2027-005 | En 2027 las cuotas de los arts. 244-A y 244-H no se actualizan y los concesionarios pagan los derechos vigentes en 2026 | Transitorio Tercero | F-DOF-5803759 |
 | FIS-2027-006 | Límite de 5 millones de pesos | Art. 113-E | F-DOF-5803758 |
 | FIS-2027-006 | Tablas mensual y anual de tasas | Art. 113-F | F-DOF-5803758 |
 | FIS-2027-007 | Límite de 50 millones de pesos para personas morales constituidas solo por personas físicas | Art. 206 párr. primero | F-DOF-5803758 |
@@ -280,7 +301,6 @@ La fila JUR-020 de R2 se sustituye por las de las secciones 1 y 2. La fila JUR-0
 
 | Registro | Estado | Alcance | Descripción |
 |---|---|---|---|
-| ADU-2026-001 | requiere_revision | sustantivo | Infracciones tipificadas en las fracciones I a III del art. 185 (el decreto solo publica el párrafo añadido). |
 | ADU-2026-001 | requiere_revision | sustantivo | Disposiciones de las autoridades aduaneras del transitorio Segundo (mercancías y procedimiento del art. 151 fr. VII). |
 | CNT-2024-001 | verificada | accesorio | Cotejo detallado del contenido de la norma (solo se sintetiza). |
 | CNT-2024-002 | verificada | accesorio | Vigencia de las modificaciones posteriores a la NIIF 19. |
@@ -288,10 +308,10 @@ La fila JUR-020 de R2 se sustituye por las de las secciones 1 y 2. La fila JUR-0
 | CNT-2025-004 | verificada | accesorio | Requisitos de aplicación anticipada (p. ej., si B-1 y B-3 deben adoptarse en conjunto): la carta no los menciona y la ficha no los afirma; están en el Libro NIF 2026. |
 | FIS-2027-001 | verificada | accesorio | Reglas del SAT que emita conforme al art. 78-F (RMF 2027). |
 | FIS-2027-001 | verificada | interpretacion | Interpretación del requisito 'que determinen utilidad fiscal del ejercicio' (art. 78-A). |
-| FIS-2027-002 | requiere_revision | sustantivo | Porcentajes del art. 209 y texto de los arts. 22, 77, 78 y 214 sin cotejo literal. |
+| FIS-2027-002 | verificada | accesorio | La ficha cita ejemplos de los porcientos del art. 209; la lista completa se consulta en la fuente. |
 | FIS-2027-003 | verificada | interpretacion | Ejercicio concreto al que corresponde el 'tercer ejercicio inmediato anterior' (el texto no lo expresa). |
 | FIS-2027-003 | verificada | interpretacion | Aplicación de la actualización al pago del 31/03/2027 (el texto no lo dice expresamente). |
-| FIS-2027-005 | requiere_revision | sustantivo | Vigencia y cuotas del decreto. |
+| FIS-2027-005 | verificada | accesorio | La ficha no transcribe cada cuota del decreto; se consultan en la fuente. |
 | FIS-2027-006 | verificada | accesorio | Requisitos y exclusiones del régimen fuera del umbral (no transcritos). |
 | FIS-2027-007 | verificada | accesorio | Fracciones de exclusión del art. 206 no transcritas. |
 | FIS-2027-008 | verificada | accesorio | Umbrales y excepciones de la fr. XXXII no transcritos. |

@@ -39,11 +39,11 @@
       "id": "F-DOF-5803759",
       "emisor": "Presidencia de la República / DOF",
       "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos",
-      "url": "https://sidof.segob.gob.mx/notas/5803759",
-      "url_alterna": null,
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5803759",
+      "url_alterna": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm",
       "fecha_publicacion": "2026-11-13",
-      "fecha_consulta": "2026-12-06",
-      "localizador": "Ficha de publicación SIDOF; transitorios no revisados en esta versión",
+      "fecha_consulta": "2026-12-07",
+      "localizador": "Artículo Único (artículos reformados, adicionados y derogados, con cuotas); transitorios Primero a Tercero",
       "alcance_probatorio": "oficial_texto_publicado"
     },
     {
@@ -364,6 +364,28 @@
       "fecha_consulta": "2026-12-07",
       "localizador": "Tabla de documentos promulgados: documento, vigencia y ubicación",
       "alcance_probatorio": "oficial_emisor"
+    },
+    {
+      "id": "F-CD-LISR-2026",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Ley del Impuesto sobre la Renta (texto vigente; última reforma DOF 13-11-2026), con el decreto de reforma y sus transitorios",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
+      "url_alterna": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr.htm",
+      "fecha_publicacion": "2026-11-13",
+      "fecha_consulta": "2026-12-07",
+      "localizador": "Arts. 22, 36, 74, 77, 78, 209 y 214 (marcas \"DOF 13-11-2026\"); decreto DOF 13-11-2026: Artículo Primero, Artículo Segundo fr. IV y VI, Artículo Tercero, transitorio Único",
+      "alcance_probatorio": "oficial_compilacion"
+    },
+    {
+      "id": "F-CD-LADUA-2026",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Ley Aduanera (texto vigente; última reforma DOF 23-10-2026)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf",
+      "url_alterna": "https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm",
+      "fecha_publicacion": "2026-10-23",
+      "fecha_consulta": "2026-12-07",
+      "localizador": "Arts. 184 fr. I, III y IV; 185 fr. I a III (multas y párrafos adicionados DOF 23-10-2026); transitorios del decreto DOF 23-10-2026",
+      "alcance_probatorio": "oficial_compilacion"
     }
   ]
 }

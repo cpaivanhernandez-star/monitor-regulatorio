@@ -1,6 +1,6 @@
 # Informe de alcance y fuentes verificadas
 
-**Fecha de corte:** 6 de diciembre de 2026 · **Versión del dataset:** 0.5.1 (esquema 3.0.0; cotejo al 7 de diciembre de 2026)
+**Fecha de corte:** 6 de diciembre de 2026 · **Versión del dataset:** 0.5.3 (esquema 3.0.0; cotejo al 7 de diciembre de 2026)
 
 ## Metodología
 
@@ -15,7 +15,7 @@
 
 **Límites de acceso.** `dof.gob.mx` bloquea la lectura automatizada; se usó SIDOF (`sidof.segob.gob.mx`), que publica el mismo texto. La tabla de cesantía y vejez del 16/12/2020 está publicada como imagen; se cotejó el 07/12/2026 contra el PDF del decreto aportado por el titular (16 porcentajes 2026 y 2027 coinciden).
 
-## Registros verificados (26)
+## Registros verificados (28)
 
 | ID | Disposición | Publicación | Vigencia | Pendientes declarados (alcance) |
 |---|---|---|---|---|
@@ -24,8 +24,10 @@
 | CNT-2025-003 | NIIF para las PYMES — tercera edición | 27/02/2025 | 01/01/2027 | Cotejo detallado del contenido de la norma (solo se sintetiza). (accesorio) |
 | CNT-2025-004 | NIF B-1 y NIF B-3 (nuevas): bases de preparación y estado de resultado integral | 18/12/2025 | 01/01/2028 | Requisitos de aplicación anticipada (p. ej., si B-1 y B-3 deben adoptarse en conjunto): la carta no los menciona y la ficha no los afirma; están en el Libro NIF 2026. (accesorio) |
 | FIS-2027-001 | LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F) | 13/11/2026 | 01/01/2027 | Reglas del SAT que emita conforme al art. 78-F (RMF 2027). (accesorio); Interpretación del requisito 'que determinen utilidad fiscal del ejercicio' (art. 78-A). (interpretación) |
+| FIS-2027-002 | LISR 2027: otras modificaciones (arts. 22, 36, 74, 77, 78, 209 y 214; transitorio II fr. IV y VI) | 13/11/2026 | 01/01/2027 | La ficha cita ejemplos de los porcientos del art. 209; la lista completa se consulta en la fuente. (accesorio) |
 | FIS-2027-003 | Derogación del régimen opcional para grupos de sociedades (LISR Título II, Cap. VI) y desintegración | 13/11/2026 | 01/01/2027 | Ejercicio concreto al que corresponde el 'tercer ejercicio inmediato anterior' (el texto no lo expresa). (interpretación); Aplicación de la actualización al pago del 31/03/2027 (el texto no lo dice expresamente). (interpretación) |
 | FIS-2027-004 | Ley de Ingresos de la Federación 2027: vigencia, retención sobre intereses, recargos y IEPS combustibles | 13/11/2026 | 01/01/2027 | — |
+| FIS-2027-005 | Reforma a la Ley Federal de Derechos para 2027 | 13/11/2026 | 01/01/2027 | La ficha no transcribe cada cuota del decreto; se consultan en la fuente. (accesorio) |
 | FIS-2027-006 | RESICO personas físicas: límite de 5 mdp y tablas mensual y anual (arts. 113-E, 113-F y 113-H) | 13/11/2026 | 01/01/2027 | Requisitos y exclusiones del régimen fuera del umbral (no transcritos). (accesorio) |
 | FIS-2027-007 | RESICO personas morales: límite de 50 mdp (art. 206) | 13/11/2026 | 01/01/2027 | Fracciones de exclusión del art. 206 no transcritas. (accesorio) |
 | FIS-2027-008 | Límite a la deducción de intereses netos: 20% de la utilidad fiscal ajustada (art. 28 fr. XXXII) | 13/11/2026 | 01/01/2027 | Umbrales y excepciones de la fr. XXXII no transcritos. (accesorio) |
@@ -46,13 +48,17 @@
 | PLD-2026-003 | Acuerdo 115/2026: modificación integral de las Reglas de carácter general de la LFPIORPI | 07/08/2026 | 30/11/2026 | — |
 | RET-2020-001 | Cuota patronal de cesantía en edad avanzada y vejez: escalón 2027 por rango de SBC | 16/12/2020 | 01/01/2021 | — |
 
-## Registros que requieren revisión (3)
+## Registros que requieren revisión (1)
 
 | ID | Disposición | Qué falta |
 |---|---|---|
-| ADU-2026-001 | Reforma a la Ley Aduanera: valoración, embargo precautorio y sanciones | Infracciones tipificadas en las fracciones I a III del art. 185 (el decreto solo publica el párrafo añadido).; Disposiciones de las autoridades aduaneras del transitorio Segundo (mercancías y procedimiento del art. 151 fr. VII). |
-| FIS-2027-002 | LISR 2027: otras modificaciones (arts. 22, 36, 74, 77, 78, 209 y 214; transitorio II fr. IV y VI) | Porcentajes del art. 209 y texto de los arts. 22, 77, 78 y 214 sin cotejo literal. |
-| FIS-2027-005 | Reforma a la Ley Federal de Derechos para 2027 | Vigencia y cuotas del decreto. |
+| ADU-2026-001 | Reforma a la Ley Aduanera: valoración, embargo precautorio y sanciones | Disposiciones de las autoridades aduaneras del transitorio Segundo (mercancías y procedimiento del art. 151 fr. VII). |
+
+## Cambios en v0.5.3
+
+- FIS-2027-002 (LISR) y FIS-2027-005 (LFD) pasan a verificados tras el cotejo con documentos oficiales.
+- ADU-2026-001 completa el art. 185; sigue en revisión hasta que se publiquen las disposiciones del transitorio Segundo.
+- Nueva línea en la cola: PEN-FIS-004 (estímulos del Artículo Tercero del decreto de la LISR).
 
 ## Cambios en v0.5.1 (auditoría R5, remediación focalizada)
 

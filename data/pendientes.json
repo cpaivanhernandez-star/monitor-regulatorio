@@ -25,7 +25,7 @@
       "materia": "FIS",
       "titulo": "Cifras exactas de RESICO y del límite de intereses 2027",
       "descripcion": "Cotejar arts. 113-E, 113-F, 113-H y 28 fr. XXXII contra el decreto.",
-      "motivo": "Cifras de RESICO, intereses y anticipos cotejadas e incorporadas (FIS-2027-006 a FIS-2027-009); queda el art. 153 (FIS-2027-010) y los arts. del FIS-2027-002.",
+      "motivo": "Cifras de RESICO, intereses y anticipos cotejadas e incorporadas (FIS-2027-006 a FIS-2027-009); art. 153 (FIS-2027-010) y los artículos de FIS-2027-002 cotejados el 07/12/2026.",
       "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5803758",
       "esperado": "Revisión interna",
       "prioridad": "alta",
@@ -352,6 +352,22 @@
         "CNT-2025-004"
       ],
       "estado_publicacion": "no_localizada",
+      "estado_analisis": "sin_analizar",
+      "incorporado_en": null
+    },
+    {
+      "id": "PEN-FIS-004",
+      "materia": "FIS",
+      "titulo": "Estímulos fiscales de vigencia transitoria del decreto LISR 2027 (Artículo Tercero)",
+      "descripcion": "El Artículo Tercero del decreto de la LISR (DOF 13/11/2026) establece estímulos fiscales: apartado A, \"Plan México\" y economía circular; apartado B, región sureste.",
+      "motivo": "Localizado al cotejar FIS-2027-002 el 07/12/2026; el monitor no lo incorpora todavía. Requiere lectura completa de requisitos, beneficiarios y plazos.",
+      "fuente_a_consultar": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
+      "esperado": "Publicado; pendiente de análisis",
+      "prioridad": "media",
+      "relacionado": [
+        "FIS-2027-002"
+      ],
+      "estado_publicacion": "localizada",
       "estado_analisis": "sin_analizar",
       "incorporado_en": null
     }

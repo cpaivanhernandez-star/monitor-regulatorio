@@ -10,7 +10,7 @@ La columna "R4" reproduce el dictamen de ChatGPT sobre v0.4.0. El dictamen de R5
 | 2 | Inventario JSON y pendientes | Cumple estructuralmente; cobertura semántica parcial | Art. 67 completo; sujeto del art. 41; pendiente de interpretación declarado | `data/`, validador, `regresion-r4` |
 | 3 | Aplicación funcional y código | Cumple pruebas técnicas; navegador limitado | Corrección ejecutada para R4-002 y R4-005 (pendiente de verificación R5); navegador de Claude sin errores | `04`, `05` |
 | 4 | README local y GitHub Pages | Documentado; despliegue pendiente | Sin cambio: despliegue no autorizado (regla 13) | `README.md` |
-| 5 | CHANGELOG, esquemas, pruebas y workflow | Parcial: CI y reconstrucción no certificadas | v0.5.1: 164 pruebas; sin red: 162 aprobadas y 2 omitidas con motivo. CI no ejecutado | `03`, `03b` |
+| 5 | CHANGELOG, esquemas, pruebas y workflow | Parcial: CI y reconstrucción no certificadas | v0.5.3: 168 pruebas; sin red: 166 aprobadas y 2 omitidas con motivo. CI no ejecutado | `03`, `03b` |
 | 6 | ZIP sin secretos ni información privada | Integridad aprobada; privacidad específica no certificada | Escaneo de todo el proyecto con la lista privada del titular (12 términos): 0 coincidencias. El auditor no puede reproducirlo | `02` |
 | 7 | Reporte QA y evidencias | Cumple documentalmente | Conteos tomados de la salida real; ajustes de pruebas documentados | `qa-report.md` |
 

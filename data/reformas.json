@@ -111,18 +111,15 @@
       ],
       "sanciones": [],
       "fuentes": [
-        "F-SIDOF-5802077"
+        "F-SIDOF-5802077",
+        "F-CD-LADUA-2026"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
-      "observaciones": "Contenido cotejado contra el texto publicado en SIDOF.",
+      "fecha_ultima_verificacion": "2026-12-07",
+      "observaciones": "Art. 185 cotejado el 07/12/2026 contra el texto vigente (Cámara de Diputados). Sigue en revisión hasta que se publiquen las disposiciones del transitorio Segundo (plazo: 31/12/2026).",
       "impacto": 3,
       "conflictos": [],
       "opinion": null,
       "elementos_pendientes": [
-        {
-          "descripcion": "Infracciones tipificadas en las fracciones I a III del art. 185 (el decreto solo publica el párrafo añadido).",
-          "alcance": "sustantivo"
-        },
         {
           "descripcion": "Disposiciones de las autoridades aduaneras del transitorio Segundo (mercancías y procedimiento del art. 151 fr. VII).",
           "alcance": "sustantivo"
@@ -138,9 +135,20 @@
           "fecha": "2026-12-06",
           "tipo": "correccion",
           "descripcion": "Supuestos de los arts. 144, 151, 154, 177 y 185 precisados con el texto oficial; plazo del transitorio Segundo marcado como de autoridad; pasa a \"requiere revisión\" (R2-002)."
+        },
+        {
+          "fecha": "2026-12-07",
+          "tipo": "verificacion",
+          "descripcion": "Multas del art. 185 fr. I a III y párrafos adicionados cotejados; queda pendiente solo el transitorio Segundo."
         }
       ],
-      "evidencia": []
+      "evidencia": [
+        {
+          "afirmacion": "Art. 185 (multas de las infracciones del art. 184): fr. I $4,790.00 a $7,190.00 (omitir transmitir información, fr. I del 184); fr. II $2,640.00 a $3,750.00 por documento (datos inexactos, fr. III); fr. III $4,520.00 a $7,560.00 (regulaciones no arancelarias, fr. IV). En cada fracción, tratándose de hidrocarburos y petrolíferos, multa del 50% al 100% del valor comercial de las mercancías (párrafos adicionados DOF 23-10-2026)",
+          "localizador": "Arts. 184 fr. I, III y IV; 185 fr. I a III",
+          "fuente": "F-CD-LADUA-2026"
+        }
+      ]
     },
     {
       "id": "CNT-2024-001",
@@ -865,13 +873,13 @@
       ],
       "ordenamiento": "Ley del Impuesto sobre la Renta",
       "articulos": [
-        "22",
-        "36 fr. III (derogado párr.)",
-        "74 (derogado párr.)",
-        "77",
-        "78",
-        "209",
-        "214"
+        "22 (párr. noveno reformado; fr. II inciso a), párrafos tercero y cuarto adicionados)",
+        "36 fr. III (párrafo cuarto derogado)",
+        "74 (párrafo segundo derogado)",
+        "77 (párr. tercero fr. II y párr. quinto)",
+        "78 (párrafos décimo primero y décimo séptimo)",
+        "209 (porcientos de deducción, apartados A, B y C)",
+        "214 (párrafo primero)"
       ],
       "transitorios": [
         "Artículo Segundo, fr. IV (inversiones hasta 31/12/2026)",
@@ -900,11 +908,11 @@
         }
       ],
       "estado_juridico": "publicada",
-      "estado_verificacion": "requiere_revision",
+      "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": null,
-      "resumen": "Cambios restantes del decreto: reducciones de capital y cuenta de capital de aportación (arts. 22, 77 y 78), porcentajes de deducción de inversiones (art. 209; inversiones hasta el 31/12/2026 conservan los porcentajes anteriores, transitorio II fr. IV) y régimen del Capítulo correspondiente (art. 214). RESICO, intereses, anticipos y pagos al extranjero se separaron en FIS-2027-006 a FIS-2027-009.",
+      "despues": "Art. 22: no forman parte del costo comprobado de adquisición de acciones los intereses devengados no pagados ni el IVA de pasivos capitalizados; las aportaciones en especie de cuentas por cobrar, derechos de cobro o títulos de crédito se suman hasta que se cobren en efectivo. Art. 77: la utilidad fiscal neta resta las partidas no deducibles (con las excepciones del art. 28 fr. VIII y IX y la PTU) y las que no cumplan requisitos fiscales; la cuenta de capital de aportación excluye intereses e IVA de pasivos capitalizados y suma los aumentos al pagarse efectivamente, con soporte conforme al CFF. Art. 78: las reglas de reducción de capital aplican al reembolso, a la amortización de pérdidas y a la reducción de capital, haya o no cancelación de acciones. Se derogan el art. 36 fr. III párrafo cuarto y el art. 74 párrafo segundo. Art. 209 (personas morales del Capítulo XII del Título VII): nuevos porcientos máximos de deducción de inversiones (p. ej., 50% automóviles y camiones de carga; 100% equipo de cómputo; 40% para otras actividades no especificadas). Art. 214: quien deje ese régimen cumple con el Título II desde el ejercicio siguiente. Transitorio Segundo fr. IV: las inversiones realizadas hasta el 31/12/2026 conservan los porcientos anteriores; fr. VI: tratamientos que no pueden aplicarse junto con los estímulos de los arts. 189, 190, 202 y 203 (maquila, art. 182; fideicomisos inmobiliarios, art. 187).",
+      "resumen": "Cambios restantes del decreto (DOF 13/11/2026), vigentes desde el 01/01/2027: costo de acciones y capital de aportación (arts. 22, 77 y 78), derogaciones de los arts. 36 y 74, porcientos de deducción del régimen de personas morales del Capítulo XII del Título VII (art. 209) y salida de ese régimen (art. 214). RESICO, intereses, anticipos y pagos al extranjero están en FIS-2027-006 a FIS-2027-010.",
       "sujetos": [
         "Personas morales y personas físicas según cada artículo"
       ],
@@ -928,23 +936,23 @@
         }
       ],
       "impactos": [
-        "Ajustes a cálculo de deducciones 2027",
-        "Revisión del régimen RESICO de clientes o de la propia entidad"
+        "Costo de acciones y cuenta de capital de aportación",
+        "Deducción de inversiones para personas morales del Capítulo XII del Título VII"
       ],
       "acciones": [
-        "Leer el texto de cada artículo reformado en el decreto",
-        "Validar umbral y tasas de RESICO antes de cualquier cálculo",
-        "Revisar contratos con pagos al extranjero y su retención"
+        "Revisar el costo fiscal de acciones con pasivos capitalizados o aportaciones en especie",
+        "Recalcular la deducción de inversiones adquiridas desde 2027 con los porcientos del art. 209; las anteriores conservan los porcientos previos"
       ],
       "responsables_sugeridos": [
         "Fiscal"
       ],
       "sanciones": [],
       "fuentes": [
-        "F-DOF-5803758"
+        "F-DOF-5803758",
+        "F-CD-LISR-2026"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
-      "observaciones": "Registro con fuente oficial, pero las cifras se obtuvieron de una lectura resumida del decreto. Se mantienen fuera de los simuladores hasta revisión humana.",
+      "fecha_ultima_verificacion": "2026-12-07",
+      "observaciones": "Cotejado el 07/12/2026 contra el texto vigente de la LISR y el decreto con sus transitorios (Cámara de Diputados), aportados por el titular.",
       "impacto": 4,
       "conflictos": [],
       "opinion": null,
@@ -958,16 +966,67 @@
           "fecha": "2026-12-06",
           "tipo": "correccion",
           "descripcion": "JUR-005 y JUR-006: el registro agregado se dividió; RESICO, intereses, anticipos y pagos al extranjero pasan a FIS-2027-006 a FIS-2027-009."
+        },
+        {
+          "fecha": "2026-12-07",
+          "tipo": "verificacion",
+          "descripcion": "Arts. 22, 36, 74, 77, 78, 209 y 214 y transitorio Segundo fr. IV y VI cotejados contra el texto vigente y el decreto; pasa a verificado."
         }
       ],
       "vigencia_verificada": true,
       "elementos_pendientes": [
         {
-          "descripcion": "Porcentajes del art. 209 y texto de los arts. 22, 77, 78 y 214 sin cotejo literal.",
-          "alcance": "sustantivo"
+          "descripcion": "La ficha cita ejemplos de los porcientos del art. 209; la lista completa se consulta en la fuente.",
+          "alcance": "accesorio"
         }
       ],
-      "evidencia": []
+      "evidencia": [
+        {
+          "afirmacion": "Intereses devengados no pagados e IVA de pasivos capitalizados no forman parte del costo de acciones; aportaciones en especie de cuentas por cobrar se suman al cobrarse",
+          "localizador": "Art. 22, fr. II inciso a), párrafos tercero y cuarto (adicionados)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "La utilidad fiscal neta resta las partidas no deducibles y las que no cumplan requisitos fiscales",
+          "localizador": "Art. 77, párrafo tercero, fr. II, y párrafo quinto",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Las reglas del art. 78 aplican al reembolso, la amortización de pérdidas o la reducción de capital, haya o no cancelación de acciones",
+          "localizador": "Art. 78, párrafos décimo primero y décimo séptimo",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Se derogan el art. 36 fr. III párrafo cuarto y el art. 74 párrafo segundo",
+          "localizador": "Decreto DOF 13-11-2026, Artículo Primero",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Porcientos del art. 209, p. ej.: B fr. VI 50% automóviles, autobuses, camiones de carga; B fr. VII 100% equipo de cómputo; C fr. XIV 40% otras actividades",
+          "localizador": "Art. 209, párrafo segundo, apartados A, B y C",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Quien deje el régimen cumple con el Título II a partir del ejercicio inmediato siguiente",
+          "localizador": "Art. 214, párrafo primero",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Las inversiones realizadas hasta el 31/12/2026 conservan los porcientos de deducción que correspondían",
+          "localizador": "Decreto DOF 13-11-2026, Artículo Segundo fr. IV",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Tratamientos que no pueden aplicarse con los estímulos de los arts. 189, 190, 202 y 203: maquila (art. 182) y fideicomisos inmobiliarios (art. 187)",
+          "localizador": "Decreto DOF 13-11-2026, Artículo Segundo fr. VI",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "El decreto entra en vigor el 1 de enero de 2027",
+          "localizador": "Decreto DOF 13-11-2026, transitorio Único",
+          "fuente": "F-CD-LISR-2026"
+        }
+      ]
     },
     {
       "id": "FIS-2027-003",
@@ -1303,23 +1362,49 @@
         "SHCP"
       ],
       "ordenamiento": "Ley Federal de Derechos",
-      "articulos": [],
-      "transitorios": [],
+      "articulos": [
+        "8o. fr. I",
+        "18-A",
+        "22 fr. III",
+        "25",
+        "29-B",
+        "29-F",
+        "31-B",
+        "86-A",
+        "173-C",
+        "184",
+        "192",
+        "194-F a 194-O",
+        "195 a 195-Z-32",
+        "198",
+        "225",
+        "232-B a 232-D",
+        "236",
+        "239",
+        "244 a 244-J",
+        "278-A",
+        "288 a 289"
+      ],
+      "transitorios": [
+        "Primero (vigencia 01/01/2027)",
+        "Segundo (derecho de inspección y vigilancia de AFORES e instituciones similares, art. 31-B fr. I)",
+        "Tercero (espectro, arts. 244-A y 244-H)"
+      ],
       "fecha_publicacion": "2026-11-13",
-      "fecha_vigencia": null,
+      "fecha_vigencia": "2027-01-01",
       "plazos": [
         {
           "id": "FIS-2027-005-P1",
           "tipo": "entrada_vigor",
           "fecha": "2027-01-01",
-          "descripcion": "Entrada en vigor reportada por fuente secundaria",
-          "fundamento": "Transitorios (no revisados)",
+          "descripcion": "Entrada en vigor del decreto de reforma a la Ley Federal de Derechos",
+          "fundamento": "Transitorio Primero",
           "sujetos": "Usuarios de trámites y servicios federales",
           "condicion": null,
-          "fuente": "F-SEC-DPL-LFD",
-          "verificado": false,
+          "fuente": "F-DOF-5803759",
+          "verificado": true,
           "derivado": false,
-          "localizador": null,
+          "localizador": "Transitorio Primero",
           "perfiles": [],
           "naturaleza": "vigencia",
           "condiciones": [],
@@ -1327,11 +1412,11 @@
         }
       ],
       "estado_juridico": "publicada",
-      "estado_verificacion": "requiere_revision",
+      "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": null,
-      "resumen": "Publicación verificada en SIDOF. Contenido (cuotas de trámites migratorios, inversión extranjera, registros sanitarios, espectro) y vigencia pendientes de cotejo con el texto oficial.",
+      "despues": "Decreto expedido el 10/11/2026 y publicado en el DOF el 13/11/2026; entra en vigor el 01/01/2027 (transitorio Primero). Reforma cuotas de, entre otros, servicios migratorios (art. 8o. fr. I, visitante sin permiso para actividades remuneradas: $1,158.00; art. 22 fr. III inciso d), visas ordinarias: $1,639.80), registros, espectro radioeléctrico, uso de bienes, museos y zonas arqueológicas (arts. 288 a 288-A-2) y servicios aeroportuarios por kilómetro volado (art. 289). Transitorio Segundo: el derecho de inspección y vigilancia que paguen las AFORES e instituciones similares (art. 31-B fr. I) no podrá ser inferior al pagado en el ejercicio anterior. Transitorio Tercero: en 2027 las cuotas de los arts. 244-A y 244-H (espectro) no se actualizan y sus concesionarios pagan los derechos vigentes en 2026.",
+      "resumen": "Decreto de reforma a la LFD (DOF 13/11/2026), vigente desde el 01/01/2027. Cuotas cotejadas contra el texto del decreto; la ficha cita ejemplos y no transcribe cada cuota.",
       "sujetos": [
         "Solicitantes de trámites federales sujetos a derechos"
       ],
@@ -1342,7 +1427,7 @@
           "tipo": "condicionada",
           "condicion": "Si realiza trámites migratorios o de inversión extranjera",
           "fundamento": "LFD",
-          "explicacion": "Pendiente de identificar artículos.",
+          "explicacion": "Derechos por servicios migratorios (arts. 8o. y 22) y demás trámites federales que realice la entidad; las cuotas se consultan en el decreto.",
           "supuestos": []
         }
       ],
@@ -1350,7 +1435,8 @@
         "Costo de trámites federales"
       ],
       "acciones": [
-        "Identificar los derechos que paga la entidad y comparar cuotas 2026 vs 2027 en el texto oficial"
+        "Identificar los derechos que paga la entidad y comparar las cuotas 2026 contra las del decreto",
+        "Si es AFORE o institución similar, revisar el transitorio Segundo; si es concesionario de espectro, el transitorio Tercero"
       ],
       "responsables_sugeridos": [
         "Fiscal",
@@ -1361,8 +1447,8 @@
         "F-DOF-5803759",
         "F-SEC-DPL-LFD"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
-      "observaciones": "Fecha de vigencia sin confirmar en fuente oficial; no se exporta al ICS.",
+      "fecha_ultima_verificacion": "2026-12-07",
+      "observaciones": "Texto del decreto (SIDOF) aportado por el titular y cotejado el 07/12/2026; la fecha de publicación en el DOF se confirmó en la Cámara de Diputados (Decreto 63, 13-11-2026).",
       "impacto": 2,
       "conflictos": [],
       "opinion": null,
@@ -1371,16 +1457,47 @@
           "fecha": "2026-12-06",
           "tipo": "alta",
           "descripcion": "Alta como requiere revisión."
+        },
+        {
+          "fecha": "2026-12-07",
+          "tipo": "verificacion",
+          "descripcion": "Vigencia (transitorio Primero), transitorios Segundo y Tercero y cuotas de ejemplo cotejados contra el texto del decreto; pasa a verificado."
         }
       ],
-      "vigencia_verificada": false,
+      "vigencia_verificada": true,
       "elementos_pendientes": [
         {
-          "descripcion": "Vigencia y cuotas del decreto.",
-          "alcance": "sustantivo"
+          "descripcion": "La ficha no transcribe cada cuota del decreto; se consultan en la fuente.",
+          "alcance": "accesorio"
         }
       ],
-      "evidencia": []
+      "evidencia": [
+        {
+          "afirmacion": "El decreto entra en vigor el 1 de enero de 2027",
+          "localizador": "Transitorio Primero",
+          "fuente": "F-DOF-5803759"
+        },
+        {
+          "afirmacion": "Visitante sin permiso para realizar actividades remuneradas: $1,158.00",
+          "localizador": "Art. 8o. fr. I",
+          "fuente": "F-DOF-5803759"
+        },
+        {
+          "afirmacion": "Visas ordinarias en pasaportes extranjeros: $1,639.80",
+          "localizador": "Art. 22 fr. III inciso d)",
+          "fuente": "F-DOF-5803759"
+        },
+        {
+          "afirmacion": "El derecho de inspección y vigilancia de AFORES e instituciones similares no podrá ser inferior al pagado en el ejercicio inmediato anterior",
+          "localizador": "Transitorio Segundo (art. 31-B fr. I)",
+          "fuente": "F-DOF-5803759"
+        },
+        {
+          "afirmacion": "En 2027 las cuotas de los arts. 244-A y 244-H no se actualizan y los concesionarios pagan los derechos vigentes en 2026",
+          "localizador": "Transitorio Tercero",
+          "fuente": "F-DOF-5803759"
+        }
+      ]
     },
     {
       "id": "FIS-2027-006",
