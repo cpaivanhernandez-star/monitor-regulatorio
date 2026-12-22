@@ -4,7 +4,7 @@
  "csp": [],
  "rutas": {
   "light:inicio": {
-   "h2": "El próximo plazo verificado vence el 14 dic 2026",
+   "h2": "El próximo plazo verificado vence el 31 dic 2026",
    "desborda": false
   },
   "light:fiscal": {
@@ -64,7 +64,7 @@
    "desborda": false
   },
   "dark:inicio": {
-   "h2": "El próximo plazo verificado vence el 14 dic 2026",
+   "h2": "El próximo plazo verificado vence el 31 dic 2026",
    "desborda": false
   },
   "dark:fiscal": {
@@ -149,7 +149,7 @@
    1
   ],
   "ficha_cierra_esc": true,
-  "emisor_pag006": "PAG-2026-006 — Disposiciones de carácter general aplicables a las redes de medios de disposición (CNBV y Banxico)\t\n✓\nVerificada\t5\t5\t25 · Crítico\t3 · 147 días (2027-05-03)\n6 plazo(s) condicionado(s) sin confirmar; 1 vence(n) antes del próximo, el primero el 2027-03-30. Confírmalos en \"Condiciones de ",
+  "emisor_pag006": "PAG-2026-006 — Disposiciones de carácter general aplicables a las redes de medios de disposición (CNBV y Banxico)\t\n✓\nVerificada\t5\t5\t25 · Crítico\t3 · 132 días (2027-05-03)\n6 plazo(s) condicionado(s) sin confirmar; 1 vence(n) antes del próximo, el primero el 2027-03-30. Confírmalos en \"Condiciones de ",
   "r4_005_aviso_condicional": [
    "6 plazo(s) condicionado(s) sin confirmar; 1 vence(n) antes del próximo, el primero el 2027-03-30. Confírmalos en \"Condiciones de plazos específicos\"."
   ],
@@ -164,7 +164,7 @@
    "Sí",
    "No"
   ],
-  "emisor_pag006_condicion_si": "PAG-2026-006 — Disposiciones de carácter general aplicables a las redes de medios de disposición (CNBV y Banxico)\t\n✓\nVerificada\t5\t5\t25 · Crítico\t3 · 113 días (2027-03-30)\n2 plazo(s) condicionado(s) sin confirmar; el primero el 2028-02-29. Confírmalos en \"Condiciones de plazos específicos\".\n\t\nPor qué",
+  "emisor_pag006_condicion_si": "PAG-2026-006 — Disposiciones de carácter general aplicables a las redes de medios de disposición (CNBV y Banxico)\t\n✓\nVerificada\t5\t5\t25 · Crítico\t3 · 98 días (2027-03-30)\n2 plazo(s) condicionado(s) sin confirmar; el primero el 2028-02-29. Confírmalos en \"Condiciones de plazos específicos\".\n\t\nPor qué",
   "indice": {
    "top_con_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
    "top_sin_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
@@ -227,6 +227,6 @@
   "primer_enlace_dom": "Ir al contenido",
   "primer_foco": "Ir al contenido",
   "pie": "Héctor I. Hernández | Contador Público y Auditor\n\nCumplimiento fiscal y contable en México, potenciado con inteligencia artificial.\n\n~20 años de experiencia en áreas fiscal, contable, financiera, auditoría y legal-corporativa.\n\nContactar en LinkedIn\n\nHerramienta de carácter informativo; no sustituye la asesoría profesional ni la consulta de las disposiciones fiscales vigentes. © 2026 Héctor I. Her",
-  "csp_meta": "default-src 'self'; script-src 'sha256-A/LBzk/OKyHn2xbjgr0mDiorcOt1FhMAKgq9aaAgLDo=' 'sha256-jJnZ50sYx0Fx6TLTCdIQVLl3dxZTp1MorABAbH0EZtY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+  "csp_meta": "default-src 'self'; script-src 'sha256-I4sAQHU1m7YNr5GMfIei3m+37pvm0ZCzEztVd3anyHg=' 'sha256-ApdnE73DNbh3Zyqyelq+49o4n6Vf7R+j1slrJQoCa1I='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
  }
 }

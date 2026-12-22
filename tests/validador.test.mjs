@@ -24,8 +24,10 @@ test('DAT-006: fechas imposibles y posteriores al corte', () => {
   const d = copia(); d.reformas.reformas[0].fecha_publicacion = '2026-02-30'; espera(d, /Fecha inválida/);
   // v0.3.0: la verificación se limita por la fecha de cotejo y la publicación por el corte normativo; se prueban ambas.
   const d2 = copia(); d2.reformas.reformas[0].fecha_ultima_verificacion = '2099-01-01'; espera(d2, /posterior a la fecha de cotejo/);
-  const d2b = copia(); d2b.reformas.reformas[0].fecha_publicacion = '2026-12-07'; espera(d2b, /posterior a la fecha de corte/);
-  const d2c = copia(); d2c.reformas.fecha_cotejo = '2026-12-05'; espera(d2c, /fecha_cotejo inválida o anterior al corte/);
+  // v0.5.4: fechas relativas al corte vigente (día siguiente / día anterior), para que el caso frontera no dependa de un corte fijo.
+  const dia = (s, n) => { const x = new Date(s + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+  const d2b = copia(); d2b.reformas.reformas[0].fecha_publicacion = dia(d2b.reformas.fecha_corte, 1); espera(d2b, /posterior a la fecha de corte/);
+  const d2c = copia(); d2c.reformas.fecha_cotejo = dia(d2c.reformas.fecha_corte, -1); espera(d2c, /fecha_cotejo inválida o anterior al corte/);
   const d3 = copia(); const r = verificado(d3); r.plazos.find((p) => p.fecha).fecha = '2027-13-01'; espera(d3, /fecha inválida/);
 });
 test('referencias: fuente, perfil y supuesto inexistentes', () => {

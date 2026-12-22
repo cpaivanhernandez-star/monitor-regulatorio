@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0.0",
-  "fecha_corte": "2026-12-06",
+  "fecha_corte": "2026-12-22",
   "nota": "null significa valor desconocido o no verificado. Nunca se usa 0 para representar un valor desconocido.",
   "parametros": [
     {
@@ -289,16 +289,30 @@
     {
       "id": "P-SM-2027-GENERAL",
       "nombre": "Salario mínimo general 2027",
-      "valor": null,
+      "valor": 348.12,
       "unidad": "MXN/día",
       "region": "Resto del país",
       "inicio_vigencia": "2027-01-01",
-      "fin_vigencia": null,
-      "fuente": null,
-      "localizador": null,
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-DOF-5808309",
+      "localizador": "Resolutivo Tercero",
       "redondeo": 2,
-      "estado": "pendiente",
-      "observaciones": "Aprobado por la CONASAMI el 07/12/2026 (348.12 pesos diarios, según su comunicado); sin valor hasta cotejar la resolución publicada en el DOF."
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-SM-2027-ZLFN",
+      "nombre": "Salario mínimo ZLFN 2027",
+      "valor": 462.91,
+      "unidad": "MXN/día",
+      "region": "Zona Libre de la Frontera Norte",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-DOF-5808309",
+      "localizador": "Resolutivo Tercero",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
     },
     {
       "id": "P-UMA-2027",

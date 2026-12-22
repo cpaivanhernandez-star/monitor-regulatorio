@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
-  "fecha_corte": "2026-12-06",
-  "fecha_cotejo": "2026-12-07",
+  "fecha_corte": "2026-12-22",
+  "fecha_cotejo": "2026-12-22",
   "reformas": [
     {
       "id": "ADU-2026-001",
@@ -70,7 +70,7 @@
       "tipo": "reforma_nueva",
       "antes": null,
       "despues": "Art. 144 fr. XII: comprobación de oficio si el valor declarado es menor al de transacción de mercancías idénticas o similares. Art. 151 fr. VII: embargo precautorio por esa diferencia (arts. 72 y 73), aplicable a las mercancías y conforme al procedimiento que determinen las autoridades aduaneras (transitorio Segundo). Art. 154: si la diferencia es menor a 20% el embargo puede sustituirse por depósito en efectivo o en cuentas aduaneras de garantía; si es de 20% o más, solo por depósito en efectivo, en ambos casos en 10 días hábiles (mercancías no sujetas a precios estimados). Art. 177 fr. XII: infracción cuando, con facultades de comprobación, se detecta que quien importa bajo un régimen que permite determinar contribuciones sin pagarlas declaró un valor 20% o más inferior y omitió total o parcialmente impuestos al comercio exterior o cuotas compensatorias. Art. 185 fr. I a III: se añade, solo para hidrocarburos y petrolíferos, una multa de 50% a 100% del valor comercial en las infracciones de esas fracciones.",
-      "resumen": "Reforma publicada el 23/10/2026 (vespertina), vigente desde el 1/01/2027. Las autoridades aduaneras debían publicar a más tardar el 31/12/2026 las disposiciones del art. 151 fr. VII; ese plazo es de la autoridad, no del importador. Las multas del art. 185 no son universales: aplican a las infracciones tipificadas en sus fracciones I a III y solo con hidrocarburos y petrolíferos.",
+      "resumen": "Reforma publicada el 23/10/2026 (vespertina), vigente desde el 1/01/2027. Las autoridades aduaneras deben publicar a más tardar el 31/12/2026 las disposiciones del art. 151 fr. VII; ese plazo es de la autoridad, no del importador. Las multas del art. 185 no son universales: aplican a las infracciones tipificadas en sus fracciones I a III y solo con hidrocarburos y petrolíferos.",
       "sujetos": [
         "Importadores",
         "Operadores de comercio exterior"
@@ -2566,7 +2566,7 @@
       "tipo": "parametro",
       "antes": null,
       "despues": null,
-      "resumen": "Resolución de la CONASAMI publicada el 09/12/2025: a partir del 1/01/2026, salario mínimo general de $315.04 diarios y de $440.87 en la Zona Libre de la Frontera Norte (resolutivo Tercero). El salario mínimo 2027 no se había publicado al 06/12/2026 (ver PEN-NOM-001).",
+      "resumen": "Resoluciones de la CONASAMI. 2026 (DOF 09/12/2025): $315.04 diarios general y $440.87 en la Zona Libre de la Frontera Norte. 2027 (DOF 21/12/2026), desde el 1/01/2027: $348.12 general (+10.5%) y $462.91 en la ZLFN (+5.0%); los 61 salarios mínimos profesionales suben en el mismo porcentaje de su zona (resolutivo Tercero en ambos casos).",
       "sujetos": [
         "Empleadores"
       ],
@@ -2594,9 +2594,10 @@
       ],
       "sanciones": [],
       "fuentes": [
-        "F-DOF-5775534"
+        "F-DOF-5775534",
+        "F-DOF-5808309"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
+      "fecha_ultima_verificacion": "2026-12-22",
       "observaciones": null,
       "impacto": 3,
       "conflictos": [],
@@ -2611,6 +2612,11 @@
           "fecha": "2026-12-06",
           "tipo": "verificacion",
           "descripcion": "JUR-016: montos cotejados contra el resolutivo Tercero; conflicto 440.87 vs 440.88 resuelto a favor de 440.87 (fuente oficial)."
+        },
+        {
+          "fecha": "2026-12-22",
+          "tipo": "verificacion",
+          "descripcion": "Se incorpora la resolución del salario mínimo 2027 (DOF 21/12/2026), cotejada contra el texto publicado."
         }
       ],
       "vigencia_verificada": true,
@@ -2620,6 +2626,16 @@
           "afirmacion": "Salario mínimo general 2026: $315.04 diarios; ZLFN: $440.87",
           "localizador": "Resolutivo Tercero",
           "fuente": "F-DOF-5775534"
+        },
+        {
+          "afirmacion": "Salario mínimo general 2027: $348.12 diarios (+10.5%); ZLFN: $462.91 (+5.0%); vigentes desde el 1/01/2027",
+          "localizador": "Resolutivo Tercero",
+          "fuente": "F-DOF-5808309"
+        },
+        {
+          "afirmacion": "Equivalentes mensuales 2027: $10,588.65 (ZSMG) y $14,080.18 (ZLFN)",
+          "localizador": "Resolutivo Cuarto",
+          "fuente": "F-DOF-5808309"
         }
       ]
     },

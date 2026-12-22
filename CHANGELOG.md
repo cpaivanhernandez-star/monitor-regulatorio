@@ -2,6 +2,14 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.5.4] — 2026-12-22 (salario mínimo 2027 publicado en el DOF)
+
+- **Salario mínimo 2027:** la resolución de la CONASAMI se publicó en el DOF el 21/12/2026 (código 5808309) y se cotejó contra el texto publicado (SIDOF). Resolutivo Tercero: $348.12 diarios en la zona general (+10.5%) y $462.91 en la ZLFN (+5.0%), desde el 01/01/2027; resolutivo Cuarto: equivalentes mensuales $10,588.65 y $14,080.18.
+- P-SM-2027-GENERAL pasa a **verificado** con valor 348.12; se agrega P-SM-2027-ZLFN (462.91). NOM-2025-001 incorpora la evidencia 2027. PEN-NOM-001 pasa a incorporado.
+- ADU-2026-001: el resumen dice "deben publicar" (el plazo del 31/12/2026 sigue corriendo). Las reglas del art. 151 fr. VII y la RMF 2027 no se habían publicado al 22/12/2026.
+- Fechas de corte y cotejo: 22/12/2026. La prueba DAT-006 usa fechas relativas al corte en lugar de fijas (mismo caso frontera, comentado).
+- Pruebas: 173 (+5 en `tests/regresion-v054.test.mjs`).
+
 ## [0.5.3] — 2026-12-07 (cotejo de las fichas en revisión con documentos oficiales)
 
 Documentos aportados por el titular: decreto de la Ley Federal de Derechos (SIDOF), LISR y Ley Aduanera vigentes (Cámara de Diputados). El PDF del decreto de la LISR (DOF) llegó incompleto (5 MiB, sin tabla final); se usó el texto vigente, que incluye el decreto y sus transitorios.

@@ -104,6 +104,14 @@
       "tipo": "verificacion",
       "descripcion": "FIS-2027-002 y FIS-2027-005 pasan a verificados; ADU-2026-001 completa el art. 185 y sigue en revisión por el transitorio Segundo. Nueva línea PEN-FIS-004 (estímulos del Artículo Tercero).",
       "motivo": "Documentos oficiales aportados por el titular."
+    },
+    {
+      "fecha": "2026-12-22",
+      "version": "0.5.4",
+      "registro": "NOM-2025-001",
+      "tipo": "verificacion",
+      "descripcion": "Salario mínimo 2027 publicado en el DOF (21/12/2026): P-SM-2027-GENERAL = 348.12 y nuevo P-SM-2027-ZLFN = 462.91, verificados. PEN-NOM-001 pasa a incorporado.",
+      "motivo": "Resolución de la CONASAMI publicada en el DOF, código 5808309."
     }
   ]
 }
