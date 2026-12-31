@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
-  "fecha_corte": "2026-12-22",
-  "fecha_cotejo": "2026-12-22",
+  "fecha_corte": "2026-12-31",
+  "fecha_cotejo": "2026-12-31",
   "reformas": [
     {
       "id": "ADU-2026-001",
@@ -66,11 +66,11 @@
         }
       ],
       "estado_juridico": "publicada",
-      "estado_verificacion": "requiere_revision",
+      "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Art. 144 fr. XII: comprobación de oficio si el valor declarado es menor al de transacción de mercancías idénticas o similares. Art. 151 fr. VII: embargo precautorio por esa diferencia (arts. 72 y 73), aplicable a las mercancías y conforme al procedimiento que determinen las autoridades aduaneras (transitorio Segundo). Art. 154: si la diferencia es menor a 20% el embargo puede sustituirse por depósito en efectivo o en cuentas aduaneras de garantía; si es de 20% o más, solo por depósito en efectivo, en ambos casos en 10 días hábiles (mercancías no sujetas a precios estimados). Art. 177 fr. XII: infracción cuando, con facultades de comprobación, se detecta que quien importa bajo un régimen que permite determinar contribuciones sin pagarlas declaró un valor 20% o más inferior y omitió total o parcialmente impuestos al comercio exterior o cuotas compensatorias. Art. 185 fr. I a III: se añade, solo para hidrocarburos y petrolíferos, una multa de 50% a 100% del valor comercial en las infracciones de esas fracciones.",
-      "resumen": "Reforma publicada el 23/10/2026 (vespertina), vigente desde el 1/01/2027. Las autoridades aduaneras deben publicar a más tardar el 31/12/2026 las disposiciones del art. 151 fr. VII; ese plazo es de la autoridad, no del importador. Las multas del art. 185 no son universales: aplican a las infracciones tipificadas en sus fracciones I a III y solo con hidrocarburos y petrolíferos.",
+      "despues": "Art. 144 fr. XII: comprobación de oficio si el valor declarado es menor al de transacción de mercancías idénticas o similares. Art. 151 fr. VII: embargo precautorio por esa diferencia (arts. 72 y 73), aplicable a las mercancías y conforme al procedimiento que determinen las autoridades aduaneras (transitorio Segundo). RGCE 2027, regla 3.7.37: capítulos 50 a 64 de la TIGIE sin porcentaje mínimo; demás mercancías, cuando el valor declarado sea inferior en 50% o más al de transacción de mercancías idénticas o similares (arts. 72 y 73); antes del procedimiento de los arts. 150, 151 y 153 la autoridad cuenta con diez días, desde el día siguiente a la notificación de la orden, para confirmar el valor inferior, y debe certificar los documentos de donde obtuvo la información. Regla 3.7.36: la sustitución del embargo (mercancías no sujetas a precios estimados) se hace por depósito en cuentas aduaneras de garantía o en efectivo, con las fichas 150/LA o 151/LA del Anexo 2. Art. 154: si la diferencia es menor a 20% el embargo puede sustituirse por depósito en efectivo o en cuentas aduaneras de garantía; si es de 20% o más, solo por depósito en efectivo, en ambos casos en 10 días hábiles (mercancías no sujetas a precios estimados). Art. 177 fr. XII: infracción cuando, con facultades de comprobación, se detecta que quien importa bajo un régimen que permite determinar contribuciones sin pagarlas declaró un valor 20% o más inferior y omitió total o parcialmente impuestos al comercio exterior o cuotas compensatorias. Art. 185 fr. I a III: se añade, solo para hidrocarburos y petrolíferos, una multa de 50% a 100% del valor comercial en las infracciones de esas fracciones.",
+      "resumen": "Reforma publicada el 23/10/2026 (vespertina), vigente desde el 1/01/2027. Las disposiciones del art. 151 fr. VII que ordenaba el transitorio Segundo se publicaron el 29/12/2026 en las RGCE 2027 (reglas 3.7.36 y 3.7.37): el embargo por valor inferior procede para las mercancías de los capítulos 50 a 64 de la TIGIE (textil, confección y calzado) sin porcentaje mínimo, y para las demás cuando el valor declarado sea inferior en 50% o más. Las multas del art. 185 no son universales: aplican a las infracciones tipificadas en sus fracciones I a III y solo con hidrocarburos y petrolíferos.",
       "sujetos": [
         "Importadores",
         "Operadores de comercio exterior"
@@ -112,19 +112,15 @@
       "sanciones": [],
       "fuentes": [
         "F-SIDOF-5802077",
-        "F-CD-LADUA-2026"
+        "F-CD-LADUA-2026",
+        "F-SIDOF-5809155"
       ],
-      "fecha_ultima_verificacion": "2026-12-07",
-      "observaciones": "Art. 185 cotejado el 07/12/2026 contra el texto vigente (Cámara de Diputados). Sigue en revisión hasta que se publiquen las disposiciones del transitorio Segundo (plazo: 31/12/2026).",
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "Art. 185 cotejado el 07/12/2026 contra el texto vigente (Cámara de Diputados). Disposiciones del transitorio Segundo cotejadas el 31/12/2026 contra el texto de las RGCE 2027 publicado en SIDOF (DOF 29/12/2026): la autoridad cumplió el plazo del 31/12/2026.",
       "impacto": 3,
       "conflictos": [],
       "opinion": null,
-      "elementos_pendientes": [
-        {
-          "descripcion": "Disposiciones de las autoridades aduaneras del transitorio Segundo (mercancías y procedimiento del art. 151 fr. VII).",
-          "alcance": "sustantivo"
-        }
-      ],
+      "elementos_pendientes": [],
       "historial": [
         {
           "fecha": "2026-12-06",
@@ -140,6 +136,11 @@
           "fecha": "2026-12-07",
           "tipo": "verificacion",
           "descripcion": "Multas del art. 185 fr. I a III y párrafos adicionados cotejados; queda pendiente solo el transitorio Segundo."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Pasa a verificada: RGCE 2027 (DOF 29/12/2026), reglas 3.7.36 y 3.7.37, cotejadas contra el texto publicado."
         }
       ],
       "evidencia": [
@@ -147,6 +148,26 @@
           "afirmacion": "Art. 185 (multas de las infracciones del art. 184): fr. I $4,790.00 a $7,190.00 (omitir transmitir información, fr. I del 184); fr. II $2,640.00 a $3,750.00 por documento (datos inexactos, fr. III); fr. III $4,520.00 a $7,560.00 (regulaciones no arancelarias, fr. IV). En cada fracción, tratándose de hidrocarburos y petrolíferos, multa del 50% al 100% del valor comercial de las mercancías (párrafos adicionados DOF 23-10-2026)",
           "localizador": "Arts. 184 fr. I, III y IV; 185 fr. I a III",
           "fuente": "F-CD-LADUA-2026"
+        },
+        {
+          "afirmacion": "Embargo precautorio del art. 151 fr. VII: procede para las mercancías de los capítulos 50 a 64 de la TIGIE, sin porcentaje mínimo",
+          "localizador": "RGCE 2027, regla 3.7.37",
+          "fuente": "F-SIDOF-5809155"
+        },
+        {
+          "afirmacion": "Para las demás mercancías procede cuando el valor declarado es inferior en 50% o más al valor de transacción de mercancías idénticas o similares (arts. 72 y 73)",
+          "localizador": "RGCE 2027, regla 3.7.37",
+          "fuente": "F-SIDOF-5809155"
+        },
+        {
+          "afirmacion": "Plazo de diez días de la autoridad, previo al procedimiento de los arts. 150, 151 y 153, para confirmar el valor inferior; certificación de los documentos de consulta",
+          "localizador": "RGCE 2027, regla 3.7.37",
+          "fuente": "F-SIDOF-5809155"
+        },
+        {
+          "afirmacion": "Sustitución del embargo por depósito en cuentas aduaneras de garantía o en efectivo (fichas 150/LA y 151/LA)",
+          "localizador": "RGCE 2027, regla 3.7.36",
+          "fuente": "F-SIDOF-5809155"
         }
       ]
     },
@@ -824,7 +845,7 @@
       "vigencia_verificada": true,
       "elementos_pendientes": [
         {
-          "descripcion": "Reglas del SAT que emita conforme al art. 78-F (RMF 2027).",
+          "descripcion": "Reglas del SAT conforme al art. 78-F: la RMF 2027 se publicó el 29/12/2026 (vespertina); su texto aún no se coteja, por lo que no se incorpora contenido.",
           "alcance": "accesorio"
         },
         {

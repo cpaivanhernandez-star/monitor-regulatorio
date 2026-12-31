@@ -2,6 +2,13 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.5.5] — 2026-12-31 (RGCE 2027 y RMF 2027)
+
+- **ADU-2026-001 (Ley Aduanera) → verificada.** Las disposiciones del transitorio Segundo se publicaron en las Reglas Generales de Comercio Exterior para 2027 (DOF 29/12/2026, SIDOF 5809155), cotejadas contra el texto publicado. Regla 3.7.37: el embargo del art. 151 fr. VII procede para las mercancías de los capítulos 50 a 64 de la TIGIE sin porcentaje mínimo y, para las demás, cuando el valor declarado sea inferior en 50% o más; la autoridad tiene diez días para confirmar el valor inferior antes del procedimiento. Regla 3.7.36: sustitución del embargo por depósito en cuentas aduaneras de garantía o en efectivo (fichas 150/LA y 151/LA). Algunas fuentes secundarias citan 30%; el texto oficial dice 50%.
+- **RMF 2027:** publicada el 29/12/2026 en la edición vespertina (SIDOF 5809324, con anexos 3, 4, 5, 6, 7, 8, 15 y 25). PEN-FIS-001 pasa a localizada; su texto no pudo cotejarse (consulta bloqueada en dof.gob.mx y HTML de SIDOF vacío), así que no se incorpora contenido (reglas 6 y 7). El pendiente de FIS-2027-001 (reglas del art. 78-F) lo registra.
+- Cobertura: 29 de 29 registros verificados. Fechas de corte y cotejo: 31/12/2026.
+- Pruebas: 177 (+4 en `tests/regresion-v055.test.mjs`). Cuatro expectativas que suponían ADU-2026-001 en revisión se ajustaron, comentadas (`regresion-r2`, `regresion-v053`, `regresion-v054`, `validador` DAT-001, que ahora pone un registro en revisión de forma sintética).
+
 ## [0.5.4] — 2026-12-22 (salario mínimo 2027 publicado en el DOF)
 
 - **Salario mínimo 2027:** la resolución de la CONASAMI se publicó en el DOF el 21/12/2026 (código 5808309) y se cotejó contra el texto publicado (SIDOF). Resolutivo Tercero: $348.12 diarios en la zona general (+10.5%) y $462.91 en la ZLFN (+5.0%), desde el 01/01/2027; resolutivo Cuarto: equivalentes mensuales $10,588.65 y $14,080.18.

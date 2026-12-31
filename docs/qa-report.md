@@ -13,7 +13,7 @@ Son corridas de Claude, no de la verificación focalizada posterior a R5. R5 rep
 
 | Prueba | Comando | Resultado | Registro |
 |---|---|---|---|
-| Validación de esquemas, integridad y reglas de evidencia | `npm run validate` | OK: 29 registros (28 verificados, 1 en revisión), 19 pendientes activos y 5 incorporados, 33 fuentes, 35 parámetros | `01-validacion-datos.txt` |
+| Validación de esquemas, integridad y reglas de evidencia | `npm run validate` | OK: 29 registros (29 verificados, 0 en revisión), 18 pendientes activos y 6 incorporados, 38 fuentes, 36 parámetros | `01-validacion-datos.txt` |
 | Escaneo de privacidad de **todo** el proyecto con la lista del titular (69 términos por variable de entorno, ampliada el 07/12/2026), ejecutado al final | `PRIVACY_TERMS=… npm run validate` | 0 coincidencias; sin RFC, CURP ni correos fuera de la excepción de licencia documentada | `02-escaneo-privacidad.txt` |
 | Suite completa con dependencias instaladas | `npm test` | **168 pruebas: 168 aprobadas, 0 fallidas, 0 omitidas** | `03-pruebas.txt` |
 | Suite completa **sin `node_modules` ni `npm ci`** (entorno del auditor) | `npm run validate`, `npm test`, `npm run verify:standalone` | Validación OK. **168 pruebas: 166 aprobadas, 0 fallidas, 2 omitidas con su motivo** (n.º 58, reconstrucción con esbuild: no instalado; n.º 168, versión de Ajv de `node_modules`: no instalado). Verificación OK. `build:standalone` falla como se espera sin esbuild. | `03b-sin-dependencias.txt` |

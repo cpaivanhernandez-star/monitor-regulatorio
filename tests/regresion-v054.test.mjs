@@ -21,10 +21,9 @@ test('v0.5.4: la fuente es texto oficial publicado con fecha 21/12/2026', () => 
   const f = fue['F-DOF-5808309'];
   assert.equal(f.alcance_probatorio, 'oficial_texto_publicado'); assert.equal(f.fecha_publicacion, '2026-12-21');
 });
-test('v0.5.4: PEN-NOM-001 incorporado; reglas aduaneras y RMF 2027 siguen pendientes', () => {
+test('v0.5.4: PEN-NOM-001 incorporado; la RMF 2027 no se incorpora sin cotejo', () => {
   const pen = Object.fromEntries(J('pendientes').pendientes.map((e) => [e.id, e]));
   assert.equal(pen['PEN-NOM-001'].estado_analisis, 'incorporado');
-  const adu = J('reformas').reformas.find((r) => r.id === 'ADU-2026-001');
-  assert.equal(adu.estado_verificacion, 'requiere_revision');
+  // v0.5.5: la expectativa sobre ADU-2026-001 pasa a regresion-v055 (verificada con las RGCE 2027).
   assert.equal(pen['PEN-FIS-001'].estado_analisis === 'incorporado', false);
 });

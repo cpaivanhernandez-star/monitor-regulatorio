@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0.0",
-  "fecha_corte": "2026-12-22",
+  "fecha_corte": "2026-12-31",
   "nota": "Cola de investigación. Ningún elemento de esta lista se cuenta como reforma verificada ni tiene fecha o valor confirmado.",
   "pendientes": [
     {
@@ -8,15 +8,15 @@
       "materia": "FIS",
       "titulo": "Resolución Miscelánea Fiscal 2027 y anexos",
       "descripcion": "Incluye reglas del art. 78-F LISR (Capítulo X), actualización de cuotas LFD y facilidades.",
-      "motivo": "No publicada al 06/12/2026.",
-      "fuente_a_consultar": "https://www.sat.gob.mx/",
-      "esperado": "Publicación habitual a fines de diciembre; sin fecha confirmada",
+      "motivo": "Publicación confirmada en la ficha de SIDOF (código 5809324), con anexos 3, 4, 5, 6, 7, 8, 15 y 25. El texto de las reglas no pudo cotejarse el 31/12/2026 (consulta automática bloqueada en dof.gob.mx y versión HTML de SIDOF vacía); no se incorpora contenido hasta cotejarlo (regla 7).",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/5809324",
+      "esperado": "Publicada en el DOF el 29/12/2026 (edición vespertina)",
       "prioridad": "alta",
       "relacionado": [
         "FIS-2027-001",
         "FIS-2027-005"
       ],
-      "estado_publicacion": "no_localizada",
+      "estado_publicacion": "localizada",
       "estado_analisis": "sin_analizar",
       "incorporado_en": null
     },
