@@ -36,7 +36,9 @@ test('v0.5.3: ADU-2026-001 completa el art. 185 pero sigue en revisión por el t
   assert.ok(r.elementos_pendientes.some((e) => e.alcance === 'sustantivo' && /transitorio Segundo/.test(e.descripcion)));
 });
 
-test('v0.5.3: los estímulos del Artículo Tercero del decreto LISR quedan en la cola, no como contenido verificado', () => {
+// v0.5.8: el análisis se completó; la expectativa original (sin_analizar) queda superada.
+test('v0.5.3/v0.5.8: los estímulos del Artículo Tercero del decreto LISR se incorporan solo con registro propio y evidencia', () => {
   const e = P.find((x) => x.id === 'PEN-FIS-004');
-  assert.ok(e && e.estado_publicacion === 'localizada' && e.estado_analisis === 'sin_analizar');
+  assert.ok(e && e.estado_publicacion === 'localizada' && e.estado_analisis === 'incorporado' && e.incorporado_en === 'FIS-2027-011');
+  assert.ok(R('FIS-2027-011').evidencia.length >= 9);
 });

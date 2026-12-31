@@ -8,9 +8,9 @@
       "materia": "FIS",
       "titulo": "Resolución Miscelánea Fiscal 2027 y anexos",
       "descripcion": "Incluye reglas del art. 78-F LISR (Capítulo X), actualización de cuotas LFD y facilidades.",
-      "motivo": "Texto oficial cotejado el 31/12/2026 en lo que toca a los registros del monitor: reglas 2.1.20, 3.9.1 a 3.9.4 y 3.13.35 a 3.13.39, y transitorio Octavo. Falta analizar el resto de las reglas y los anexos.",
+      "motivo": "La RMF 2027 se comparó regla por regla con la de 2026 y lo aplicable a los perfiles del monitor está en FIS-2027-001 a 012. Faltan los anexos distintos del 8 y los capítulos 9.2 y 9.3 (regularización fiscal y retorno de recursos). Fuera de alcance: hidrocarburos, donatarias, sector primario, seguros, tabacos y estímulos sectoriales.",
       "fuente_a_consultar": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/rmf/RMF_2027-DOF-29122026.pdf",
-      "esperado": "Publicada en el DOF el 29/12/2026 (edición vespertina)",
+      "esperado": "Reglas comparadas en el alcance autorizado; faltan anexos",
       "prioridad": "alta",
       "relacionado": [
         "FIS-2027-001",
@@ -42,13 +42,13 @@
       "materia": "FIS",
       "titulo": "Código Fiscal de la Federación, LIVA y LIEPS 2027",
       "descripcion": "Confirmar si el Paquete Económico 2027 incluyó reformas a CFF, LIVA o LIEPS.",
-      "motivo": "Las fuentes localizadas mencionan solo LIF, LISR y LFD.",
-      "fuente_a_consultar": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
-      "esperado": "Revisión interna",
+      "motivo": "El listado de la Cámara de Diputados (consultado el 31/12/2026) muestra como últimas reformas CFF 09/04/2026, LIVA 12/11/2021 y LIEPS 22/12/2025: ninguna para 2027. Los cambios de IVA e IEPS para 2027 están en la Ley de Ingresos. Las cuotas del IEPS se actualizaron por acuerdo publicado el 22/12/2026 (5808344); su texto no pudo leerse en SIDOF y no se incorporan montos.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/5808344",
+      "esperado": "Sin reforma de ley para 2027; cuotas del IEPS por cotejar",
       "prioridad": "media",
       "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
+      "estado_publicacion": "localizada",
+      "estado_analisis": "parcial",
       "incorporado_en": null
     },
     {
@@ -118,16 +118,16 @@
       "materia": "LAB",
       "titulo": "Disposiciones generales de la STPS sobre registro electrónico de jornada",
       "descripcion": "Ámbito de aplicación y excepciones del art. 132 fr. XXXIV LFT; vigencia 1/01/2027 según transitorio Quinto.",
-      "motivo": "No localizadas al 06/12/2026.",
-      "fuente_a_consultar": "https://www.gob.mx/stps",
-      "esperado": "Antes de o en enero de 2027 (sin fecha confirmada)",
+      "motivo": "Cotejadas el 31/12/2026 contra el texto publicado e incorporadas en LAB-2026-003.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5807804",
+      "esperado": "Publicadas en el DOF el 16/12/2026",
       "prioridad": "alta",
       "relacionado": [
         "LAB-2026-002"
       ],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
-      "incorporado_en": null
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "LAB-2026-003"
     },
     {
       "id": "PEN-SEG-001",
@@ -361,16 +361,16 @@
       "materia": "FIS",
       "titulo": "Estímulos fiscales de vigencia transitoria del decreto LISR 2027 (Artículo Tercero)",
       "descripcion": "El Artículo Tercero del decreto de la LISR (DOF 13/11/2026) establece estímulos fiscales: apartado A, \"Plan México\" y economía circular; apartado B, región sureste.",
-      "motivo": "Localizado al cotejar FIS-2027-002 el 07/12/2026; el monitor no lo incorpora todavía. Requiere lectura completa de requisitos, beneficiarios y plazos.",
+      "motivo": "Artículo Tercero leído completo e incorporado en FIS-2027-011. Falta que las autoridades emitan los lineamientos (plazo: 31/01/2027).",
       "fuente_a_consultar": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
-      "esperado": "Publicado; pendiente de análisis",
+      "esperado": "Analizado el 31/12/2026",
       "prioridad": "media",
       "relacionado": [
         "FIS-2027-002"
       ],
       "estado_publicacion": "localizada",
-      "estado_analisis": "sin_analizar",
-      "incorporado_en": null
+      "estado_analisis": "incorporado",
+      "incorporado_en": "FIS-2027-011"
     }
   ]
 }

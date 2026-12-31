@@ -1,6 +1,6 @@
-# Reporte de QA — v0.5.3 (R5-001 cerrado; actualización de la cola)
+# Reporte de QA — v0.5.8
 
-**Fecha:** 7 de diciembre de 2026 · **Entorno de Claude:** Node 22, npm, Google Chrome sin interfaz vía Playwright, axe-core 4.10.2.
+**Fecha:** 31 de diciembre de 2026 · **Entorno de Claude:** Node 22, npm, Google Chrome sin interfaz vía Playwright, axe-core 4.10.2.
 
 Este reporte separa (QA-003):
 - **A. Ejecutado por Claude con registro crudo:** el resultado está en `docs/evidencia/` y puede repetirse con los comandos indicados.
@@ -13,18 +13,18 @@ Son corridas de Claude, no de la verificación focalizada posterior a R5. R5 rep
 
 | Prueba | Comando | Resultado | Registro |
 |---|---|---|---|
-| Validación de esquemas, integridad y reglas de evidencia | `npm run validate` | OK: 30 registros (29 verificados, 1 en revisión), 17 pendientes activos y 7 incorporados, 42 fuentes, 42 parámetros | `01-validacion-datos.txt` |
+| Validación de esquemas, integridad y reglas de evidencia | `npm run validate` | OK: 32 registros (31 verificados, 1 en revisión), 15 pendientes activos y 9 incorporados, 44 fuentes, 42 parámetros | `01-validacion-datos.txt` |
 | Escaneo de privacidad de **todo** el proyecto con la lista del titular (69 términos por variable de entorno, ampliada el 07/12/2026), ejecutado al final | `PRIVACY_TERMS=… npm run validate` | 0 coincidencias; sin RFC, CURP ni correos fuera de la excepción de licencia documentada | `02-escaneo-privacidad.txt` |
-| Suite completa con dependencias instaladas | `npm test` | **168 pruebas: 168 aprobadas, 0 fallidas, 0 omitidas** | `03-pruebas.txt` |
-| Suite completa **sin `node_modules` ni `npm ci`** (entorno del auditor) | `npm run validate`, `npm test`, `npm run verify:standalone` | Validación OK. **168 pruebas: 166 aprobadas, 0 fallidas, 2 omitidas con su motivo** (n.º 58, reconstrucción con esbuild: no instalado; n.º 168, versión de Ajv de `node_modules`: no instalado). Verificación OK. `build:standalone` falla como se espera sin esbuild. | `03b-sin-dependencias.txt` |
+| Suite completa con dependencias instaladas | `npm test` | **195 pruebas: 195 aprobadas, 0 fallidas, 0 omitidas** | `03-pruebas.txt` |
+| Suite completa **sin `node_modules` ni `npm ci`** (entorno del auditor) | `npm run validate`, `npm test`, `npm run verify:standalone` | Validación OK. **195 pruebas: 193 aprobadas, 0 fallidas, 2 omitidas con su motivo** (requieren esbuild y Ajv de `node_modules`). Verificación OK. `build:standalone` falla como se espera sin esbuild. | `03b-sin-dependencias.txt` |
 | Navegador, versión modular: 15 módulos, escritorio claro (1280×900) y móvil oscuro (390×844) | `python3 docs/evidencia/scripts/e2e_v051.py <url> <carpeta>` | 30 cargas; 0 errores o advertencias de consola; 0 violaciones de CSP; 0 desbordes; 0 violaciones axe (WCAG 2.0/2.1/2.2 A y AA) | `04-navegador-modular.json` |
 | Navegador, archivo único (build de publicación) | ídem | Mismos resultados | `05-navegador-build-autocontenida.json` |
 | CSP negativa, copia con atribución y host no autorizado | `csp_neg.py` | El script inyectado no se ejecuta y se reporta el bloqueo; al copiar se añade la atribución; en un host no autorizado aparece "Copia no autorizada" | `06-csp-y-proteccion.json` |
-| Build frente a fuentes | `npm run verify:standalone` | 18 archivos fuente idénticos (SHA-256); CSP con 2 hashes exactos; datos idénticos; **build de publicación (no acepta hosts de Claude)**; versión 0.5.1 | `07-verificar-build.txt` |
+| Build frente a fuentes | `npm run verify:standalone` | 18 archivos fuente idénticos (SHA-256); CSP con 2 hashes exactos; datos idénticos; **build de publicación (no acepta hosts de Claude)**; versión 0.5.8 | `07-verificar-build.txt` |
 | Dependencias | `npm audit` | 0 vulnerabilidades | `08-npm-audit.txt` |
 | Hosts autorizados, build de publicación (PRO-002) | `prot.py` | Bloquea `evil-copia.example.com`, `otro-usuario.github.io`, `cpaivanhernandez-star.github.io.evil.example`, `abc123.claudeusercontent.com` y `claude.ai`; permite solo el dominio del titular | `09-dominios-autorizados.jsonl` |
 
-### Desglose de las 168 pruebas (salida real de `node --test`)
+### Desglose de pruebas hasta v0.5.3 (las posteriores están en `tests/regresion-v054` a `v058`)
 
 | Archivo | Pruebas | Cubre |
 |---|---:|---|

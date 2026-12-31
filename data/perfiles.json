@@ -274,6 +274,30 @@
       "tipo": "condicion",
       "default": null,
       "nombre": "No es institución de crédito, sociedad financiera popular, SOFOM entidad regulada, IFPE ni sociedad cooperativa de ahorro y crédito (esas entidades observan su regulación financiera para el reporte de reclamaciones A-2701)"
+    },
+    {
+      "id": "plantilla_251_mas",
+      "nombre": "La empresa tiene 251 o más personas trabajadoras",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "plantilla_51_250",
+      "nombre": "La empresa tiene de 51 a 250 personas trabajadoras",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "plantilla_11_50",
+      "nombre": "La empresa tiene de 11 a 50 personas trabajadoras",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "dictamina_ef",
+      "nombre": "Está obligada u optó por dictaminar sus estados financieros (art. 32-A CFF)",
+      "default": null,
+      "tipo": "condicion"
     }
   ],
   "filtros_adicionales": {

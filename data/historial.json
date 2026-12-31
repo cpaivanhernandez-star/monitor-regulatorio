@@ -144,6 +144,30 @@
       "tipo": "alta",
       "descripcion": "Alta del ISR de nómina 2027 (tarifas y subsidio para el empleo) y activación de su simulador.",
       "motivo": "DOF 28/12/2026 (5809124) y Anexo 8 de la RMF 2027."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.5.8",
+      "registro": "LAB-2026-003",
+      "tipo": "verificacion",
+      "descripcion": "Registro electrónico de jornada: excepciones, requisitos y calendario por tamaño de empresa (primera fecha: 1/05/2027).",
+      "motivo": "Disposiciones de la STPS, DOF 16/12/2026, código 5807804."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.5.8",
+      "registro": "FIS-2027-011",
+      "tipo": "alta",
+      "descripcion": "Alta de los estímulos fiscales 2027-2030 del Artículo Tercero del decreto LISR.",
+      "motivo": "Lectura completa del texto vigente de la LISR."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.5.8",
+      "registro": "FIS-2027-012",
+      "tipo": "alta",
+      "descripcion": "Alta de los cambios operativos de la RMF 2027 frente a la de 2026; complementos en FIS-2027-002, 003, 004, 006, 007 y 009.",
+      "motivo": "Comparación regla por regla con los PDF del Portal del SAT."
     }
   ]
 }

@@ -977,7 +977,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Art. 22: no forman parte del costo comprobado de adquisición de acciones los intereses devengados no pagados ni el IVA de pasivos capitalizados; las aportaciones en especie de cuentas por cobrar, derechos de cobro o títulos de crédito se suman hasta que se cobren en efectivo. Art. 77: la utilidad fiscal neta resta las partidas no deducibles (con las excepciones del art. 28 fr. VIII y IX y la PTU) y las que no cumplan requisitos fiscales; la cuenta de capital de aportación excluye intereses e IVA de pasivos capitalizados y suma los aumentos al pagarse efectivamente, con soporte conforme al CFF. Art. 78: las reglas de reducción de capital aplican al reembolso, a la amortización de pérdidas y a la reducción de capital, haya o no cancelación de acciones. Se derogan el art. 36 fr. III párrafo cuarto y el art. 74 párrafo segundo. Art. 209 (personas morales del Capítulo XII del Título VII): nuevos porcientos máximos de deducción de inversiones (p. ej., 50% automóviles y camiones de carga; 100% equipo de cómputo; 40% para otras actividades no especificadas). Art. 214: quien deje ese régimen cumple con el Título II desde el ejercicio siguiente. Transitorio Segundo fr. IV: las inversiones realizadas hasta el 31/12/2026 conservan los porcientos anteriores; fr. VI: tratamientos que no pueden aplicarse junto con los estímulos de los arts. 189, 190, 202 y 203 (maquila, art. 182; fideicomisos inmobiliarios, art. 187).",
+      "despues": "Art. 22: no forman parte del costo comprobado de adquisición de acciones los intereses devengados no pagados ni el IVA de pasivos capitalizados; las aportaciones en especie de cuentas por cobrar, derechos de cobro o títulos de crédito se suman hasta que se cobren en efectivo. Art. 77: la utilidad fiscal neta resta las partidas no deducibles (con las excepciones del art. 28 fr. VIII y IX y la PTU) y las que no cumplan requisitos fiscales; la cuenta de capital de aportación excluye intereses e IVA de pasivos capitalizados y suma los aumentos al pagarse efectivamente, con soporte conforme al CFF. Art. 78: las reglas de reducción de capital aplican al reembolso, a la amortización de pérdidas y a la reducción de capital, haya o no cancelación de acciones. Se derogan el art. 36 fr. III párrafo cuarto y el art. 74 párrafo segundo. Art. 209 (personas morales del Capítulo XII del Título VII): nuevos porcientos máximos de deducción de inversiones (p. ej., 50% automóviles y camiones de carga; 100% equipo de cómputo; 40% para otras actividades no especificadas). Art. 214: quien deje ese régimen cumple con el Título II desde el ejercicio siguiente. Transitorio Segundo fr. IV: las inversiones realizadas hasta el 31/12/2026 conservan los porcientos anteriores; fr. VI: tratamientos que no pueden aplicarse junto con los estímulos de los arts. 189, 190, 202 y 203 (maquila, art. 182; fideicomisos inmobiliarios, art. 187). RMF 2027, regla 2.8.1.18: la certificación de pasivos capitalizados separa principal, intereses devengados no pagados e IVA.",
       "resumen": "Cambios restantes del decreto (DOF 13/11/2026), vigentes desde el 01/01/2027: costo de acciones y capital de aportación (arts. 22, 77 y 78), derogaciones de los arts. 36 y 74, porcientos de deducción del régimen de personas morales del Capítulo XII del Título VII (art. 209) y salida de ese régimen (art. 214). RESICO, intereses, anticipos y pagos al extranjero están en FIS-2027-006 a FIS-2027-010.",
       "sujetos": [
         "Personas morales y personas físicas según cada artículo"
@@ -1015,9 +1015,10 @@
       "sanciones": [],
       "fuentes": [
         "F-DOF-5803758",
-        "F-CD-LISR-2026"
+        "F-CD-LISR-2026",
+        "F-SIDOF-5809324"
       ],
-      "fecha_ultima_verificacion": "2026-12-07",
+      "fecha_ultima_verificacion": "2026-12-31",
       "observaciones": "Cotejado el 07/12/2026 contra el texto vigente de la LISR y el decreto con sus transitorios (Cámara de Diputados), aportados por el titular.",
       "impacto": 4,
       "conflictos": [],
@@ -1037,6 +1038,11 @@
           "fecha": "2026-12-07",
           "tipo": "verificacion",
           "descripcion": "Arts. 22, 36, 74, 77, 78, 209 y 214 y transitorio Segundo fr. IV y VI cotejados contra el texto vigente y el decreto; pasa a verificado."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorpora la regla 2.8.1.18 de la RMF 2027."
         }
       ],
       "vigencia_verificada": true,
@@ -1091,6 +1097,11 @@
           "afirmacion": "El decreto entra en vigor el 1 de enero de 2027",
           "localizador": "Decreto DOF 13-11-2026, transitorio Único",
           "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Certificación de pasivos con desglose de intereses e IVA",
+          "localizador": "RMF 2027, regla 2.8.1.18, fr. X",
+          "fuente": "F-SIDOF-5809324"
         }
       ]
     },
@@ -1163,13 +1174,47 @@
           "naturaleza": "obligacion",
           "condiciones": [],
           "continua": false
+        },
+        {
+          "id": "FIS-2027-003-P4",
+          "tipo": "presentacion",
+          "fecha": "2027-04-15",
+          "descripcion": "Aviso para optar por publicar la información del ISR diferido de 2026 (ficha 81/ISR)",
+          "fundamento": "RMF 2027, transitorio Vigésimo Primero, fr. I",
+          "sujetos": "Sociedad que tenía el carácter de integradora",
+          "condicion": "Solo si el grupo elige esta opción",
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "RMF 2027, transitorio Vigésimo Primero, fr. I",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-003-P5",
+          "tipo": "presentacion",
+          "fecha": "2027-05-30",
+          "descripcion": "Publicar la información del ISR diferido de 2026 en Internet, el DOF y dos periódicos",
+          "fundamento": "RMF 2027, transitorio Vigésimo Primero, fr. II y III",
+          "sujetos": "Sociedades que conformaban el grupo",
+          "condicion": "Solo si el grupo eligió esta opción",
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "RMF 2027, transitorio Vigésimo Primero, fr. II y III",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
         }
       ],
       "estado_juridico": "publicada",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Régimen opcional para grupos de sociedades (arts. 59 a 71 LISR) con diferimiento de impuesto.",
-      "despues": "Capítulo VI derogado; desintegración al 1/01/2027 y pago del impuesto diferido conforme al transitorio. RMF 2027, transitorio Octavo: la desintegración opera sin presentar aviso; la autoridad actualiza las obligaciones con la información de sus registros.",
+      "despues": "Capítulo VI derogado; desintegración al 1/01/2027 y pago del impuesto diferido conforme al transitorio. RMF 2027, transitorio Octavo: la desintegración opera sin presentar aviso; la autoridad actualiza las obligaciones con la información de sus registros. La declaración de 2026 y la de 2027 con el impuesto diferido se presentan en la forma oficial 23 (transitorio Vigésimo Tercero).",
       "resumen": "El decreto deroga el Capítulo VI del Título II (arts. 59 a 71, régimen opcional para grupos de sociedades). Las sociedades se desintegran el 1/01/2027; el impuesto diferido del tercer ejercicio inmediato anterior se paga a más tardar el 31/03/2027, y el impuesto diferido pendiente (actualizado) y el de 2026 conforme al art. 64, a más tardar el 31/12/2027.",
       "sujetos": [
         "Sociedades integradoras e integradas"
@@ -1263,6 +1308,16 @@
           "afirmacion": "Desintegración al 1/01/2027 sin necesidad de presentar aviso",
           "localizador": "RMF 2027, transitorio Octavo",
           "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Opción de publicar el ISR diferido: aviso al 15/04/2027 y publicación al 30/05/2027",
+          "localizador": "RMF 2027, transitorio Vigésimo Primero",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Forma oficial 23 para las declaraciones de 2026 y 2027",
+          "localizador": "RMF 2027, transitorio Vigésimo Tercero",
+          "fuente": "F-SIDOF-5809324"
         }
       ]
     },
@@ -1328,7 +1383,7 @@
       "estado_verificacion": "verificada",
       "tipo": "obligacion_recurrente",
       "antes": null,
-      "despues": "Retención anual sobre intereses 0.68% (art. 24). Recargos por prórroga 1.38% mensual (art. 11 fr. I). Pago a plazos (art. 11 fr. II): 1.42% hasta 12 meses, 1.63% de más de 12 y hasta 24 meses, 1.97% más de 24 meses o diferido; estas tasas incluyen la actualización del CFF. Recargos por mora 2027: 2.07% mensual (RMF 2027, regla 2.1.20).",
+      "despues": "Retención anual sobre intereses 0.68% (art. 24). Recargos por prórroga 1.38% mensual (art. 11 fr. I). Pago a plazos (art. 11 fr. II): 1.42% hasta 12 meses, 1.63% de más de 12 y hasta 24 meses, 1.97% más de 24 meses o diferido; estas tasas incluyen la actualización del CFF. Recargos por mora 2027: 2.07% mensual (RMF 2027, regla 2.1.20). Equivalente diario opcional de la retención sobre intereses: 0.00186% (RMF 2027, regla 3.5.4).",
       "resumen": "Ley anual de ingresos. Para 2027 fija la tasa de retención del ISR sobre intereses (arts. 54 y 135 LISR) en 0.68% anual y las tasas de recargos por prórroga y pago a plazos. El art. 25, fr. XIX (IEPS combustibles para enajenantes que no son fabricantes ni importadores) entra en vigor el 1/07/2027.",
       "sujetos": [
         "Contribuyentes en general",
@@ -1436,6 +1491,11 @@
         {
           "afirmacion": "Tasa mensual de recargos por mora 2027: 2.07%",
           "localizador": "RMF 2027, regla 2.1.20",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Tasa diaria opcional: 0.00186%",
+          "localizador": "RMF 2027, regla 3.5.4",
           "fuente": "F-SIDOF-5809324"
         }
       ]
@@ -1631,7 +1691,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Límite de ingresos del ejercicio anterior: 5 mdp. Tabla mensual: hasta 25,000 (1.00%), 50,000 (1.10%), 83,333.33 (1.50%), 208,333.33 (2.00%), 5,000,000 (2.50%). Tabla anual: hasta 300,000 (1.00%), 600,000 (1.10%), 1,000,000 (1.50%), 2,500,000 (2.00%), 5,000,000 (2.50%). Pago trimestral opcional desde el primer trimestre de 2027 (RMF 2027, regla 3.13.35): hasta 75,000 (1.00%), 150,000 (1.10%), 249,999.99 (1.50%), 624,999.99 (2.00%), 5,000,000 (2.50%); a más tardar el día 17 de abril, julio, octubre y enero. Adeudos: hasta 12 parcialidades por periodo para permanecer en el régimen, con recargos de 1.42% mensual (regla 3.13.37). Opción de IVA al 7% sobre contraprestaciones gravadas cobradas (LIF art. 25 fr. XVIII): se elige en la declaración de ISR, se paga a más tardar el día 17 del mes siguiente y no puede variarse en el ejercicio (reglas 3.13.38 y 3.13.39).",
+      "despues": "Límite de ingresos del ejercicio anterior: 5 mdp. Tabla mensual: hasta 25,000 (1.00%), 50,000 (1.10%), 83,333.33 (1.50%), 208,333.33 (2.00%), 5,000,000 (2.50%). Tabla anual: hasta 300,000 (1.00%), 600,000 (1.10%), 1,000,000 (1.50%), 2,500,000 (2.00%), 5,000,000 (2.50%). Pago trimestral opcional desde el primer trimestre de 2027 (RMF 2027, regla 3.13.35): hasta 75,000 (1.00%), 150,000 (1.10%), 249,999.99 (1.50%), 624,999.99 (2.00%), 5,000,000 (2.50%); a más tardar el día 17 de abril, julio, octubre y enero. Adeudos: hasta 12 parcialidades por periodo para permanecer en el régimen, con recargos de 1.42% mensual (regla 3.13.37). Opción de IVA al 7% sobre contraprestaciones gravadas cobradas (LIF art. 25 fr. XVIII): se elige en la declaración de ISR, se paga a más tardar el día 17 del mes siguiente y no puede variarse en el ejercicio (reglas 3.13.38 y 3.13.39). Buzón tributario y e.firma: obligación exigible desde el 1/01/2028 (transitorio Décimo Octavo). Quien sale del régimen paga conforme a la actividad empresarial o al arrendamiento desde el mes siguiente (regla 3.13.5).",
       "resumen": "Pueden tributar en RESICO las personas físicas con actividades empresariales o profesionales cuyos ingresos del ejercicio anterior no excedan de 5 mdp. Las personas físicas exclusivamente agropecuarias con ingresos de hasta 1 mdp no pagan ISR por esos ingresos. El art. 113-H fr. II fija el límite de 5 mdp para reanudar actividades. El umbral no basta por sí solo: deben cumplirse los demás requisitos y exclusiones del régimen.",
       "sujetos": [
         "Personas físicas con actividades empresariales o profesionales"
@@ -1721,6 +1781,16 @@
         {
           "afirmacion": "Opción de IVA al 7%: elección en la declaración y sin variación en el ejercicio",
           "localizador": "RMF 2027, reglas 3.13.38 y 3.13.39",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Buzón tributario y e.firma exigibles desde el día siguiente al 31/12/2027",
+          "localizador": "RMF 2027, transitorio Décimo Octavo",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Salida del régimen: nuevo régimen desde el mes siguiente",
+          "localizador": "RMF 2027, regla 3.13.5",
           "fuente": "F-SIDOF-5809324"
         }
       ]
@@ -1846,6 +1916,11 @@
         {
           "afirmacion": "Opción de IVA al 7%: elección en la declaración y sin variación en el ejercicio",
           "localizador": "RMF 2027, reglas 3.13.38 y 3.13.39",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "El SAT verifica el límite de 50 mdp con la anual y puede pasar al contribuyente al Título II desde el ejercicio siguiente",
+          "localizador": "RMF 2027, regla 3.13.27",
           "fuente": "F-SIDOF-5809324"
         }
       ]
@@ -1999,7 +2074,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Anticipos por la prestación de servicios y por el otorgamiento del uso o goce temporal de bienes (art. 25 párr. tercero): se deducen únicamente en el ejercicio en que se presta el servicio o transcurre el periodo de uso o goce; si abarca más de un ejercicio, la deducción procede solo en la parte efectivamente recibida u otorgada. Anticipos por gastos del art. 25 fr. III (art. 27 fr. XVIII párr. segundo): deducibles en el ejercicio en que se efectúan si el CFDI del anticipo se obtiene en ese ejercicio y el CFDI por el total a más tardar el último día del ejercicio siguiente. Excepción (art. 27 fr. XVIII último párrafo): esa regla no aplica a los anticipos del art. 25 párr. tercero, sin perjuicio de contar con dos comprobantes: el CFDI del anticipo en el mismo ejercicio en que se pagó y el CFDI que ampare la totalidad de la operación. Este párrafo no fija plazo para el segundo; el de \"a más tardar el último día del ejercicio siguiente\" es del párrafo segundo y no se extiende a la excepción.",
+      "despues": "Anticipos por la prestación de servicios y por el otorgamiento del uso o goce temporal de bienes (art. 25 párr. tercero): se deducen únicamente en el ejercicio en que se presta el servicio o transcurre el periodo de uso o goce; si abarca más de un ejercicio, la deducción procede solo en la parte efectivamente recibida u otorgada. Anticipos por gastos del art. 25 fr. III (art. 27 fr. XVIII párr. segundo): deducibles en el ejercicio en que se efectúan si el CFDI del anticipo se obtiene en ese ejercicio y el CFDI por el total a más tardar el último día del ejercicio siguiente. Excepción (art. 27 fr. XVIII último párrafo): esa regla no aplica a los anticipos del art. 25 párr. tercero, sin perjuicio de contar con dos comprobantes: el CFDI del anticipo en el mismo ejercicio en que se pagó y el CFDI que ampare la totalidad de la operación. Este párrafo no fija plazo para el segundo; el de \"a más tardar el último día del ejercicio siguiente\" es del párrafo segundo y no se extiende a la excepción. RMF 2027, transitorio Décimo Séptimo: el párrafo tercero del art. 25 aplica a los anticipos efectuados desde el 1/01/2027; los efectuados hasta el 31/12/2026 se deducen con las disposiciones anteriores.",
       "resumen": "Separa dos tratamientos de anticipos y una excepción expresa. El texto no fija un método para determinar \"la parte efectivamente recibida u otorgada\" cuando la prestación o el uso abarca varios ejercicios; el monitor no lo calcula.",
       "sujetos": [
         "Contribuyentes del Título II"
@@ -2028,9 +2103,10 @@
       ],
       "sanciones": [],
       "fuentes": [
-        "F-DOF-5803758"
+        "F-DOF-5803758",
+        "F-SIDOF-5809324"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
+      "fecha_ultima_verificacion": "2026-12-31",
       "observaciones": "Contenido cotejado contra el texto publicado en SIDOF.",
       "impacto": 3,
       "conflictos": [],
@@ -2056,6 +2132,11 @@
           "fecha": "2026-12-07",
           "tipo": "correccion",
           "descripcion": "R3: la excepción del art. 27 fr. XVIII último párrafo incluye ambos comprobantes (anticipo y totalidad de la operación) y no hereda el plazo del párrafo segundo (R2-001)."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorpora el transitorio Décimo Séptimo de la RMF 2027."
         }
       ],
       "evidencia": [
@@ -2073,6 +2154,11 @@
           "afirmacion": "La regla del párrafo segundo no aplica a los anticipos del art. 25 párr. tercero, sin perjuicio de contar con el CFDI del anticipo en el ejercicio del pago y con el CFDI que ampare la totalidad de la operación; no fija plazo para este último",
           "localizador": "Art. 27 fr. XVIII último párrafo",
           "fuente": "F-DOF-5803758"
+        },
+        {
+          "afirmacion": "La regla nueva aplica a anticipos efectuados desde el 1/01/2027; los anteriores conservan las disposiciones vigentes al 31/12/2026",
+          "localizador": "RMF 2027, transitorio Décimo Séptimo",
+          "fuente": "F-SIDOF-5809324"
         }
       ]
     },
@@ -2202,6 +2288,461 @@
           "afirmacion": "Entero de una cantidad equivalente a la que debió retenerse, referida a la fecha de exigibilidad, devengo o pago (lo que suceda primero); conversión al momento de la retención; no fija día límite de entero",
           "localizador": "Art. 153 párr. quinto",
           "fuente": "F-DOF-5803758"
+        }
+      ]
+    },
+    {
+      "id": "FIS-2027-011",
+      "titulo": "Estímulos fiscales 2027-2030: Plan México, polos de desarrollo, economía circular y sureste (Artículo Tercero, decreto LISR)",
+      "materias": [
+        "FIS"
+      ],
+      "autoridades": [
+        "SHCP",
+        "SAT",
+        "SE",
+        "SEMARNAT"
+      ],
+      "ordenamiento": "Decreto de reformas a la LISR, disposiciones de vigencia transitoria",
+      "articulos": [
+        "Artículo Tercero, apartados A, B y C"
+      ],
+      "transitorios": [
+        "Transitorio Único (vigencia)"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "FIS-2027-011-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-01-01",
+          "descripcion": "Entran en vigor los estímulos del Artículo Tercero",
+          "fundamento": "Transitorio Único",
+          "sujetos": "Contribuyentes que cumplan los requisitos",
+          "condicion": null,
+          "fuente": "F-CD-LISR-2026",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Único",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-011-P2",
+          "tipo": "publicacion",
+          "fecha": "2027-01-31",
+          "descripcion": "Comité de Evaluación, SEMARNAT y SHCP: emitir los lineamientos de los estímulos",
+          "fundamento": "Artículo Tercero, apartado C, fr. I, incisos e), f) y g)",
+          "sujetos": "Autoridades",
+          "condicion": null,
+          "fuente": "F-CD-LISR-2026",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Artículo Tercero, apartado C, fr. I, incisos e), f) y g)",
+          "perfiles": [],
+          "naturaleza": "autoridad",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-011-P3",
+          "tipo": "periodo",
+          "fecha": "2030-09-30",
+          "descripcion": "Último día para adquirir bienes nuevos con deducción inmediata (Plan México y Polos de Desarrollo Económico para el Bienestar)",
+          "fundamento": "Artículo Tercero, apartado A, fr. I inciso b) y fr. II inciso b)",
+          "sujetos": "Contribuyentes con constancia o en polos autorizados",
+          "condicion": "Solo quien opte por el estímulo y cumpla sus requisitos",
+          "fuente": "F-CD-LISR-2026",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Artículo Tercero, apartado A, fr. I inciso b) y fr. II inciso b)",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Estímulos similares en decretos del Ejecutivo: Istmo (05/06/2023), Progreso I y Mérida I (28/06/2024), Plan México (21/01/2025), Polos de Desarrollo Económico (22/05/2025) y economía circular (04/07/2025). Quien ya los aplica o inició trámites continúa con ellos hasta su conclusión (apartado C, fr. V a VIII).",
+      "despues": "Plan México (A, fr. I): deducción inmediata de 35% a 89% según el bien o la actividad, por bienes nuevos adquiridos del 1/01/2027 al 30/09/2030 y usados al menos dos años; deducción adicional de 25% del incremento en capacitación o innovación (ejercicios 2027 a 2030). Requiere proyecto y constancia del Comité de Evaluación, con bolsa limitada. Polos de Desarrollo Económico para el Bienestar (A, fr. II) y polos de economía circular (A, fr. III): deducción inmediata de 100% y deducción adicional de 25%; en economía circular, además, crédito de 100% contra derechos por uso del inmueble para desarrolladores. Istmo de Tehuantepec (B, fr. I) y Progreso I y Mérida I (B, fr. II): crédito de 100% del ISR por tres ejercicios y de 50% en los tres siguientes (hasta 90% si se superan los niveles mínimos de empleo), deducción inmediata de 100% durante seis ejercicios y crédito de 100% del IVA por cuatro años en operaciones dentro de los polos.",
+      "resumen": "El decreto de la LISR lleva a rango de ley, de 2027 a 2030, los estímulos del Plan México, de los polos de desarrollo y del sureste. No son automáticos: exigen opinión de cumplimiento positiva o estar al corriente, proyecto o ubicación en un polo y, según el caso, constancia o autorización. El estímulo no es ingreso acumulable y no se transmite por fusión o escisión.",
+      "sujetos": [
+        "Personas morales del Título II y del Título VII, Capítulo XII, y personas físicas con actividad empresarial del Título IV, Capítulo II, Sección I, que cumplan los requisitos de cada estímulo"
+      ],
+      "excepciones": [
+        "Deducción inmediata: no aplica a mobiliario y equipo de oficina, automóviles de combustión interna (en el sureste, automóviles en general), blindaje, bienes no identificables individualmente ni aviones distintos de los de aerofumigación agrícola.",
+        "No aplica a quien esté en los listados de los arts. 69, 69-B o 69-B Bis CFF, tenga créditos firmes o sin garantía suficiente, esté en liquidación, con sellos digitales restringidos o cancelados, o vinculado a proceso penal fiscal (apartado C, fr. IV).",
+        "Los estímulos de polos y del sureste no se combinan con maquila (arts. 181 y 182), fideicomisos inmobiliarios (187 y 188), los de los arts. 189, 190, 202 y 203 ni con los del Plan México (apartado C, fr. II)."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "pm_general",
+          "tipo": "condicionada",
+          "condicion": "Tener un proyecto de inversión, capacitación o innovación autorizado, o ubicarse en un polo",
+          "fundamento": "Artículo Tercero del decreto LISR (DOF 13/11/2026)",
+          "explicacion": "Opcional; sin constancia, autorización o ubicación en un polo no hay estímulo.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pf_empresarial",
+          "tipo": "condicionada",
+          "condicion": "Actividad empresarial o profesional (Sección I) con proyecto autorizado o en un polo",
+          "fundamento": "Artículo Tercero del decreto LISR (DOF 13/11/2026)",
+          "explicacion": "RESICO de personas físicas no está entre los regímenes previstos.",
+          "supuestos": []
+        },
+        {
+          "perfil": "holding",
+          "tipo": "condicionada",
+          "condicion": "Que la propia sociedad invierta y cumpla los requisitos",
+          "fundamento": "Artículo Tercero del decreto LISR (DOF 13/11/2026)",
+          "explicacion": "El derecho es personal: no se comparte con el grupo.",
+          "supuestos": []
+        },
+        {
+          "perfil": "comercio",
+          "tipo": "condicionada",
+          "condicion": "Inversión en activos nuevos con proyecto autorizado o en un polo",
+          "fundamento": "Artículo Tercero del decreto LISR (DOF 13/11/2026)",
+          "explicacion": "Revisar el porcentaje del bien o de la actividad.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Menor ISR por deducción inmediata y deducción adicional",
+        "Interacción con el límite de deducciones: el art. 78-E fr. V excluye estos beneficios del Capítulo X (ver FIS-2027-001)"
+      ],
+      "acciones": [
+        "Revisar si hay inversiones, capacitación o innovación planeadas para 2027 a 2030",
+        "Verificar opinión de cumplimiento positiva y buzón tributario",
+        "Esperar los lineamientos (plazo de la autoridad: 31/01/2027) antes de presentar el proyecto",
+        "Llevar el registro específico de inversiones y gastos (RMF 2027, Capítulos 11.11, 11.13, 11.14, 11.16 y 11.17)"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal",
+        "Finanzas",
+        "Dirección"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-CD-LISR-2026",
+        "F-SIDOF-5809324"
+      ],
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "Leído completo en la LISR vigente (Cámara de Diputados), que reproduce el decreto. Las tablas para deducir el remanente al enajenar los bienes no se transcriben. Mientras no haya lineamientos nuevos aplican los anteriores en lo que no se opongan (apartado C, fr. X).",
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2026-12-31",
+          "tipo": "alta",
+          "descripcion": "Alta al resolver PEN-FIS-004: lectura completa del Artículo Tercero y de los capítulos de la RMF 2027 que lo reglamentan."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Lineamientos nuevos del Comité de Evaluación, SEMARNAT y SHCP (plazo de la autoridad: 31/01/2027) y adecuación de los decretos previos.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Plan México: requisitos, constancia del Comité de Evaluación y deducción inmediata de bienes adquiridos del 1/01/2027 al 30/09/2030",
+          "localizador": "Artículo Tercero, apartado A, fr. I, incisos a) y b)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Porcentajes de deducción inmediata: de 35% a 89%",
+          "localizador": "Artículo Tercero, apartado A, fr. I, inciso c)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Deducción adicional de 25% del incremento en capacitación o innovación, ejercicios 2027 a 2030",
+          "localizador": "Artículo Tercero, apartado A, fr. I, inciso e)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Bolsa: hasta 28,500 mdp para deducción inmediata y 1,500 mdp para la adicional; mínimo 1,000 mdp para contribuyentes con ingresos de hasta 100 mdp",
+          "localizador": "Artículo Tercero, apartado A, fr. I, inciso f)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Polos de Desarrollo Económico para el Bienestar: deducción inmediata de 100% y adicional de 25%",
+          "localizador": "Artículo Tercero, apartado A, fr. II, incisos b) y c)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Economía circular: crédito contra derechos, deducción adicional de 25% e inmediata de 100%",
+          "localizador": "Artículo Tercero, apartado A, fr. III, incisos e), f) y h)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Istmo: crédito de ISR de 100% y 50% (hasta 90%), deducción inmediata de 100% por seis ejercicios y crédito de IVA por cuatro años",
+          "localizador": "Artículo Tercero, apartado B, fr. I, incisos c), d) y f)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Progreso I y Mérida I: mismos beneficios; el de IVA corre desde el 1/01/2027",
+          "localizador": "Artículo Tercero, apartado B, fr. II, incisos c), d) y f)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "No acumulable, personal e intransmisible; exclusiones e incompatibilidades",
+          "localizador": "Artículo Tercero, apartado C, fr. I, II y IV",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Lineamientos a más tardar el 31/01/2027",
+          "localizador": "Artículo Tercero, apartado C, fr. I, incisos e), f) y g)",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Reglas de registro, pago y pérdida del derecho de cada estímulo",
+          "localizador": "RMF 2027, Capítulos 11.11, 11.13, 11.14, 11.16 y 11.17",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Los proyectos en curso siguen con las reglas de la RMF 2026 hasta su conclusión",
+          "localizador": "RMF 2027, transitorio Trigésimo Primero",
+          "fuente": "F-SIDOF-5809324"
+        }
+      ]
+    },
+    {
+      "id": "FIS-2027-012",
+      "titulo": "RMF 2027: cambios operativos frente a la RMF 2026 para los perfiles del monitor",
+      "materias": [
+        "FIS"
+      ],
+      "autoridades": [
+        "SAT"
+      ],
+      "ordenamiento": "Resolución Miscelánea Fiscal para 2027",
+      "articulos": [
+        "Reglas 2.1.6, 2.1.36, 2.3.16, 2.4.18, 2.8.1.6, 2.8.1.18, 3.2.28 y 3.5.4"
+      ],
+      "transitorios": [
+        "Primero",
+        "Quinto",
+        "Décimo Cuarto",
+        "Décimo Octavo"
+      ],
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "FIS-2027-012-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-01-01",
+          "descripcion": "Entra en vigor la RMF 2027 (vigente hasta el 31/12/2027)",
+          "fundamento": "Transitorio Primero",
+          "sujetos": "Contribuyentes",
+          "condicion": null,
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-012-P2",
+          "tipo": "presentacion",
+          "fecha": "2027-04-20",
+          "descripcion": "Personas morales: enviar la balanza ajustada al cierre de 2026 y, si no hubo modificaciones, el catálogo de cuentas",
+          "fundamento": "Regla 2.8.1.6, fr. I y II inciso e)",
+          "sujetos": "Personas morales obligadas a enviar contabilidad electrónica",
+          "condicion": "Quien dictamina tiene hasta el 31/05/2027",
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Regla 2.8.1.6, fr. I y II inciso e)",
+          "perfiles": [
+            "pm_general"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-012-P3",
+          "tipo": "presentacion",
+          "fecha": "2027-05-31",
+          "descripcion": "Contribuyentes que dictaminan: límite ampliado para la balanza ajustada al cierre de 2026",
+          "fundamento": "Regla 2.8.1.6, fr. II inciso e)",
+          "sujetos": "Contribuyentes obligados o que optaron por dictaminar (art. 32-A CFF)",
+          "condicion": "Solo si dictamina estados financieros",
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Regla 2.8.1.6, fr. II inciso e)",
+          "perfiles": [
+            "pm_general"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "dictamina_ef"
+          ],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-012-P4",
+          "tipo": "inicio_aplicacion",
+          "fecha": "2028-01-01",
+          "descripcion": "Empiezan a aplicar las sanciones del art. 86-D CFF por no habilitar el buzón tributario o no actualizar los medios de contacto",
+          "fundamento": "Transitorio Quinto",
+          "sujetos": "Contribuyentes sin buzón habilitado",
+          "condicion": null,
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Quinto",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "RMF 2026 y sus modificaciones: sin plazo especial de balanza para quien dictamina; certificación de pasivos sin desglose de intereses e IVA; retención diaria opcional sobre intereses de 0.00247%.",
+      "despues": "Contabilidad electrónica (2.8.1.6): el catálogo se envía también cuando cambian estructura o nomenclatura; si no hubo cambios en el año, se envía junto con la balanza de cierre; quien dictamina tiene hasta el 31 de mayo. Capitalización de pasivos (2.8.1.18): la certificación separa principal, intereses devengados no pagados e IVA. Retención sobre intereses (3.5.4): tasa diaria opcional de 0.00186% para el sistema financiero. Opinión de cumplimiento (2.1.36): suscripción para recibirla cada mes por correo durante seis meses. Coeficiente de utilidad menor (3.2.28, nueva): acreditar las cifras estimadas con documentación. Autocorrección con cantidades a favor (2.3.16, nueva): requisitos para aplicarlas durante una revisión. RFC de personas morales (2.4.18, nueva): revisión previa opcional, cuando el SAT habilite el aplicativo. Días inhábiles del SAT en 2027 (2.1.6): 25 y 26 de marzo; el periodo vacacional de cierre de 2026 termina el 4 de enero. Renumeración: las reglas de partes relacionadas pasan de 3.9.x a 3.8.x; el capítulo 3.9 es ahora el del control de deducciones.",
+      "resumen": "Comparación regla por regla de la RMF 2027 contra la RMF 2026 modificada, limitada a los perfiles del monitor. Las reglas del control de deducciones, RESICO, recargos, grupos de sociedades y nómina están en FIS-2027-001, 003, 004, 006, 007 y NOM-2026-002; las de los estímulos, en FIS-2027-011.",
+      "sujetos": [
+        "Contribuyentes según cada regla"
+      ],
+      "excepciones": [
+        "Fuera de alcance: hidrocarburos y controles volumétricos, donatarias, sector primario, seguros, tabacos, proveedores de certificación, plataformas de financiamiento colectivo y estímulos sectoriales."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "pm_general",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "RMF 2027",
+          "explicacion": "Contabilidad electrónica, opinión de cumplimiento, coeficiente de utilidad y capitalización de pasivos.",
+          "supuestos": []
+        },
+        {
+          "perfil": "holding",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "RMF 2027",
+          "explicacion": "Certificación de pasivos capitalizados y renumeración de reglas de partes relacionadas.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pf_empresarial",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "RMF 2027",
+          "explicacion": "Balanza de cierre a más tardar el 22 de mayo; opinión de cumplimiento.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Calendario de contabilidad electrónica",
+        "Referencias a reglas de partes relacionadas en contratos, estudios y papeles de trabajo"
+      ],
+      "acciones": [
+        "Actualizar el calendario de envío de contabilidad electrónica",
+        "Corregir las citas de reglas 3.9.x a 3.8.x en papeles de trabajo de partes relacionadas",
+        "Pedir la certificación de pasivos con el desglose nuevo",
+        "Habilitar buzón tributario y actualizar medios de contacto antes de 2028"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal",
+        "Contabilidad"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5809324",
+        "F-SAT-RMF2026-COMP"
+      ],
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "Comparación automatizada del texto de 1,088 reglas (RMF 2026 compilada a su tercera modificación, más la cuarta y la quinta) y lectura directa de las reglas citadas. No sustituye la lectura de la RMF completa.",
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2026-12-31",
+          "tipo": "alta",
+          "descripcion": "Alta con la comparación RMF 2026 contra RMF 2027, en el alcance autorizado por el titular."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Anexos de la RMF 2027 distintos del 8 y capítulos 9.2 y 9.3 (regularización fiscal y retorno de recursos), sin analizar.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Catálogo y balanza de cierre; 20 de abril personas morales, 31 de mayo quienes dictaminan, 22 de mayo personas físicas",
+          "localizador": "Regla 2.8.1.6",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Certificación de pasivos: principal, intereses devengados no pagados e IVA",
+          "localizador": "Regla 2.8.1.18, fr. X",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Tasa diaria opcional de retención sobre intereses: 0.00186%",
+          "localizador": "Regla 3.5.4",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Suscripción mensual a la opinión de cumplimiento, por seis meses",
+          "localizador": "Regla 2.1.36",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Coeficiente de utilidad menor: acreditar cifras estimadas",
+          "localizador": "Regla 3.2.28",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Aplicación de cantidades a favor en autocorrección",
+          "localizador": "Regla 2.3.16",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Revisión previa a la inscripción en el RFC, desde que se habilite el aplicativo",
+          "localizador": "Regla 2.4.18 y transitorio Décimo Cuarto",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Días inhábiles: 25 y 26 de marzo de 2027; vacaciones del 18/12/2026 al 4/01/2027",
+          "localizador": "Regla 2.1.6",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Buzón tributario: sanciones desde el día siguiente al 31/12/2027",
+          "localizador": "Transitorio Quinto",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Partes relacionadas en las reglas 3.8.1.1 a 3.8.13",
+          "localizador": "Capítulo 3.8",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Texto anterior: tasa diaria de 0.00247%; sin plazo especial de balanza para quien dictamina; partes relacionadas en 3.9.x",
+          "localizador": "Reglas 3.5.4, 2.8.1.6 y Capítulo 3.9 de la RMF 2026",
+          "fuente": "F-SAT-RMF2026-COMP"
         }
       ]
     },
@@ -2490,8 +3031,7 @@
       "acciones": [
         "Inventariar jornadas actuales por puesto",
         "Rediseñar horarios a 46 h semanales",
-        "Implementar registro electrónico de entradas y salidas",
-        "Vigilar las disposiciones generales de la STPS",
+        "Implementar registro electrónico de entradas y salidas en la fecha que corresponda (ver LAB-2026-003)",
         "Revisar contratos individuales y colectivos",
         "Simular costo de mantener capacidad"
       ],
@@ -2552,7 +3092,8 @@
         "994 fr. IV Bis"
       ],
       "transitorios": [
-        "Quinto (disposiciones generales desde el 1/01/2027)"
+        "Quinto y Sexto LFT",
+        "Primero y Segundo de las disposiciones de la STPS (vigencia y calendario)"
       ],
       "fecha_publicacion": "2026-05-01",
       "fecha_vigencia": "2026-05-01",
@@ -2574,27 +3115,88 @@
           "naturaleza": "vigencia",
           "condiciones": [],
           "continua": false
+        },
+        {
+          "id": "LAB-2026-003-P2",
+          "tipo": "implementacion",
+          "fecha": "2027-05-01",
+          "descripcion": "Implementar el registro electrónico de jornada: empresas de 251 o más personas trabajadoras",
+          "fundamento": "Transitorio Segundo de las disposiciones STPS",
+          "sujetos": "Personas empleadoras no exceptuadas",
+          "condicion": "Empresa con 251 o más personas trabajadoras",
+          "fuente": "F-SIDOF-5807804",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Segundo de las disposiciones STPS",
+          "perfiles": [],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "plantilla_251_mas"
+          ],
+          "continua": true
+        },
+        {
+          "id": "LAB-2026-003-P3",
+          "tipo": "implementacion",
+          "fecha": "2029-01-01",
+          "descripcion": "Implementar el registro electrónico de jornada: empresas de 51 a 250 personas trabajadoras",
+          "fundamento": "Transitorio Segundo de las disposiciones STPS",
+          "sujetos": "Personas empleadoras no exceptuadas",
+          "condicion": "Empresa de 51 a 250 personas trabajadoras",
+          "fuente": "F-SIDOF-5807804",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Segundo de las disposiciones STPS",
+          "perfiles": [],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "plantilla_51_250"
+          ],
+          "continua": true
+        },
+        {
+          "id": "LAB-2026-003-P4",
+          "tipo": "implementacion",
+          "fecha": "2030-01-01",
+          "descripcion": "Implementar el registro electrónico de jornada: empresas de 11 a 50 personas trabajadoras",
+          "fundamento": "Transitorio Segundo de las disposiciones STPS",
+          "sujetos": "Personas empleadoras no exceptuadas",
+          "condicion": "Empresa de 11 a 50 personas trabajadoras",
+          "fuente": "F-SIDOF-5807804",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Segundo de las disposiciones STPS",
+          "perfiles": [],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "plantilla_11_50"
+          ],
+          "continua": true
         }
       ],
       "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Sin obligación legal expresa de registro electrónico de jornada.",
-      "despues": "Registrar electrónicamente la jornada de cada persona trabajadora (inicio y fin) y entregarla a la autoridad cuando lo requiera; el registro acordado hace prueba plena.",
-      "resumen": "La persona empleadora obligada debe registrar electrónicamente la jornada de cada persona trabajadora. La STPS emitirá disposiciones de carácter general con el ámbito de aplicación y las excepciones; entran en vigor el 1/01/2027. El incumplimiento se sanciona con 250 a 5,000 UMA (art. 994 fr. IV Bis).",
+      "despues": "Registrar por persona: fecha, inicio y fin de la jornada, horas ordinarias y extraordinarias, incidencias y, en su caso, descansos; nombre, CURP y puesto; y datos del patrón (Cuarta). El sistema se elige libremente, pero debe identificar a cada persona, garantizar inalterabilidad y trazabilidad, exportar en JSON o CSV y en PDF, y prever un registro alternativo ante fallas (Séptima). La persona trabajadora puede consultar y pedir correcciones dentro de 15 días (Sexta). Conservar al menos el último año y un año después de terminar la relación laboral (Octava). Los biométricos son datos sensibles: exigen aviso de privacidad previo y no admiten otros usos (Décima). Hay que ajustar contratos individuales y colectivos y capacitar al personal (Décima Primera). Entregar el documento electrónico a la autoridad cuando lo requiera (Tercera).",
+      "resumen": "Las disposiciones de la STPS (DOF 16/12/2026) entran en vigor el 1/01/2027, pero el registro electrónico se implementa por tamaño de empresa: 251 o más personas trabajadoras, 1/05/2027; de 51 a 250, 1/01/2029; de 11 a 50, 1/01/2030. Los centros de trabajo de 1 a 10 personas y otras 14 actividades o categorías quedan exceptuados. La excepción es solo del registro electrónico: límites de jornada, descansos y horas extra siguen aplicando. Incumplir se sanciona con 250 a 5,000 UMA (art. 994 fr. IV Bis LFT).",
       "sujetos": [
-        "Personas empleadoras obligadas conforme a las disposiciones de la STPS"
+        "Personas empleadoras, salvo las exceptuadas en la Disposición Quinta"
       ],
       "excepciones": [
-        "Ámbito y excepciones que determine la STPS"
+        "Centros de trabajo de 1 a 10 personas trabajadoras.",
+        "Trabajos especiales del Título Sexto LFT: buques, tripulaciones aeronáuticas, ferrocarril, autotransporte, maniobras de servicio público, deportistas, artistas (y productores y directores de producción ejecutiva), trabajo a domicilio, personas trabajadoras del hogar e industria familiar.",
+        "Minería en prospección y preparación; plataformas marítimas.",
+        "Agentes de comercio y de seguros, vendedores, promotores y semejantes que trabajen fuera del domicilio del patrón.",
+        "Personal de confianza (art. 9 LFT) y directores, gerentes, administradores, contralores, auditores, subdirectores, jefes o encargados de departamento y supervisores de área."
       ],
       "aplicabilidad": [
         {
           "perfil": "empleador",
           "tipo": "condicionada",
-          "condicion": "Estar dentro del ámbito y fuera de las excepciones que fije la STPS",
-          "fundamento": "Art. 132 fr. XXXIV LFT y transitorio Quinto",
-          "explicacion": "El régimen general de jornada (LAB-2026-002) aplica a todo empleador; el registro electrónico depende de las disposiciones de la STPS.",
+          "condicion": "No estar exceptuado (Disposición Quinta); la fecha depende del tamaño de la empresa",
+          "fundamento": "Art. 132 fr. XXXIV LFT; Disposiciones Tercera y Quinta",
+          "explicacion": "Aplica a todo empleador no exceptuado, de forma escalonada: 1/05/2027, 1/01/2029 o 1/01/2030.",
           "supuestos": [
             "tiene_empleados"
           ]
@@ -2603,7 +3205,7 @@
           "perfil": "servicios_especializados",
           "tipo": "condicionada",
           "condicion": "Mismo criterio que empleador",
-          "fundamento": "Art. 132 fr. XXXIV LFT",
+          "fundamento": "Art. 132 fr. XXXIV LFT; Disposiciones Tercera y Quinta",
           "explicacion": "Respecto de su personal.",
           "supuestos": [
             "tiene_empleados"
@@ -2615,8 +3217,12 @@
         "Exposición sancionadora"
       ],
       "acciones": [
-        "Vigilar las disposiciones generales de la STPS",
-        "Preparar un sistema de registro de entradas y salidas"
+        "Contar a las personas trabajadoras de la empresa y fijar la fecha que corresponde",
+        "Identificar los puestos exceptuados (confianza, ventas fuera del domicilio)",
+        "Elegir un sistema que cumpla la Disposición Séptima (JSON o CSV y PDF, inalterabilidad, registro alternativo)",
+        "Ajustar contratos individuales y colectivos",
+        "Emitir aviso de privacidad antes de usar biométricos",
+        "Capacitar al personal y definir el procedimiento de aclaraciones (15 días)"
       ],
       "responsables_sugeridos": [
         "Recursos Humanos",
@@ -2634,17 +3240,18 @@
         }
       ],
       "fuentes": [
-        "F-DOF-5786537"
+        "F-DOF-5786537",
+        "F-SIDOF-5807804"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
-      "observaciones": "Las disposiciones de la STPS no se han localizado al 06/12/2026 (ver PEN-LAB-001).",
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "Disposiciones cotejadas el 31/12/2026 contra el texto publicado (SIDOF 5807804). Las dudas de interpretación las resuelve la STPS (Décima Segunda).",
       "impacto": 4,
       "conflictos": [],
-      "opinion": "Conviene tener el registro operando desde el 1/01/2027, aunque el alcance exacto dependa de las disposiciones de la STPS.",
+      "opinion": "Aunque la fecha de tu empresa sea posterior, conviene documentar la jornada desde 2027: los límites de 46 horas y de tiempo extraordinario ya se pueden exigir.",
       "elementos_pendientes": [
         {
-          "descripcion": "Disposiciones generales de la STPS (ámbito y excepciones).",
-          "alcance": "accesorio"
+          "descripcion": "El calendario habla de \"tamaño de empresa\" y la excepción de micro empresa de \"centros de trabajo\": el texto no aclara cómo contar cuando una empresa tiene varios centros.",
+          "alcance": "interpretacion"
         }
       ],
       "historial": [
@@ -2652,6 +3259,11 @@
           "fecha": "2026-12-06",
           "tipo": "alta",
           "descripcion": "Alta por JUR-015: separado de LAB-2026-002."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorporan las disposiciones de la STPS (DOF 16/12/2026): ámbito, excepciones, requisitos y calendario por tamaño de empresa."
         }
       ],
       "evidencia": [
@@ -2669,6 +3281,51 @@
           "afirmacion": "Disposiciones generales de la STPS desde el 01/01/2027",
           "localizador": "Transitorio Quinto",
           "fuente": "F-DOF-5786537"
+        },
+        {
+          "afirmacion": "Observancia obligatoria para todas las personas empleadoras, salvo las exceptuadas; entrega del documento electrónico a requerimiento",
+          "localizador": "Disposición Tercera",
+          "fuente": "F-SIDOF-5807804"
+        },
+        {
+          "afirmacion": "Contenido mínimo del registro",
+          "localizador": "Disposición Cuarta",
+          "fuente": "F-SIDOF-5807804"
+        },
+        {
+          "afirmacion": "Quince excepciones, incluidas las micro empresas de 1 a 10 personas; no modifican límites de jornada ni horas extra",
+          "localizador": "Disposición Quinta",
+          "fuente": "F-SIDOF-5807804"
+        },
+        {
+          "afirmacion": "Aclaraciones de la persona trabajadora dentro de 15 días",
+          "localizador": "Disposición Sexta",
+          "fuente": "F-SIDOF-5807804"
+        },
+        {
+          "afirmacion": "Elementos mínimos del sistema; exportación en JSON o CSV y PDF",
+          "localizador": "Disposición Séptima",
+          "fuente": "F-SIDOF-5807804"
+        },
+        {
+          "afirmacion": "Conservación: último año y un año después de terminar la relación laboral",
+          "localizador": "Disposición Octava",
+          "fuente": "F-SIDOF-5807804"
+        },
+        {
+          "afirmacion": "Biométricos: datos sensibles, aviso de privacidad previo, sin otros usos",
+          "localizador": "Disposición Décima",
+          "fuente": "F-SIDOF-5807804"
+        },
+        {
+          "afirmacion": "Ajuste de contratos y capacitación",
+          "localizador": "Disposición Décima Primera",
+          "fuente": "F-SIDOF-5807804"
+        },
+        {
+          "afirmacion": "Calendario: 1/05/2027 (251 o más), 1/01/2029 (51 a 250), 1/01/2030 (11 a 50)",
+          "localizador": "Transitorio Segundo",
+          "fuente": "F-SIDOF-5807804"
         }
       ]
     },

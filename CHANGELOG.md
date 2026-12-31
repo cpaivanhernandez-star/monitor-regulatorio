@@ -2,6 +2,15 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.5.8] — 2026-12-31 (registro de jornada, estímulos fiscales y comparación de la RMF 2027)
+
+- **LAB-2026-003:** disposiciones de la STPS (DOF 16/12/2026, 5807804). Calendario: 1/05/2027 (251 o más personas), 1/01/2029 (51 a 250) y 1/01/2030 (11 a 50); excepciones, contenido del registro, requisitos del sistema, conservación y biométricos. PEN-LAB-001 incorporado.
+- **FIS-2027-011 (nuevo):** estímulos fiscales 2027-2030 del Artículo Tercero del decreto LISR. PEN-FIS-004 incorporado.
+- **FIS-2027-012 (nuevo):** cambios operativos de la RMF 2027 frente a la RMF 2026 (tercera, cuarta y quinta modificaciones), en el alcance autorizado por el titular. Complementos en FIS-2027-002, 003, 004, 006, 007 y 009.
+- **PEN-FIS-003:** sin reforma de ley 2027 a CFF, LIVA ni LIEPS según el listado de la Cámara de Diputados. Las cuotas del IEPS no se incorporan: falta leer el acuerdo oficial.
+- Cuatro condiciones nuevas con tres estados: tamaño de plantilla (3) y dictamen de estados financieros.
+- Pruebas: `tests/regresion-v058.test.mjs` (5); se ajustó, comentada, una expectativa de `regresion-v053`.
+
 ## [0.5.7] — 2026-12-31 (ISR de nómina 2027)
 
 - **NOM-2026-002 (nuevo, verificado):** subsidio para el empleo 2027 (DOF 28/12/2026 vespertina, 5809124) y tarifas de retención del Anexo 8 de la RMF 2027. Enero: 17.82% de la UMA mensual 2026 = $635.50; desde febrero: 17.13% de la UMA 2027; límite de ingresos mensuales $12,699.39.
