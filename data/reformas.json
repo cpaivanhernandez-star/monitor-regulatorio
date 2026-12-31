@@ -1394,7 +1394,7 @@
       "estado_verificacion": "verificada",
       "tipo": "obligacion_recurrente",
       "antes": null,
-      "despues": "Retención anual sobre intereses 0.68% (art. 24). Recargos por prórroga 1.38% mensual (art. 11 fr. I). Pago a plazos (art. 11 fr. II): 1.42% hasta 12 meses, 1.63% de más de 12 y hasta 24 meses, 1.97% más de 24 meses o diferido; estas tasas incluyen la actualización del CFF. Recargos por mora 2027: 2.07% mensual (RMF 2027, regla 2.1.20). Equivalente diario opcional de la retención sobre intereses: 0.00186% (RMF 2027, regla 3.5.4).",
+      "despues": "Retención anual sobre intereses 0.68% (art. 24). Recargos por prórroga 1.38% mensual (art. 11 fr. I). Pago a plazos (art. 11 fr. II): 1.42% hasta 12 meses, 1.63% de más de 12 y hasta 24 meses, 1.97% más de 24 meses o diferido; estas tasas incluyen la actualización del CFF. Recargos por mora 2027: 2.07% mensual (RMF 2027, regla 2.1.20). Equivalente diario opcional de la retención sobre intereses: 0.00186% (RMF 2027, regla 3.5.4). Garantía del interés fiscal: quien interponga recurso de revocación desde el 1/01/2027 tiene seis meses para garantizar; si se resuelve antes, diez días tras la notificación. En el recurso exclusivo de fondo no se garantiza (transitorio Vigésimo Sexto).",
       "resumen": "Ley anual de ingresos. Para 2027 fija la tasa de retención del ISR sobre intereses (arts. 54 y 135 LISR) en 0.68% anual y las tasas de recargos por prórroga y pago a plazos. El art. 25, fr. XIX (IEPS combustibles para enajenantes que no son fabricantes ni importadores) entra en vigor el 1/07/2027.",
       "sujetos": [
         "Contribuyentes en general",
@@ -1474,6 +1474,11 @@
           "fecha": "2026-12-31",
           "tipo": "verificacion",
           "descripcion": "Se incorpora la tasa de recargos por mora (regla 2.1.20)."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorpora el transitorio Vigésimo Sexto (garantía del interés fiscal)."
         }
       ],
       "vigencia_verificada": true,
@@ -1508,6 +1513,11 @@
           "afirmacion": "Tasa diaria opcional: 0.00186%",
           "localizador": "RMF 2027, regla 3.5.4",
           "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Plazo de seis meses para garantizar en recurso de revocación; sin garantía en el exclusivo de fondo",
+          "localizador": "Transitorio Vigésimo Sexto",
+          "fuente": "F-CD-LIF2027"
         }
       ]
     },
@@ -2695,7 +2705,7 @@
       "vigencia_verificada": true,
       "elementos_pendientes": [
         {
-          "descripcion": "Anexos de la RMF 2027 distintos del 8 y capítulos 9.2 y 9.3 (regularización fiscal y retorno de recursos), sin analizar.",
+          "descripcion": "Anexos de la RMF 2027 distintos del 5 y del 8, y fichas del Anexo 2 distintas de la 9/LIF, sin analizar.",
           "alcance": "accesorio"
         }
       ],
@@ -2754,6 +2764,679 @@
           "afirmacion": "Texto anterior: tasa diaria de 0.00247%; sin plazo especial de balanza para quien dictamina; partes relacionadas en 3.9.x",
           "localizador": "Reglas 3.5.4, 2.8.1.6 y Capítulo 3.9 de la RMF 2026",
           "fuente": "F-SAT-RMF2026-COMP"
+        }
+      ]
+    },
+    {
+      "id": "FIS-2027-013",
+      "titulo": "Programa de regularización fiscal 2027: 100% de multas, recargos y gastos de ejecución",
+      "materias": [
+        "FIS"
+      ],
+      "autoridades": [
+        "SAT",
+        "ANAM",
+        "Entidades federativas"
+      ],
+      "ordenamiento": "Ley de Ingresos de la Federación 2027",
+      "articulos": [
+        "Reglas 9.2.1 a 9.2.12 RMF 2027",
+        "Ficha 9/LIF (Anexo 2)"
+      ],
+      "transitorios": [
+        "Vigésimo Primero"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "FIS-2027-013-P1",
+          "tipo": "inicio_aplicacion",
+          "fecha": "2027-01-01",
+          "descripcion": "Inicia el programa de regularización fiscal",
+          "fundamento": "Transitorio Primero LIF; ficha 9/LIF",
+          "sujetos": "Contribuyentes con adeudos",
+          "condicion": null,
+          "fuente": "F-CD-LIF2027",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Primero LIF; ficha 9/LIF",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-013-P2",
+          "tipo": "presentacion",
+          "fecha": "2027-10-31",
+          "descripcion": "Último día para presentar la solicitud por créditos fiscales firmes (ficha 9/LIF)",
+          "fundamento": "Transitorio Vigésimo Primero LIF 2027, párrafo cuarto, fr. I",
+          "sujetos": "Contribuyentes con créditos firmes",
+          "condicion": "Solo quien opte por el programa",
+          "fuente": "F-CD-LIF2027",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Vigésimo Primero LIF 2027, párrafo cuarto, fr. I",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-013-P3",
+          "tipo": "cumplimiento",
+          "fecha": "2027-11-30",
+          "descripcion": "Último día para pagar la última parcialidad autorizada (hasta seis)",
+          "fundamento": "RMF 2027, regla 9.2.9",
+          "sujetos": "Contribuyentes con créditos firmes y pago en parcialidades",
+          "condicion": "Solo si se autorizaron parcialidades",
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "RMF 2027, regla 9.2.9",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-013-P4",
+          "tipo": "cumplimiento",
+          "fecha": "2027-12-31",
+          "descripcion": "Último día para pagar adeudos propios en una sola exhibición o autocorregirse durante una revisión",
+          "fundamento": "Transitorio Vigésimo Primero LIF 2027, párrafo tercero, fr. I y II",
+          "sujetos": "Contribuyentes con adeudos propios o sujetos a facultades de comprobación",
+          "condicion": "Solo quien opte por el programa",
+          "fuente": "F-CD-LIF2027",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Vigésimo Primero LIF 2027, párrafo tercero, fr. I y II",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Programa equivalente en la LIF 2026 y el Capítulo 9.2 de la RMF 2026.",
+      "despues": "Vía I, adeudos propios de 2025 o anteriores: declarar y pagar en una sola exhibición a más tardar el 31/12/2027. Vía II, contribuyentes en revisión: subsanar todas las irregularidades y autocorregirse antes de que se notifique la resolución, sin pasar del 31/12/2027. Vía III, créditos firmes: solicitud a más tardar el 31/10/2027; la autoridad emite el formulario de pago en 15 días naturales y hay otros 15 para pagar, o hasta seis parcialidades con recargos por prórroga de 1.42% mensual (regla 9.2.9). La solicitud suspende el procedimiento de ejecución sin garantizar. Créditos formados solo por multas de obligaciones distintas al pago: 90%, si ya se cumplió la obligación omitida. No se puede pagar en especie ni por compensación. El beneficio no es ingreso acumulable ni genera devolución. En comercio exterior ante el SAT se tramita por escrito libre (regla 9.2.12).",
+      "resumen": "La ley perdona el 100% de multas, recargos y gastos de ejecución a quien pague la contribución omitida. La contribución no se perdona. Hay tres vías: adeudos propios de 2025 o anteriores, autocorrección durante una revisión y créditos firmes. No fija límite de ingresos.",
+      "sujetos": [
+        "Personas físicas y morales con adeudos administrados por el SAT o la ANAM"
+      ],
+      "excepciones": [
+        "Personas con orden de aprehensión, vinculadas a proceso o con sentencia firme por delito fiscal; en hidrocarburos basta la denuncia o querella.",
+        "Publicados en los listados definitivos de los arts. 49 Bis, 69-B y 69-B Bis CFF.",
+        "Quienes tributen conforme al art. 79 fr. XXII, XXIII (salvo estados y municipios) y XXIV LISR, y entes ejecutores de gasto. Los de educación media superior y superior y de salud sí pueden solicitarlo (ficha 9/LIF).",
+        "Créditos remitidos al SAT para cobro (art. 4o. párrafo tercero CFF), salvo los de la ANAM.",
+        "Créditos impugnados, si no hay desistimiento."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "pm_general",
+          "tipo": "condicionada",
+          "condicion": "Tener adeudos federales susceptibles del programa",
+          "fundamento": "Transitorio Vigésimo Primero LIF 2027",
+          "explicacion": "Opcional; conviene revisar créditos, multas y diferencias de 2025 y anteriores.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pf_empresarial",
+          "tipo": "condicionada",
+          "condicion": "Tener adeudos federales susceptibles del programa",
+          "fundamento": "Transitorio Vigésimo Primero LIF 2027",
+          "explicacion": "Opcional; mismas reglas que las personas morales.",
+          "supuestos": []
+        },
+        {
+          "perfil": "comercio",
+          "tipo": "condicionada",
+          "condicion": "Tener adeudos de comercio exterior o cuotas compensatorias",
+          "fundamento": "Transitorio Vigésimo Primero LIF 2027",
+          "explicacion": "Trámite por escrito libre (regla 9.2.12).",
+          "supuestos": []
+        },
+        {
+          "perfil": "holding",
+          "tipo": "condicionada",
+          "condicion": "Tener adeudos propios",
+          "fundamento": "Transitorio Vigésimo Primero LIF 2027",
+          "explicacion": "Cada sociedad lo solicita por sus propios créditos.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Costo de regularizar ejercicios 2025 y anteriores",
+        "Revisiones y litigios en curso"
+      ],
+      "acciones": [
+        "Consultar la opinión de cumplimiento y los créditos fiscales pendientes",
+        "Identificar diferencias de 2025 y anteriores antes de que inicie una revisión",
+        "Evaluar el desistimiento de medios de defensa: es requisito y no tiene marcha atrás dentro del programa",
+        "En la declaración, elegir \"Estímulo de regularización fiscal\" y no marcar parcialidades (regla 9.2.4)",
+        "Conservar el papel de trabajo con el cálculo del estímulo"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal",
+        "Legal",
+        "Tesorería"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-CD-LIF2027",
+        "F-SIDOF-5809324",
+        "F-SAT-RMF2027-A2"
+      ],
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "La regla 9.2.1 limita la vía I y las multas por obligaciones distintas al pago a ejercicios 2025 y anteriores. El impuesto omitido se paga completo; ni la ley ni las reglas mencionan la actualización como concepto perdonado.",
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2026-12-31",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura completa del transitorio Vigésimo Primero de la LIF 2027, del Capítulo 9.2 de la RMF 2027 y de la ficha 9/LIF."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Si las parcialidades de la regla 9.2.9 alcanzan a las vías I y II: la regla 9.2.4 las excluye en la declaración y la 9.2.12 fr. III las admite en revisiones de comercio exterior.",
+          "alcance": "interpretacion"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Estímulo del 100% de multas, recargos y gastos de ejecución y sus tres supuestos",
+          "localizador": "Transitorio Vigésimo Primero LIF 2027, párrafos primero a tercero",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Solicitud a más tardar el 31/10/2027; formulario y pago en 15 días naturales cada uno; suspensión sin garantía",
+          "localizador": "Transitorio Vigésimo Primero LIF 2027, párrafo cuarto",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "90% para créditos formados solo por multas de obligaciones distintas al pago",
+          "localizador": "Transitorio Vigésimo Primero LIF 2027, párrafo sexto",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "No acumulable; sin devolución ni compensación; exclusiones",
+          "localizador": "Transitorio Vigésimo Primero LIF 2027, párrafos séptimo a noveno",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Conceptos y ejercicios que cubre",
+          "localizador": "Regla 9.2.1",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Procedimiento en declaraciones, sin parcialidades",
+          "localizador": "Regla 9.2.4",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Hasta seis parcialidades, la última a más tardar el 30/11/2027, con 1.42% mensual",
+          "localizador": "Regla 9.2.9",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Procedimiento en comercio exterior",
+          "localizador": "Regla 9.2.12",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Solicitud del 1/01/2027 al 31/10/2027; requisitos; entes de educación y salud incluidos",
+          "localizador": "Ficha 9/LIF",
+          "fuente": "F-SAT-RMF2027-A2"
+        }
+      ]
+    },
+    {
+      "id": "FIS-2027-014",
+      "titulo": "Retorno de recursos del extranjero 2027: ISR de 7.5% con inversión de tres años en México",
+      "materias": [
+        "FIS"
+      ],
+      "autoridades": [
+        "SAT"
+      ],
+      "ordenamiento": "Ley de Ingresos de la Federación 2027",
+      "articulos": [
+        "Reglas 9.3.1 a 9.3.5 RMF 2027"
+      ],
+      "transitorios": [
+        "Vigésimo Tercero"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "FIS-2027-014-P1",
+          "tipo": "inicio_aplicacion",
+          "fecha": "2027-01-01",
+          "descripcion": "Inicia la opción de pagar 7.5% de ISR por recursos retornados",
+          "fundamento": "Transitorio Primero LIF",
+          "sujetos": "Quienes opten",
+          "condicion": null,
+          "fuente": "F-CD-LIF2027",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Primero LIF",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-014-P2",
+          "tipo": "cumplimiento",
+          "fecha": "2027-12-31",
+          "descripcion": "Último día para retornar los recursos; también para invertir los retornados en el primer semestre",
+          "fundamento": "Transitorio Vigésimo Tercero LIF 2027, fr. I y VII inciso a)",
+          "sujetos": "Quienes opten",
+          "condicion": "Solo quien opte por el beneficio",
+          "fuente": "F-CD-LIF2027",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Vigésimo Tercero LIF 2027, fr. I y VII inciso a)",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-014-P3",
+          "tipo": "presentacion",
+          "fecha": "2028-01-31",
+          "descripcion": "Aviso de destino de los recursos retornados en el primer semestre de 2027",
+          "fundamento": "RMF 2027, regla 9.3.4 fr. I",
+          "sujetos": "Quienes opten",
+          "condicion": "Solo quien opte por el beneficio",
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "RMF 2027, regla 9.3.4 fr. I",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-014-P4",
+          "tipo": "cumplimiento",
+          "fecha": "2028-06-30",
+          "descripcion": "Último día para invertir los recursos retornados en el segundo semestre de 2027",
+          "fundamento": "Transitorio Vigésimo Tercero LIF 2027, fr. VII inciso b)",
+          "sujetos": "Quienes opten",
+          "condicion": "Solo quien opte por el beneficio",
+          "fuente": "F-CD-LIF2027",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Vigésimo Tercero LIF 2027, fr. VII inciso b)",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIS-2027-014-P5",
+          "tipo": "presentacion",
+          "fecha": "2028-07-31",
+          "descripcion": "Aviso de destino de los recursos retornados en el segundo semestre de 2027",
+          "fundamento": "RMF 2027, regla 9.3.4 fr. II",
+          "sujetos": "Quienes opten",
+          "condicion": "Solo quien opte por el beneficio",
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "RMF 2027, regla 9.3.4 fr. II",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Los recursos se gravan conforme a las reglas generales de la LISR.",
+      "despues": "El impuesto se paga dentro de los 15 días naturales siguientes a cada depósito en una institución de crédito o casa de bolsa del país, con una declaración por operación. El remitente y el beneficiario deben coincidir o ser partes relacionadas. Destinos válidos: activo fijo nuevo, terrenos y construcciones para la actividad, investigación y tecnología, pasivos con la Federación, contribuciones y sueldos, bonos gubernamentales y los sectores que lista la fr. VIII inciso f). La documentación se conserva cinco años. Las personas morales incluyen la utilidad correspondiente en la base de la PTU. Si se incumple, los recursos se acumulan en el ejercicio del retorno.",
+      "resumen": "Opción para personas físicas y morales con recursos lícitos mantenidos en el extranjero hasta el 8/09/2026: pagar 7.5% de ISR sobre el monto total, sin deducciones, si los retornan en 2027 y los mantienen invertidos en México al menos tres años.",
+      "sujetos": [
+        "Personas físicas y morales residentes en México y residentes en el extranjero con establecimiento permanente"
+      ],
+      "excepciones": [
+        "Recursos ya deducidos en México e ingresos de RESICO de personas físicas.",
+        "Personas con causa penal fiscal o publicadas en los listados de los arts. 69-B y 69-B Bis CFF, o con resolución del art. 49 Bis.",
+        "Recursos de origen ilícito.",
+        "Recursos provenientes de jurisdicciones en las listas del GAFI de alto riesgo o bajo mayor monitoreo."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "pm_general",
+          "tipo": "condicionada",
+          "condicion": "Tener recursos lícitos en el extranjero al 8/09/2026 y optar por el beneficio",
+          "fundamento": "Transitorio Vigésimo Tercero LIF 2027",
+          "explicacion": "Opcional; revisar también el efecto en PTU.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pf_empresarial",
+          "tipo": "condicionada",
+          "condicion": "Tener recursos lícitos en el extranjero al 8/09/2026 y optar por el beneficio",
+          "fundamento": "Transitorio Vigésimo Tercero LIF 2027",
+          "explicacion": "Opcional; no aplica a ingresos de RESICO.",
+          "supuestos": []
+        },
+        {
+          "perfil": "holding",
+          "tipo": "condicionada",
+          "condicion": "Tener recursos lícitos en el extranjero al 8/09/2026 y optar por el beneficio",
+          "fundamento": "Transitorio Vigésimo Tercero LIF 2027",
+          "explicacion": "Opcional para la sociedad titular de los recursos.",
+          "supuestos": []
+        },
+        {
+          "perfil": "internacional",
+          "tipo": "condicionada",
+          "condicion": "Tener recursos lícitos en el extranjero al 8/09/2026 y optar por el beneficio",
+          "fundamento": "Transitorio Vigésimo Tercero LIF 2027",
+          "explicacion": "Revisar el país de origen contra las listas del GAFI.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Tasa de 7.5% sobre el monto bruto",
+        "Retención de 10% si se distribuyen dividendos o reembolsos ligados a esos recursos dentro de los tres años"
+      ],
+      "acciones": [
+        "Documentar origen lícito, saldo al 8/09/2026 e ISR aplicable",
+        "Verificar las listas del GAFI antes de transferir",
+        "Programar pago, inversión y aviso por cada retorno",
+        "Comparar contra el ISR ordinario, incluido el acreditable del extranjero"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal",
+        "Tesorería",
+        "Legal"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-CD-LIF2027",
+        "F-SIDOF-5809324"
+      ],
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "Aplicar el beneficio no equivale a que la autoridad reconozca el origen lícito de los recursos (fr. V).",
+      "impacto": 2,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2026-12-31",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura completa del transitorio Vigésimo Tercero de la LIF 2027 y del Capítulo 9.3 de la RMF 2027."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Recursos lícitos mantenidos en el extranjero hasta el 8/09/2026; retorno a más tardar el 31/12/2027; permanencia de tres años",
+          "localizador": "Transitorio Vigésimo Tercero LIF 2027, párrafo primero y fr. I",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Tasa de 7.5% sin deducción alguna",
+          "localizador": "Transitorio Vigésimo Tercero LIF 2027, fr. II",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Pago en 15 días naturales; coincidencia de remitente y beneficiario",
+          "localizador": "Transitorio Vigésimo Tercero LIF 2027, fr. III",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Exclusiones y listas del GAFI",
+          "localizador": "Transitorio Vigésimo Tercero LIF 2027, fr. V",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Plazos y destinos de inversión",
+          "localizador": "Transitorio Vigésimo Tercero LIF 2027, fr. VII y VIII",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Incumplimiento, conservación por cinco años y PTU",
+          "localizador": "Transitorio Vigésimo Tercero LIF 2027, fr. IX a XI",
+          "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Declaración y línea de captura; una por operación",
+          "localizador": "Reglas 9.3.1 y 9.3.2",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Aviso de destino: 31/01/2028 y 31/07/2028",
+          "localizador": "Regla 9.3.4",
+          "fuente": "F-SIDOF-5809324"
+        }
+      ]
+    },
+    {
+      "id": "FIS-2027-015",
+      "titulo": "Multas y umbrales del Código Fiscal para 2027 (Anexo 5 RMF)",
+      "materias": [
+        "FIS"
+      ],
+      "autoridades": [
+        "SAT"
+      ],
+      "ordenamiento": "Resolución Miscelánea Fiscal para 2027",
+      "articulos": [
+        "Anexo 5, apartados A y B",
+        "Arts. 32-A, 32-H, 82, 84, 84-N y 86-D CFF"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "FIS-2027-015-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-01-01",
+          "descripcion": "Entran en vigor las cantidades actualizadas del CFF",
+          "fundamento": "Anexo 5, apartado A, fr. I",
+          "sujetos": "Contribuyentes",
+          "condicion": null,
+          "fuente": "F-SAT-RMF2027-A5",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Anexo 5, apartado A, fr. I",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "parametro",
+      "antes": "Cantidades del Anexo 5 de la RMF 2026.",
+      "despues": "Dictamen obligatorio (art. 32-A): personas morales del Título II con ingresos acumulables declarados desde $2,091,641,480 en el último ejercicio, o con acciones en bolsa. Dictamen opcional: ingresos superiores a $177,855,560, activo superior a $140,505,910 o al menos 300 trabajadores. Declaración informativa sobre situación fiscal (art. 32-H fr. I): ingresos desde $1,145,898,530 o acciones en bolsa; los demás supuestos del artículo no dependen de este monto.",
+      "resumen": "Montos 2027 de las multas más frecuentes y de los umbrales para dictaminar estados financieros o presentar la declaración sobre situación fiscal. Se listan solo los de uso general; el Anexo 5 trae el resto.",
+      "sujetos": [
+        "Contribuyentes del CFF"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "pm_general",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "CFF; Anexo 5 RMF 2027",
+          "explicacion": "Multas y umbrales de dictamen.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pf_empresarial",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "CFF; Anexo 5 RMF 2027",
+          "explicacion": "Multas; el dictamen solo es opcional.",
+          "supuestos": []
+        },
+        {
+          "perfil": "holding",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "CFF; Anexo 5 RMF 2027",
+          "explicacion": "Umbrales por cada sociedad y beneficiario controlador.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Matriz de riesgos y provisiones por contingencias",
+        "Obligación u opción de dictaminar"
+      ],
+      "acciones": [
+        "Actualizar la matriz de riesgos con los montos 2027",
+        "Comparar los ingresos declarados con los umbrales de dictamen y de la declaración informativa"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal",
+        "Contabilidad"
+      ],
+      "sanciones": [
+        {
+          "supuesto": "Declaración no presentada, fuera de plazo tras requerimiento, por cada obligación",
+          "minimo": 2050,
+          "maximo": 50710,
+          "unidad": "MXN",
+          "fundamento": "Art. 82 fr. I inciso b) CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "No presentar declaraciones por medios electrónicos o hacerlo fuera de plazo",
+          "minimo": 20790,
+          "maximo": 41590,
+          "unidad": "MXN",
+          "fundamento": "Art. 82 fr. I inciso d) CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "Pagos provisionales no efectuados conforme a las disposiciones",
+          "minimo": 25360,
+          "maximo": 50710,
+          "unidad": "MXN",
+          "fundamento": "Art. 82 fr. IV CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "Declaración informativa de partes relacionadas no presentada, incompleta o con errores",
+          "minimo": 112750,
+          "maximo": 225500,
+          "unidad": "MXN",
+          "fundamento": "Art. 82 fr. XVII CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "Contabilidad electrónica no enviada, tardía o con alteraciones",
+          "minimo": 8050,
+          "maximo": 24130,
+          "unidad": "MXN",
+          "fundamento": "Art. 82 fr. XXXVIII CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "CFDI no expedido, no entregado o sin requisitos (régimen general)",
+          "minimo": 22300,
+          "maximo": 127530,
+          "unidad": "MXN",
+          "fundamento": "Art. 84 fr. IV inciso a) CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "CFDI sin los complementos exigidos, por comprobante",
+          "minimo": 510,
+          "maximo": 760,
+          "unidad": "MXN",
+          "fundamento": "Art. 84 fr. IV inciso d) CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "CFDI con el RFC de otra persona o condicionado a la constancia de situación fiscal, primera infracción",
+          "minimo": 24140,
+          "maximo": 138010,
+          "unidad": "MXN",
+          "fundamento": "Art. 84 fr. VI CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "Buzón tributario no habilitado o medios de contacto sin actualizar",
+          "minimo": 4340,
+          "maximo": 13010,
+          "unidad": "MXN",
+          "fundamento": "Art. 86-D CFF; exigible conforme al transitorio Quinto de la RMF 2027",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "supuesto": "No obtener, conservar o presentar la información del beneficiario controlador, por cada uno",
+          "minimo": 1901300,
+          "maximo": 2535070,
+          "unidad": "MXN",
+          "fundamento": "Art. 84-N fr. I CFF",
+          "fuente": "F-SAT-RMF2027-A5"
+        }
+      ],
+      "fuentes": [
+        "F-SAT-RMF2027-A5",
+        "F-CD-CFF-2026"
+      ],
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "Las descripciones resumen las fracciones correlativas de los arts. 81, 83, 84-M y 86-C del CFF. No se listan reducciones, agravantes ni las multas del art. 76 (porcentajes sobre la contribución omitida).",
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2026-12-31",
+          "tipo": "alta",
+          "descripcion": "Alta con el Anexo 5 de la RMF 2027, cotejado con las infracciones del CFF vigente."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Umbrales de dictamen: $2,091,641,480 (obligatorio); $177,855,560 y $140,505,910 (opcional)",
+          "localizador": "Apartado A, art. 32-A",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "afirmacion": "Umbral de la declaración informativa: $1,145,898,530",
+          "localizador": "Apartado A, art. 32-H fr. I",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "afirmacion": "Multas de los arts. 84 fr. VI, 84-N y 86-D",
+          "localizador": "Apartado A",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "afirmacion": "Multas de los arts. 82 fr. I, IV, XVII y XXXVIII y 84 fr. IV inciso a)",
+          "localizador": "Apartado B",
+          "fuente": "F-SAT-RMF2027-A5"
+        },
+        {
+          "afirmacion": "Conductas que sanciona cada fracción",
+          "localizador": "Arts. 81, 83, 84-M y 86-C",
+          "fuente": "F-CD-CFF-2026"
         }
       ]
     },

@@ -31,8 +31,8 @@
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2027.pdf",
       "url_alterna": "https://www.diputados.gob.mx/LeyesBiblio/ref/lif_2027/LIF_2027_orig_13nov26.pdf",
       "fecha_publicacion": "2026-11-13",
-      "fecha_consulta": "2026-12-06",
-      "localizador": "Art. 11 fr. I y II (recargos), art. 24 (retención sobre intereses), art. 25 fr. XIX, transitorio Primero",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Art. 11 fr. I y II (recargos), art. 24 (retención sobre intereses), art. 25 fr. XIX, transitorio Primero; transitorios Vigésimo Primero, Vigésimo Tercero y Vigésimo Sexto",
       "alcance_probatorio": "oficial_compilacion"
     },
     {
@@ -496,6 +496,39 @@
       "fecha_consulta": "2026-12-31",
       "localizador": "Tabla de documentos, vigencias y lugar de consulta",
       "alcance_probatorio": "oficial_emisor"
+    },
+    {
+      "id": "F-SAT-RMF2027-A2",
+      "emisor": "SAT / DOF",
+      "titulo": "Anexo 2 de la RMF 2027: trámites fiscales",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo2_RMF2027-DOF-30122026.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-30",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Ficha 9/LIF",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SAT-RMF2027-A5",
+      "emisor": "SAT / DOF",
+      "titulo": "Anexo 5 de la RMF 2027: cantidades actualizadas del Código Fiscal de la Federación",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo5_RMF2027_DOF-29122026.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-29",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Apartados A y B",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-CD-CFF-2026",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Código Fiscal de la Federación (texto vigente; última reforma DOF 09-04-2026)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-04-09",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Arts. 81, 83, 84-M, 86-C y 144",
+      "alcance_probatorio": "oficial_compilacion"
     }
   ]
 }

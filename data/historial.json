@@ -176,6 +176,38 @@
       "tipo": "verificacion",
       "descripcion": "Cambios consecuenciales a las NIF 2028; las Mejoras a las NIF 2027 (PEN-CNT-001) pasan a localizadas, con análisis parcial.",
       "motivo": "Carta de promulgación del CINIF del 11/12/2026 y proyecto en auscultación aportados por el titular."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.6.0",
+      "registro": "FIS-2027-013",
+      "tipo": "alta",
+      "descripcion": "Alta del programa de regularización fiscal 2027.",
+      "motivo": "Texto literal de la LIF 2027, la RMF 2027 y sus anexos 2 y 5."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.6.0",
+      "registro": "FIS-2027-014",
+      "tipo": "alta",
+      "descripcion": "Alta del retorno de recursos del extranjero (7.5%).",
+      "motivo": "Texto literal de la LIF 2027, la RMF 2027 y sus anexos 2 y 5."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.6.0",
+      "registro": "FIS-2027-015",
+      "tipo": "alta",
+      "descripcion": "Alta de multas y umbrales del CFF para 2027.",
+      "motivo": "Texto literal de la LIF 2027, la RMF 2027 y sus anexos 2 y 5."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.6.0",
+      "registro": "FIS-2027-004",
+      "tipo": "verificacion",
+      "descripcion": "Plazo de seis meses para garantizar en el recurso de revocación.",
+      "motivo": "Texto literal de la LIF 2027, la RMF 2027 y sus anexos 2 y 5."
     }
   ]
 }

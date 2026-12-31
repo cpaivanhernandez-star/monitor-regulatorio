@@ -1,6 +1,6 @@
 {
-  "version": "0.5.9",
-  "generado": "2026-12-31T22:16:42.397Z",
+  "version": "0.6.0",
+  "generado": "2026-12-31T23:08:25.262Z",
   "node": "v22.23.5",
   "revision": false,
   "herramientas": {
@@ -10,15 +10,15 @@
   "ofuscado": true,
   "salida": {
     "archivo": "monitor-regulatorio-2027.html",
-    "sha256": "df9a2b2b4d29725fe78e725ed18cdc6e7ca53270c5c2e83feb4b507c7bdb33b2",
-    "bytes": 551014
+    "sha256": "06a2e454c445e20dbf4f5ea808814bc6d7f6b074f6d968d0a6c5fcf3c9c23c80",
+    "bytes": 565327
   },
   "csp_script_src": [
-    "'sha256-zCeSOnjydNFFI+InDtULohT/S0X/IFhlLoh7uEMHUV8='",
-    "'sha256-Eop58sxtNsX/zwbR7UMnZZAX/KuOu4V+ejiFNSQlDk0='"
+    "'sha256-33cqvLQBdi6569SCQKHOhgytVP4eBGwuXffF934SOA4='",
+    "'sha256-Xb42xgxnfQ7we6bi/RKWRa+nsqP45hQ7SO7Rk/nAZzI='"
   ],
   "fuentes": {
-    "index.html": "4ef9819e2bf4a36a3ce3373374503a00a4eab7b0ed5e0fdad02587a444d63eb7",
+    "index.html": "6bbd5dcec535ffd55cda7ae56aa294c9ef6a429818180bc2350b581cc0bdb406",
     "css/styles.css": "d6c667e1670cab5622b221b5673edfa282ad287c4fa4e4e7109a59e0429ce1be",
     "js/app.js": "adc77457a30fef43265db6bf2144291a9d01574d91af3083b282e81699d06b54",
     "js/calc.js": "e774d4f0727a7dec9657049cd4dfcd8d5a3ea1eb5437995f150c61c8712a7749",
@@ -29,12 +29,12 @@
     "js/riesgos.js": "ed2f865fcbac1797b32a69a7eae4579d9b893fafd158a19f58eaaf722f3e0b23",
     "js/simuladores.js": "8896e38ffb72adcb3973f8aa4c936cbfaf354d2471209e16941342849b0bc20d",
     "js/util.js": "3b4699bd1cf99c36b6373bd31be515195755354eb967d6d7b078575f368564f8",
-    "js/vistas.js": "726746ab8a43bb5889b116e8c35b3412f99a70f4765b2c4b01fc15683e189106",
-    "data/reformas.json": "6c1a3bc6515fb05238fa32ff35f9f6d37bc1b42e238405bac674f8d9310a59be",
-    "data/pendientes.json": "3b7e4355efee1fa7c5ec25bf597be8b1991b08f449e0532d5923d28b14f6ab05",
-    "data/fuentes.json": "12c27566d234bee1c4793b7198364a5cd2f7fabda378b705236f573fbb7177f4",
+    "js/vistas.js": "128f0c27f608b93639dd2f5968456d1a7e02c8e9521ca1a802b4de43dbc4e995",
+    "data/reformas.json": "2238a623d87a71e7898a084e639e8a4661be986ebe9e3854c139ce13128ed64c",
+    "data/pendientes.json": "b1869b86e9625a24a36049667c4efa03948402b22431e72563eb5fe6e4ee0818",
+    "data/fuentes.json": "11d84d7cc0f1f942c334b2992d6ff08cad2060597ee3bb6103af61e3d3394c51",
     "data/perfiles.json": "93e53d17d498bb8e38564225bd5f5c000522574d3e80159458bb79fa5d94eb97",
     "data/parametros.json": "8bc20bc7ba7bd0768d52b4041306085311678668928edd1bc339641f56a39194",
-    "data/historial.json": "7237c6dc616162c0f9494cbd784ad238645547be04f39b21ea4b859bd1e9c4a8"
+    "data/historial.json": "1667b1b8763a430e42923d11ae1e093c97574835ed94180ac1c04adae31bae02"
   }
 }

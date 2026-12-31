@@ -2,6 +2,14 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.6.0] — 2026-12-31 (regularización fiscal, retorno de recursos y multas 2027)
+
+- **FIS-2027-013 (nuevo):** programa de regularización fiscal (LIF 2027, transitorio Vigésimo Primero; RMF, Capítulo 9.2; ficha 9/LIF).
+- **FIS-2027-014 (nuevo):** retorno de recursos del extranjero con ISR de 7.5% (transitorio Vigésimo Tercero; Capítulo 9.3).
+- **FIS-2027-015 (nuevo):** multas y umbrales del CFF para 2027 (Anexo 5 de la RMF).
+- **FIS-2027-004:** seis meses para garantizar el interés fiscal en el recurso de revocación (transitorio Vigésimo Sexto).
+- Pruebas: `tests/regresion-v060.test.mjs` (4).
+
 ## [0.5.9] — 2026-12-31 (carta de promulgación de las NIF 2027)
 
 - **CNT-2025-004:** cambios consecuenciales a las NIF 2028 (carta del CINIF del 11/12/2026).
