@@ -580,7 +580,7 @@
       "estado_verificacion": "verificada",
       "tipo": "norma_contable",
       "antes": "NIF B-1 Cambios contables y correcciones de errores; NIF B-3 vigente",
-      "despues": "NIF B-1 y NIF B-3 nuevas: vigencia para ejercicios que inicien a partir del 1/01/2028; aplicación anticipada permitida en 2027.",
+      "despues": "NIF B-1 y NIF B-3 nuevas: vigencia para ejercicios que inicien a partir del 1/01/2028; aplicación anticipada permitida en 2027. Cambios consecuenciales a las NIF 2028 (aprobados el 10/12/2026): vigentes para ejercicios que inicien a partir del 1/01/2028; se pueden anticipar desde el 1/01/2027 solo si se aplican junto con las nuevas NIF B-1 y B-3.",
       "resumen": "El CINIF promulgó el 18/12/2025 la NIF B-1 (Bases para la preparación de los estados financieros) y la NIF B-3 (Estado de resultado integral), vigentes para ejercicios que inicien a partir del 1 de enero de 2028, con aplicación anticipada permitida en 2027. Se publican en el Libro NIF 2026.",
       "sujetos": [
         "Entidades que reportan bajo NIF"
@@ -609,10 +609,11 @@
       "sanciones": [],
       "fuentes": [
         "F-CINIF-CARTA-2026",
-        "F-SEC-VERITAS-NIFB1"
+        "F-SEC-VERITAS-NIFB1",
+        "F-CINIF-CARTA-NIF2027"
       ],
-      "fecha_ultima_verificacion": "2026-12-07",
-      "observaciones": "La carta de promulgación del CINIF se localizó en el sitio del emisor, pero el PDF no contiene texto legible por máquina; requiere cotejo humano antes de marcar verificado. La fecha 2027 corresponde a aplicación anticipada, no a obligación general.",
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "La carta del CINIF del 11/12/2026, leída directamente el 31/12/2026, confirma que las nuevas NIF B-1 y B-3 están previstas para ejercicios que inicien a partir del 1/01/2028. La fecha 2027 corresponde a aplicación anticipada, no a obligación general.",
       "impacto": 2,
       "conflictos": [],
       "opinion": null,
@@ -631,12 +632,17 @@
           "fecha": "2026-12-07",
           "tipo": "verificacion",
           "descripcion": "Carta de promulgación del CINIF del 18/12/2025 cotejada (PDF aportado por el titular). Se retira la afirmación de aplicación \"conjunta\" y la alineación con NIIF 18, que la carta no menciona. Pasa a verificada."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorporan los cambios consecuenciales a las NIF 2028 según la carta de promulgación del 11/12/2026."
         }
       ],
       "vigencia_verificada": true,
       "elementos_pendientes": [
         {
-          "descripcion": "Requisitos de aplicación anticipada (p. ej., si B-1 y B-3 deben adoptarse en conjunto): la carta no los menciona y la ficha no los afirma; están en el Libro NIF 2026.",
+          "descripcion": "Requisitos de aplicación anticipada propios de las NIF B-1 y B-3: están en el Libro NIF. La carta de 2026 solo exige aplicación conjunta para los cambios consecuenciales.",
           "alcance": "accesorio"
         }
       ],
@@ -650,6 +656,11 @@
           "afirmacion": "Vigencia para ejercicios que inicien a partir del 1/01/2028, con aplicación anticipada en 2027",
           "localizador": "Carta de promulgación, tabla de documentos",
           "fuente": "F-CINIF-CARTA-2026"
+        },
+        {
+          "afirmacion": "Cambios consecuenciales a las NIF 2028: vigencia 1/01/2028; anticipación desde 1/01/2027 solo en conjunto con las nuevas NIF B-1 y B-3, también previstas para 2028",
+          "localizador": "Carta del 11/12/2026, tabla, primer renglón",
+          "fuente": "F-CINIF-CARTA-NIF2027"
         }
       ]
     },

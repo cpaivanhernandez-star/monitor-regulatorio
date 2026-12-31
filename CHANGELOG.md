@@ -2,6 +2,12 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.5.9] — 2026-12-31 (carta de promulgación de las NIF 2027)
+
+- **CNT-2025-004:** cambios consecuenciales a las NIF 2028 (carta del CINIF del 11/12/2026).
+- **PEN-CNT-001:** localizada, con análisis parcial. Las Mejoras a las NIF 2027 se aprobaron el 10/12/2026 y cada una entra en vigor en 2027 o 2028; falta el texto definitivo, así que no se afirma su contenido.
+- Pruebas: +1 en `tests/regresion-v058.test.mjs`.
+
 ## [0.5.8] — 2026-12-31 (registro de jornada, estímulos fiscales y comparación de la RMF 2027)
 
 - **LAB-2026-003:** disposiciones de la STPS (DOF 16/12/2026, 5807804). Calendario: 1/05/2027 (251 o más personas), 1/01/2029 (51 a 250) y 1/01/2030 (11 a 50); excepciones, contenido del registro, requisitos del sistema, conservación y biométricos. PEN-LAB-001 incorporado.

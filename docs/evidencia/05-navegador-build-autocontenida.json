@@ -227,6 +227,6 @@
   "primer_enlace_dom": "Ir al contenido",
   "primer_foco": "Ir al contenido",
   "pie": "Héctor I. Hernández | Contador Público y Auditor\n\nCumplimiento fiscal y contable en México, potenciado con inteligencia artificial.\n\n~20 años de experiencia en áreas fiscal, contable, financiera, auditoría y legal-corporativa.\n\nContactar en LinkedIn\n\nHerramienta de carácter informativo; no sustituye la asesoría profesional ni la consulta de las disposiciones fiscales vigentes. © 2026 Héctor I. Her",
-  "csp_meta": "default-src 'self'; script-src 'sha256-LnG0+YxUFfHXTYhjmhnBVWjhCobsi252OrPip9+e24k=' 'sha256-Cl4jZDb2KgUgKteVo6Cn9xg+LjT9713UZbqnZXadYIg='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+  "csp_meta": "default-src 'self'; script-src 'sha256-zCeSOnjydNFFI+InDtULohT/S0X/IFhlLoh7uEMHUV8=' 'sha256-Eop58sxtNsX/zwbR7UMnZZAX/KuOu4V+ejiFNSQlDk0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
  }
 }

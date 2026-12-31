@@ -26,7 +26,7 @@ TEC-019, SEG-005, PRO-003 y QA-002: el auditor no tiene navegador, registro npm 
 - **ISR de nómina 2027:** simulador habilitado con las tarifas del Anexo 8 y el subsidio para el empleo. Desde febrero depende de la UMA 2027, que captura el usuario hasta que el INEGI la publique. No cubre pagos catorcenales, exenciones ni ajuste anual.
 - **RMF 2027:** comparada regla por regla con la de 2026 en el alcance autorizado. Faltan los anexos distintos del 8 y los capítulos 9.2 (regularización fiscal) y 9.3 (retorno de recursos).
 - **IEPS 2027:** acuerdo de cuotas publicado el 22/12/2026 (5808344) sin texto legible en SIDOF; no se incorporan montos.
-- **NIF 2027:** requiere el documento del CINIF.
+- **Mejoras a las NIF 2027:** promulgadas (carta del 11/12/2026); falta el texto definitivo del CINIF o el Libro NIF 2027.
 
 ## Cobertura temática
 

@@ -34,3 +34,8 @@ test('v0.5.8: las cuotas del IEPS no se incorporan sin cotejo oficial y la cola 
   assert.ok(!J('parametros').parametros.some((x) => /IEPS/i.test(x.id)));
   assert.match(P.find((x) => x.id === 'PEN-FIS-001').motivo, /Fuera de alcance/);
 });
+test('v0.5.9: las Mejoras a las NIF 2027 no se dan por incorporadas con el proyecto en auscultación', () => {
+  const e = P.find((x) => x.id === 'PEN-CNT-001');
+  assert.equal(e.estado_analisis, 'parcial'); assert.match(e.motivo, /no es el texto definitivo/); assert.match(e.motivo, /2027 o el 1\/01\/2028/);
+  assert.ok(!reformas.some((r) => r.plazos.some((p) => p.fecha === '2027-01-01' && /Mejoras a las NIF 2027/.test(p.descripcion))));
+});

@@ -345,15 +345,15 @@
       "materia": "CNT",
       "titulo": "Mejoras a las NIF 2027 (CINIF)",
       "descripcion": "Documento anual de mejoras y fechas de vigencia; confirmar NIF B-1/B-3.",
-      "motivo": "La auditoría reporta una etapa de auscultación localizada; no verificado por el desarrollador.",
-      "fuente_a_consultar": "https://www.cinif.org.mx/",
-      "esperado": "Sin fecha confirmada",
+      "motivo": "La carta de promulgación del 11/12/2026 confirma la aprobación y que cada mejora entra en vigor el 1/01/2027 o el 1/01/2028, según se especifique en ella. El proyecto en auscultación (31/08/2026) proponía 2027 para las NIF B-7 (qué califica como negocio y fusiones bajo control común), D-1 (anticipos de clientes en moneda extranjera) y D-4 (alcance), pero no es el texto definitivo: no se afirma qué mejoras quedaron ni desde cuándo aplica cada una. Falta el documento definitivo o el Libro NIF 2027.",
+      "fuente_a_consultar": "https://www.cinif.org.mx/exclusivo_mejorasNIF2027.php",
+      "esperado": "Aprobadas el 10/12/2026; falta la versión definitiva",
       "prioridad": "media",
       "relacionado": [
         "CNT-2025-004"
       ],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
+      "estado_publicacion": "localizada",
+      "estado_analisis": "parcial",
       "incorporado_en": null
     },
     {

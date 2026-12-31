@@ -485,6 +485,17 @@
       "fecha_consulta": "2026-12-31",
       "localizador": "Texto anterior de las reglas comparadas",
       "alcance_probatorio": "oficial_compilacion"
+    },
+    {
+      "id": "F-CINIF-CARTA-NIF2027",
+      "emisor": "CINIF",
+      "titulo": "Carta de promulgación: Cambios consecuenciales a las NIF 2028 y Mejoras a las NIF 2027",
+      "url": "https://www.cinif.org.mx/files/2026_NIF_2027_Carta_PROMULGACION.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-11",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Tabla de documentos, vigencias y lugar de consulta",
+      "alcance_probatorio": "oficial_emisor"
     }
   ]
 }

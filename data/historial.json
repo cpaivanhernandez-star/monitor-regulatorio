@@ -168,6 +168,14 @@
       "tipo": "alta",
       "descripcion": "Alta de los cambios operativos de la RMF 2027 frente a la de 2026; complementos en FIS-2027-002, 003, 004, 006, 007 y 009.",
       "motivo": "Comparación regla por regla con los PDF del Portal del SAT."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.5.9",
+      "registro": "CNT-2025-004",
+      "tipo": "verificacion",
+      "descripcion": "Cambios consecuenciales a las NIF 2028; las Mejoras a las NIF 2027 (PEN-CNT-001) pasan a localizadas, con análisis parcial.",
+      "motivo": "Carta de promulgación del CINIF del 11/12/2026 y proyecto en auscultación aportados por el titular."
     }
   ]
 }
