@@ -8,8 +8,8 @@
       "materia": "FIS",
       "titulo": "Resolución Miscelánea Fiscal 2027 y anexos",
       "descripcion": "Incluye reglas del art. 78-F LISR (Capítulo X), actualización de cuotas LFD y facilidades.",
-      "motivo": "Publicación confirmada en la ficha de SIDOF (código 5809324), con anexos 3, 4, 5, 6, 7, 8, 15 y 25. El texto de las reglas no pudo cotejarse el 31/12/2026 (consulta automática bloqueada en dof.gob.mx y versión HTML de SIDOF vacía); no se incorpora contenido hasta cotejarlo (regla 7).",
-      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/5809324",
+      "motivo": "Texto oficial cotejado el 31/12/2026 en lo que toca a los registros del monitor: reglas 2.1.20, 3.9.1 a 3.9.4 y 3.13.35 a 3.13.39, y transitorio Octavo. Falta analizar el resto de las reglas y los anexos.",
+      "fuente_a_consultar": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/rmf/RMF_2027-DOF-29122026.pdf",
       "esperado": "Publicada en el DOF el 29/12/2026 (edición vespertina)",
       "prioridad": "alta",
       "relacionado": [
@@ -17,7 +17,7 @@
         "FIS-2027-005"
       ],
       "estado_publicacion": "localizada",
-      "estado_analisis": "sin_analizar",
+      "estado_analisis": "parcial",
       "incorporado_en": null
     },
     {
@@ -89,13 +89,13 @@
       "materia": "NOM",
       "titulo": "Tarifas de retención ISR nómina 2027 (art. 96 LISR) y subsidio para el empleo",
       "descripcion": "Verificar si hay actualización de tarifas en RMF/anexos y decreto de subsidio para 2027.",
-      "motivo": "Sin fuente oficial localizada.",
-      "fuente_a_consultar": "https://www.sat.gob.mx/",
-      "esperado": "Sin fecha confirmada",
+      "motivo": "Las tarifas de retención 2027 están en el Anexo 8 de la RMF 2027 (apartado B). Falta localizar el subsidio para el empleo aplicable en 2027, por lo que el simulador de ISR de nómina sigue deshabilitado.",
+      "fuente_a_consultar": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo8_RMF2027_DOF-29122026.pdf",
+      "esperado": "Tarifas publicadas el 29/12/2026; subsidio para el empleo 2027 sin localizar",
       "prioridad": "alta",
       "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
+      "estado_publicacion": "localizada",
+      "estado_analisis": "parcial",
       "incorporado_en": null
     },
     {

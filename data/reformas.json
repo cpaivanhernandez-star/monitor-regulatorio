@@ -66,11 +66,11 @@
         }
       ],
       "estado_juridico": "publicada",
-      "estado_verificacion": "verificada",
+      "estado_verificacion": "requiere_revision",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Art. 144 fr. XII: comprobación de oficio si el valor declarado es menor al de transacción de mercancías idénticas o similares. Art. 151 fr. VII: embargo precautorio por esa diferencia (arts. 72 y 73), aplicable a las mercancías y conforme al procedimiento que determinen las autoridades aduaneras (transitorio Segundo). RGCE 2027, regla 3.7.37: capítulos 50 a 64 de la TIGIE sin porcentaje mínimo; demás mercancías, cuando el valor declarado sea inferior en 50% o más al de transacción de mercancías idénticas o similares (arts. 72 y 73); antes del procedimiento de los arts. 150, 151 y 153 la autoridad cuenta con diez días, desde el día siguiente a la notificación de la orden, para confirmar el valor inferior, y debe certificar los documentos de donde obtuvo la información. Regla 3.7.36: la sustitución del embargo (mercancías no sujetas a precios estimados) se hace por depósito en cuentas aduaneras de garantía o en efectivo, con las fichas 150/LA o 151/LA del Anexo 2. Art. 154: si la diferencia es menor a 20% el embargo puede sustituirse por depósito en efectivo o en cuentas aduaneras de garantía; si es de 20% o más, solo por depósito en efectivo, en ambos casos en 10 días hábiles (mercancías no sujetas a precios estimados). Art. 177 fr. XII: infracción cuando, con facultades de comprobación, se detecta que quien importa bajo un régimen que permite determinar contribuciones sin pagarlas declaró un valor 20% o más inferior y omitió total o parcialmente impuestos al comercio exterior o cuotas compensatorias. Art. 185 fr. I a III: se añade, solo para hidrocarburos y petrolíferos, una multa de 50% a 100% del valor comercial en las infracciones de esas fracciones.",
-      "resumen": "Reforma publicada el 23/10/2026 (vespertina), vigente desde el 1/01/2027. Las disposiciones del art. 151 fr. VII que ordenaba el transitorio Segundo se publicaron el 29/12/2026 en las RGCE 2027 (reglas 3.7.36 y 3.7.37): el embargo por valor inferior procede para las mercancías de los capítulos 50 a 64 de la TIGIE (textil, confección y calzado) sin porcentaje mínimo, y para las demás cuando el valor declarado sea inferior en 50% o más. Las multas del art. 185 no son universales: aplican a las infracciones tipificadas en sus fracciones I a III y solo con hidrocarburos y petrolíferos.",
+      "despues": "Art. 144 fr. XII: comprobación de oficio si el valor declarado es menor al de transacción de mercancías idénticas o similares. Art. 151 fr. VII: embargo precautorio por esa diferencia (arts. 72 y 73), aplicable a las mercancías y conforme al procedimiento que determinen las autoridades aduaneras (transitorio Segundo). RGCE 2027, regla 3.7.37 (reformada, DOF 31/12/2026, vigente desde el 1/01/2027), actos del SAT: capítulos 50 a 64 de la TIGIE sin porcentaje mínimo; demás mercancías, cuando el valor declarado sea inferior en 30% o más (el texto original del 29/12/2026 decía 50%) al de transacción de mercancías idénticas o similares (arts. 72 y 73); antes del procedimiento de los arts. 150, 151 y 153 el SAT cuenta con diez días, desde el día siguiente a la notificación de la orden y salvo causas debidamente justificadas, para determinar el valor inferior; la autoridad aduanera debe certificar los documentos de donde obtuvo la información. Actos de la ANAM: se estará a las disposiciones que emita la ANAM (fracción II). Regla 3.7.36: la sustitución del embargo (mercancías no sujetas a precios estimados) se hace por depósito en cuentas aduaneras de garantía o en efectivo, con las fichas 150/LA o 151/LA del Anexo 2. Art. 154: si la diferencia es menor a 20% el embargo puede sustituirse por depósito en efectivo o en cuentas aduaneras de garantía; si es de 20% o más, solo por depósito en efectivo, en ambos casos en 10 días hábiles (mercancías no sujetas a precios estimados). Art. 177 fr. XII: infracción cuando, con facultades de comprobación, se detecta que quien importa bajo un régimen que permite determinar contribuciones sin pagarlas declaró un valor 20% o más inferior y omitió total o parcialmente impuestos al comercio exterior o cuotas compensatorias. Art. 185 fr. I a III: se añade, solo para hidrocarburos y petrolíferos, una multa de 50% a 100% del valor comercial en las infracciones de esas fracciones.",
+      "resumen": "Reforma publicada el 23/10/2026 (vespertina), vigente desde el 1/01/2027. Las disposiciones del art. 151 fr. VII que ordenaba el transitorio Segundo se publicaron, para los actos del SAT, en las RGCE 2027 (DOF 29/12/2026) y su Primera Resolución de Modificaciones (DOF 31/12/2026): el embargo por valor inferior procede para las mercancías de los capítulos 50 a 64 de la TIGIE sin porcentaje mínimo, y para las demás cuando el valor declarado sea inferior en 30% o más. Los actos de la ANAM se rigen por las disposiciones que esta emita, no localizadas al 31/12/2026. Las multas del art. 185 no son universales: aplican a las infracciones tipificadas en sus fracciones I a III y solo con hidrocarburos y petrolíferos.",
       "sujetos": [
         "Importadores",
         "Operadores de comercio exterior"
@@ -103,7 +103,8 @@
       ],
       "acciones": [
         "Revisar soporte de valor en aduana",
-        "Vigilar las disposiciones del transitorio Segundo"
+        "Comparar valores declarados contra el umbral de 30% (actos del SAT)",
+        "Vigilar las disposiciones que emita la ANAM"
       ],
       "responsables_sugeridos": [
         "Comercio exterior",
@@ -113,14 +114,20 @@
       "fuentes": [
         "F-SIDOF-5802077",
         "F-CD-LADUA-2026",
-        "F-SIDOF-5809155"
+        "F-SIDOF-5809155",
+        "F-SIDOF-5809989"
       ],
       "fecha_ultima_verificacion": "2026-12-31",
-      "observaciones": "Art. 185 cotejado el 07/12/2026 contra el texto vigente (Cámara de Diputados). Disposiciones del transitorio Segundo cotejadas el 31/12/2026 contra el texto de las RGCE 2027 publicado en SIDOF (DOF 29/12/2026): la autoridad cumplió el plazo del 31/12/2026.",
+      "observaciones": "Art. 185 cotejado el 07/12/2026 contra el texto vigente (Cámara de Diputados). Regla 3.7.37 cotejada el 31/12/2026 en su texto original y en el reformado (SIDOF 5809989). Sigue en revisión porque la ANAM no ha emitido, o no se localizaron, sus disposiciones. La v0.5.5 mostró 50% por basarse en el texto original; corregido en v0.5.6.",
       "impacto": 3,
       "conflictos": [],
       "opinion": null,
-      "elementos_pendientes": [],
+      "elementos_pendientes": [
+        {
+          "descripcion": "Disposiciones de la ANAM sobre el embargo del art. 151 fr. VII para sus propios actos (regla 3.7.37, fr. II; transitorio Segundo del decreto).",
+          "alcance": "sustantivo"
+        }
+      ],
       "historial": [
         {
           "fecha": "2026-12-06",
@@ -141,6 +148,11 @@
           "fecha": "2026-12-31",
           "tipo": "verificacion",
           "descripcion": "Pasa a verificada: RGCE 2027 (DOF 29/12/2026), reglas 3.7.36 y 3.7.37, cotejadas contra el texto publicado."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "correccion",
+          "descripcion": "Umbral corregido de 50% a 30% por la reforma a la regla 3.7.37 (DOF 31/12/2026). Vuelve a revisión: faltan las disposiciones de la ANAM."
         }
       ],
       "evidencia": [
@@ -150,24 +162,34 @@
           "fuente": "F-CD-LADUA-2026"
         },
         {
-          "afirmacion": "Embargo precautorio del art. 151 fr. VII: procede para las mercancías de los capítulos 50 a 64 de la TIGIE, sin porcentaje mínimo",
-          "localizador": "RGCE 2027, regla 3.7.37",
-          "fuente": "F-SIDOF-5809155"
-        },
-        {
-          "afirmacion": "Para las demás mercancías procede cuando el valor declarado es inferior en 50% o más al valor de transacción de mercancías idénticas o similares (arts. 72 y 73)",
-          "localizador": "RGCE 2027, regla 3.7.37",
-          "fuente": "F-SIDOF-5809155"
-        },
-        {
-          "afirmacion": "Plazo de diez días de la autoridad, previo al procedimiento de los arts. 150, 151 y 153, para confirmar el valor inferior; certificación de los documentos de consulta",
-          "localizador": "RGCE 2027, regla 3.7.37",
-          "fuente": "F-SIDOF-5809155"
-        },
-        {
           "afirmacion": "Sustitución del embargo por depósito en cuentas aduaneras de garantía o en efectivo (fichas 150/LA y 151/LA)",
           "localizador": "RGCE 2027, regla 3.7.36",
           "fuente": "F-SIDOF-5809155"
+        },
+        {
+          "afirmacion": "Actos del SAT: el embargo del art. 151 fr. VII procede para las mercancías de los capítulos 50 a 64 de la TIGIE, sin porcentaje mínimo",
+          "localizador": "Regla 3.7.37, fr. I, inciso a)",
+          "fuente": "F-SIDOF-5809989"
+        },
+        {
+          "afirmacion": "Actos del SAT, demás mercancías: procede cuando el valor declarado es inferior en 30% o más al valor de transacción de mercancías idénticas o similares (arts. 72 y 73)",
+          "localizador": "Regla 3.7.37, fr. I, inciso a), segundo párrafo",
+          "fuente": "F-SIDOF-5809989"
+        },
+        {
+          "afirmacion": "Plazo de diez días del SAT, desde el día siguiente a la notificación de la orden, salvo causas debidamente justificadas",
+          "localizador": "Regla 3.7.37, fr. I, inciso b)",
+          "fuente": "F-SIDOF-5809989"
+        },
+        {
+          "afirmacion": "Los actos de la ANAM se rigen por las disposiciones que emita la ANAM",
+          "localizador": "Regla 3.7.37, fr. II",
+          "fuente": "F-SIDOF-5809989"
+        },
+        {
+          "afirmacion": "Vigencia desde el 1/01/2027",
+          "localizador": "Transitorio Único",
+          "fuente": "F-SIDOF-5809989"
         }
       ]
     },
@@ -683,7 +705,7 @@
           "descripcion": "Pagos provisionales del ejercicio 2027: coeficiente de utilidad × 1.0658 o × 2.6162 y pérdidas hasta 50% de la utilidad fiscal del pago provisional",
           "fundamento": "Artículo Segundo transitorio, fr. I, incisos a) y b)",
           "sujetos": "Personas morales con ingresos acumulables superiores a 50 mdp en su última declaración anual",
-          "condicion": "No aplica a los contribuyentes del art. 78-E",
+          "condicion": "No aplica a los contribuyentes del art. 78-E. Si la anual 2026 no excede de 50 mdp, deja de aplicar desde el pago del mes en que se presente (RMF 2027, regla 3.9.3)",
           "fuente": "F-DOF-5803758",
           "verificado": true,
           "derivado": false,
@@ -698,7 +720,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Sin límite global a las deducciones autorizadas del Título II ni a la amortización de pérdidas fiscales de ejercicios anteriores (salvo límites específicos de cada concepto).",
-      "despues": "Deducciones limitadas con factores 0.9667/0.9900 (art. 78-B); pérdidas amortizables hasta 50% de la utilidad fiscal (arts. 78-C y 78-D); deducciones no disminuidas se arrastran hasta 20 ejercicios.",
+      "despues": "Deducciones limitadas con factores 0.9667/0.9900 (art. 78-B); pérdidas amortizables hasta 50% de la utilidad fiscal (arts. 78-C y 78-D); deducciones no disminuidas se arrastran hasta 20 ejercicios. Reglas RMF 2027: 3.9.1, contabilidad separada de actividades exceptuadas y no exceptuadas (ingresos, deducciones y pérdidas) con papeles de trabajo y conciliación; 3.9.2, el plazo de veinte ejercicios no se suspende ni interrumpe; 3.9.3, quien declare en la anual 2026 ingresos que no excedan de 50 mdp deja de aplicar los factores transitorios de pagos provisionales desde el pago del mes en que presente esa declaración; 3.9.4, la exclusión del art. 78-E fr. V cubre únicamente los bienes nuevos con deducción inmediata y la deducción adicional de capacitación, certificaciones iniciales, modelos de utilidad y patentes, identificados en un papel de trabajo separado.",
       "resumen": "Personas morales residentes en México con ingresos acumulables superiores a 50 millones de pesos que determinen utilidad fiscal aplican sus deducciones autorizadas y pérdidas fiscales con los límites del nuevo Capítulo X. La PTU se determina sin considerar estos límites. El art. 78-E fija nueve supuestos de exclusión.",
       "sujetos": [
         "Personas morales residentes en México del Título II LISR con ingresos acumulables > 50 mdp"
@@ -814,7 +836,8 @@
         "Revisar exclusiones del art. 78-E",
         "Recalcular el coeficiente de utilidad para pagos provisionales de 2027",
         "Diseñar control de deducciones pendientes (actualización y caducidad)",
-        "Esperar las reglas del SAT (art. 78-F) en la RMF 2027"
+        "Preparar papeles de trabajo separados (reglas 3.9.1 y 3.9.4)",
+        "Si la anual 2026 no excede de 50 mdp, dejar el factor transitorio desde el mes de su presentación (regla 3.9.3)"
       ],
       "responsables_sugeridos": [
         "Fiscal",
@@ -823,9 +846,10 @@
       ],
       "sanciones": [],
       "fuentes": [
-        "F-DOF-5803758"
+        "F-DOF-5803758",
+        "F-SIDOF-5809324"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
+      "fecha_ultima_verificacion": "2026-12-31",
       "observaciones": "Punto interpretativo abierto: si el requisito de 'determinen utilidad fiscal del ejercicio' (art. 78-A) excluye a quienes resultan en pérdida antes del límite o si el límite opera antes de determinar la base. No se resuelve aquí.",
       "impacto": 5,
       "conflictos": [],
@@ -840,14 +864,15 @@
           "fecha": "2026-12-06",
           "tipo": "correccion",
           "descripcion": "JUR-001 y JUR-003: aplicabilidad con requisitos concurrentes del art. 78-A y efecto total, parcial o condicionado de cada fracción del art. 78-E."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorporan las reglas 3.9.1 a 3.9.4 de la RMF 2027, cotejadas contra el PDF del DOF en el Portal del SAT."
         }
       ],
       "vigencia_verificada": true,
       "elementos_pendientes": [
-        {
-          "descripcion": "Reglas del SAT conforme al art. 78-F: la RMF 2027 se publicó el 29/12/2026 (vespertina); su texto aún no se coteja, por lo que no se incorpora contenido.",
-          "alcance": "accesorio"
-        },
         {
           "descripcion": "Interpretación del requisito 'que determinen utilidad fiscal del ejercicio' (art. 78-A).",
           "alcance": "interpretacion"
@@ -878,6 +903,26 @@
           "afirmacion": "Factores 1.0658 y 2.6162 para el coeficiente de 2027",
           "localizador": "Artículo Segundo transitorio, fr. I",
           "fuente": "F-DOF-5803758"
+        },
+        {
+          "afirmacion": "Contabilidad y papeles de trabajo separados por actividades exceptuadas y sujetas al mecanismo; declaraciones complementarias si hay asignación indebida",
+          "localizador": "RMF 2027, regla 3.9.1",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "El plazo de veinte ejercicios no está sujeto a suspensión ni interrupción",
+          "localizador": "RMF 2027, regla 3.9.2",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Con ingresos de hasta 50 mdp en la anual 2026, no se aplica el Segundo transitorio fr. I desde el pago provisional del mes en que se presente dicha declaración",
+          "localizador": "RMF 2027, regla 3.9.3",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Alcance del art. 78-E fr. V: solo deducción inmediata de bienes nuevos y deducciones adicionales listadas; papel de trabajo separado",
+          "localizador": "RMF 2027, regla 3.9.4",
+          "fuente": "F-SIDOF-5809324"
         }
       ]
     },
@@ -1124,7 +1169,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Régimen opcional para grupos de sociedades (arts. 59 a 71 LISR) con diferimiento de impuesto.",
-      "despues": "Capítulo VI derogado; desintegración al 1/01/2027 y pago del impuesto diferido conforme al transitorio.",
+      "despues": "Capítulo VI derogado; desintegración al 1/01/2027 y pago del impuesto diferido conforme al transitorio. RMF 2027, transitorio Octavo: la desintegración opera sin presentar aviso; la autoridad actualiza las obligaciones con la información de sus registros.",
       "resumen": "El decreto deroga el Capítulo VI del Título II (arts. 59 a 71, régimen opcional para grupos de sociedades). Las sociedades se desintegran el 1/01/2027; el impuesto diferido del tercer ejercicio inmediato anterior se paga a más tardar el 31/03/2027, y el impuesto diferido pendiente (actualizado) y el de 2026 conforme al art. 64, a más tardar el 31/12/2027.",
       "sujetos": [
         "Sociedades integradoras e integradas"
@@ -1167,9 +1212,10 @@
       ],
       "sanciones": [],
       "fuentes": [
-        "F-DOF-5803758"
+        "F-DOF-5803758",
+        "F-SIDOF-5809324"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
+      "fecha_ultima_verificacion": "2026-12-31",
       "observaciones": "Plazos cotejados contra el texto publicado en SIDOF; los elementos pendientes no se muestran como verificados.",
       "impacto": 4,
       "conflictos": [],
@@ -1184,6 +1230,11 @@
           "fecha": "2026-12-06",
           "tipo": "verificacion",
           "descripcion": "JUR-004: tres eventos independientes (01/01, 31/03 y 31/12/2027) cotejados contra el Segundo transitorio, fr. V."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorpora el transitorio Octavo de la RMF 2027."
         }
       ],
       "vigencia_verificada": true,
@@ -1207,6 +1258,11 @@
           "afirmacion": "Desintegración al 01/01/2027 y pagos al 31/03 y 31/12/2027",
           "localizador": "Artículo Segundo transitorio, fr. V",
           "fuente": "F-DOF-5803758"
+        },
+        {
+          "afirmacion": "Desintegración al 1/01/2027 sin necesidad de presentar aviso",
+          "localizador": "RMF 2027, transitorio Octavo",
+          "fuente": "F-SIDOF-5809324"
         }
       ]
     },
@@ -1272,7 +1328,7 @@
       "estado_verificacion": "verificada",
       "tipo": "obligacion_recurrente",
       "antes": null,
-      "despues": "Retención anual sobre intereses 0.68% (art. 24). Recargos por prórroga 1.38% mensual (art. 11 fr. I). Pago a plazos (art. 11 fr. II): 1.42% hasta 12 meses, 1.63% de más de 12 y hasta 24 meses, 1.97% más de 24 meses o diferido; estas tasas incluyen la actualización del CFF.",
+      "despues": "Retención anual sobre intereses 0.68% (art. 24). Recargos por prórroga 1.38% mensual (art. 11 fr. I). Pago a plazos (art. 11 fr. II): 1.42% hasta 12 meses, 1.63% de más de 12 y hasta 24 meses, 1.97% más de 24 meses o diferido; estas tasas incluyen la actualización del CFF. Recargos por mora 2027: 2.07% mensual (RMF 2027, regla 2.1.20).",
       "resumen": "Ley anual de ingresos. Para 2027 fija la tasa de retención del ISR sobre intereses (arts. 54 y 135 LISR) en 0.68% anual y las tasas de recargos por prórroga y pago a plazos. El art. 25, fr. XIX (IEPS combustibles para enajenantes que no son fabricantes ni importadores) entra en vigor el 1/07/2027.",
       "sujetos": [
         "Contribuyentes en general",
@@ -1329,10 +1385,11 @@
       "sanciones": [],
       "fuentes": [
         "F-DOF-5803757",
-        "F-CD-LIF2027"
+        "F-CD-LIF2027",
+        "F-SIDOF-5809324"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
-      "observaciones": "Las tasas del art. 11 son de prórroga y pago a plazos; no son la tasa de recargos por mora (que el monitor no registra).",
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "Las tasas del art. 11 son de prórroga y pago a plazos; la de mora (2.07%) la fija la regla 2.1.20 de la RMF 2027.",
       "impacto": 3,
       "conflictos": [],
       "opinion": null,
@@ -1346,6 +1403,11 @@
           "fecha": "2026-12-06",
           "tipo": "correccion",
           "descripcion": "JUR-007: fundamento del art. 11 fr. I y II y art. 24; se distingue prórroga de mora."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorpora la tasa de recargos por mora (regla 2.1.20)."
         }
       ],
       "vigencia_verificada": true,
@@ -1370,6 +1432,11 @@
           "afirmacion": "Vigencia 01/01/2027; art. 25 fr. XIX desde 01/07/2027",
           "localizador": "LIF 2027 transitorio Primero",
           "fuente": "F-CD-LIF2027"
+        },
+        {
+          "afirmacion": "Tasa mensual de recargos por mora 2027: 2.07%",
+          "localizador": "RMF 2027, regla 2.1.20",
+          "fuente": "F-SIDOF-5809324"
         }
       ]
     },
@@ -1564,7 +1631,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Límite de ingresos del ejercicio anterior: 5 mdp. Tabla mensual: hasta 25,000 (1.00%), 50,000 (1.10%), 83,333.33 (1.50%), 208,333.33 (2.00%), 5,000,000 (2.50%). Tabla anual: hasta 300,000 (1.00%), 600,000 (1.10%), 1,000,000 (1.50%), 2,500,000 (2.00%), 5,000,000 (2.50%).",
+      "despues": "Límite de ingresos del ejercicio anterior: 5 mdp. Tabla mensual: hasta 25,000 (1.00%), 50,000 (1.10%), 83,333.33 (1.50%), 208,333.33 (2.00%), 5,000,000 (2.50%). Tabla anual: hasta 300,000 (1.00%), 600,000 (1.10%), 1,000,000 (1.50%), 2,500,000 (2.00%), 5,000,000 (2.50%). Pago trimestral opcional desde el primer trimestre de 2027 (RMF 2027, regla 3.13.35): hasta 75,000 (1.00%), 150,000 (1.10%), 249,999.99 (1.50%), 624,999.99 (2.00%), 5,000,000 (2.50%); a más tardar el día 17 de abril, julio, octubre y enero. Adeudos: hasta 12 parcialidades por periodo para permanecer en el régimen, con recargos de 1.42% mensual (regla 3.13.37). Opción de IVA al 7% sobre contraprestaciones gravadas cobradas (LIF art. 25 fr. XVIII): se elige en la declaración de ISR, se paga a más tardar el día 17 del mes siguiente y no puede variarse en el ejercicio (reglas 3.13.38 y 3.13.39).",
       "resumen": "Pueden tributar en RESICO las personas físicas con actividades empresariales o profesionales cuyos ingresos del ejercicio anterior no excedan de 5 mdp. Las personas físicas exclusivamente agropecuarias con ingresos de hasta 1 mdp no pagan ISR por esos ingresos. El art. 113-H fr. II fija el límite de 5 mdp para reanudar actividades. El umbral no basta por sí solo: deben cumplirse los demás requisitos y exclusiones del régimen.",
       "sujetos": [
         "Personas físicas con actividades empresariales o profesionales"
@@ -1596,16 +1663,18 @@
       ],
       "acciones": [
         "Confirmar elegibilidad con todos los requisitos del régimen",
-        "Actualizar tablas en sistemas de cálculo"
+        "Actualizar tablas en sistemas de cálculo",
+        "Decidir si conviene el pago trimestral y la opción de IVA al 7%"
       ],
       "responsables_sugeridos": [
         "Fiscal"
       ],
       "sanciones": [],
       "fuentes": [
-        "F-DOF-5803758"
+        "F-DOF-5803758",
+        "F-SIDOF-5809324"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
+      "fecha_ultima_verificacion": "2026-12-31",
       "observaciones": "Tablas y umbral cotejados contra el texto publicado en SIDOF.",
       "impacto": 3,
       "conflictos": [],
@@ -1621,6 +1690,11 @@
           "fecha": "2026-12-06",
           "tipo": "alta",
           "descripcion": "Alta con fuente oficial."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorporan las reglas 3.13.35, 3.13.37, 3.13.38 y 3.13.39 de la RMF 2027."
         }
       ],
       "evidencia": [
@@ -1633,6 +1707,21 @@
           "afirmacion": "Tablas mensual y anual de tasas",
           "localizador": "Art. 113-F",
           "fuente": "F-DOF-5803758"
+        },
+        {
+          "afirmacion": "Opción de pago trimestral del ISR y su tabla; día 17 de abril, julio, octubre y enero",
+          "localizador": "RMF 2027, regla 3.13.35",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Hasta 12 parcialidades por periodo adeudado; 1.42% mensual sobre saldos insolutos",
+          "localizador": "RMF 2027, regla 3.13.37",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Opción de IVA al 7%: elección en la declaración y sin variación en el ejercicio",
+          "localizador": "RMF 2027, reglas 3.13.38 y 3.13.39",
+          "fuente": "F-SIDOF-5809324"
         }
       ]
     },
@@ -1679,7 +1768,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Personas morales residentes en México constituidas solo por personas físicas pueden tributar si sus ingresos totales del ejercicio anterior no superan 50 mdp, o si inician operaciones y estiman no superarlo.",
+      "despues": "Personas morales residentes en México constituidas solo por personas físicas pueden tributar si sus ingresos totales del ejercicio anterior no superan 50 mdp, o si inician operaciones y estiman no superarlo. Pago trimestral opcional del ISR desde el primer trimestre de 2027, a más tardar el día 17 de abril, julio, octubre y enero; no aplica a quienes entren en liquidación (RMF 2027, regla 3.13.36). Opción de IVA al 7% sobre contraprestaciones gravadas cobradas (LIF art. 25 fr. XVIII): se elige en la declaración de ISR, se paga a más tardar el día 17 del mes siguiente y no puede variarse en el ejercicio (reglas 3.13.38 y 3.13.39).",
       "resumen": "Fija en 50 mdp el límite de ingresos del ejercicio anterior para que las personas morales constituidas únicamente por personas físicas tributen en el régimen del Título VII, Capítulo XII (art. 206), y regula la reincorporación (párrafo cuarto). El umbral no basta: aplican los demás requisitos y exclusiones del artículo.",
       "sujetos": [
         "Personas morales residentes constituidas solo por personas físicas"
@@ -1709,16 +1798,18 @@
         "Elegibilidad 2027"
       ],
       "acciones": [
-        "Revisar composición accionaria e ingresos del ejercicio anterior"
+        "Revisar composición accionaria e ingresos del ejercicio anterior",
+        "Decidir si conviene el pago trimestral y la opción de IVA al 7%"
       ],
       "responsables_sugeridos": [
         "Fiscal"
       ],
       "sanciones": [],
       "fuentes": [
-        "F-DOF-5803758"
+        "F-DOF-5803758",
+        "F-SIDOF-5809324"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
+      "fecha_ultima_verificacion": "2026-12-31",
       "observaciones": "Umbral cotejado contra el texto publicado en SIDOF.",
       "impacto": 3,
       "conflictos": [],
@@ -1734,6 +1825,11 @@
           "fecha": "2026-12-06",
           "tipo": "alta",
           "descripcion": "Alta con fuente oficial."
+        },
+        {
+          "fecha": "2026-12-31",
+          "tipo": "verificacion",
+          "descripcion": "Se incorporan las reglas 3.13.36, 3.13.38 y 3.13.39 de la RMF 2027."
         }
       ],
       "evidencia": [
@@ -1741,6 +1837,16 @@
           "afirmacion": "Límite de 50 millones de pesos para personas morales constituidas solo por personas físicas",
           "localizador": "Art. 206 párr. primero",
           "fuente": "F-DOF-5803758"
+        },
+        {
+          "afirmacion": "Opción de pago trimestral del ISR; no aplica en liquidación",
+          "localizador": "RMF 2027, regla 3.13.36",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Opción de IVA al 7%: elección en la declaración y sin variación en el ejercicio",
+          "localizador": "RMF 2027, reglas 3.13.38 y 3.13.39",
+          "fuente": "F-SIDOF-5809324"
         }
       ]
     },

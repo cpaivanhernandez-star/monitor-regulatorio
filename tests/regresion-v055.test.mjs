@@ -5,27 +5,15 @@ import { readFileSync } from 'node:fs';
 const J = (n) => JSON.parse(readFileSync(new URL(`../data/${n}.json`, import.meta.url)));
 const R = (id) => J('reformas').reformas.find((r) => r.id === id);
 const F = Object.fromEntries(J('fuentes').fuentes.map((f) => [f.id, f]));
-test('v0.5.5: ADU-2026-001 verificada con las reglas 3.7.36 y 3.7.37 de las RGCE 2027', () => {
+// v0.5.6: las expectativas de 50%, ADU verificada y RMF sin cotejar quedaron superadas por la reforma del 31/12/2026 y el cotejo de la RMF; ver regresion-v056.
+test('v0.5.5: la sustitución del embargo se apoya en la regla 3.7.36 de las RGCE 2027', () => {
   const r = R('ADU-2026-001');
-  assert.equal(r.estado_verificacion, 'verificada');
-  assert.ok(r.fuentes.includes('F-SIDOF-5809155'));
-  assert.ok(!r.elementos_pendientes.some((e) => e.alcance === 'sustantivo'));
-  assert.ok(r.evidencia.some((e) => /3\.7\.37/.test(e.localizador) && /50 a 64/.test(e.afirmacion)));
-  assert.ok(r.evidencia.some((e) => /3\.7\.36/.test(e.localizador)));
-});
-test('v0.5.5: el umbral para mercancías distintas de los capítulos 50 a 64 es 50% (no 30%)', () => {
-  const r = R('ADU-2026-001');
-  assert.match(r.despues, /inferior en 50% o más/);
-  assert.doesNotMatch(r.despues + r.resumen, /30%/);
+  assert.ok(r.evidencia.some((e) => /3\.7\.36/.test(e.localizador) && e.fuente === 'F-SIDOF-5809155'));
 });
 test('v0.5.5: el plazo de la autoridad (31/12/2026) sigue sin asignarse al importador', () => {
   const p1 = R('ADU-2026-001').plazos.find((p) => p.id === 'ADU-2026-001-P1');
   assert.equal(p1.naturaleza, 'autoridad'); assert.deepEqual(p1.perfiles, []);
 });
-test('v0.5.5: RMF 2027 localizada con fuente oficial de emisor, sin contenido incorporado', () => {
-  const pen = Object.fromEntries(J('pendientes').pendientes.map((e) => [e.id, e]));
-  assert.equal(pen['PEN-FIS-001'].estado_publicacion, 'localizada');
-  assert.equal(pen['PEN-FIS-001'].estado_analisis, 'sin_analizar');
-  assert.equal(F['F-SIDOF-5809324'].alcance_probatorio, 'oficial_emisor');
-  assert.ok(!J('reformas').reformas.some((r) => r.evidencia.some((e) => e.fuente === 'F-SIDOF-5809324')));
+test('v0.5.5: la RMF 2027 está registrada con su publicación del 29/12/2026', () => {
+  assert.equal(F['F-SIDOF-5809324'].fecha_publicacion, '2026-12-29');
 });

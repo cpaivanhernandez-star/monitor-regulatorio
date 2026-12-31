@@ -27,13 +27,13 @@ test('v0.5.3: FIS-2027-002 (LISR) verificado; cada artículo de la ficha tiene e
   assert.doesNotMatch(r.acciones.join(' '), /RESICO|pagos al extranjero/, 'las acciones ya no mezclan temas de otras fichas');
 });
 
-test('v0.5.3: ADU-2026-001 completa el art. 185 (el transitorio Segundo se resuelve en v0.5.5)', () => {
+test('v0.5.3: ADU-2026-001 completa el art. 185 pero sigue en revisión por el transitorio Segundo', () => {
   const r = R('ADU-2026-001');
-  // v0.5.5: el pendiente sustantivo del transitorio Segundo se resolvió con las RGCE 2027; ver regresion-v055.
-  assert.equal(r.estado_verificacion, 'verificada');
+  // v0.5.6: expectativa original restaurada; lo pendiente son las disposiciones de la ANAM.
+  assert.equal(r.estado_verificacion, 'requiere_revision');
   assert.ok(r.evidencia.some((e) => /185/.test(e.localizador) && /50% al 100% del valor comercial/.test(e.afirmacion)));
   assert.ok(!r.elementos_pendientes.some((e) => /art\. 185/.test(e.descripcion)));
-  assert.ok(!r.elementos_pendientes.some((e) => e.alcance === 'sustantivo'));
+  assert.ok(r.elementos_pendientes.some((e) => e.alcance === 'sustantivo' && /transitorio Segundo/.test(e.descripcion)));
 });
 
 test('v0.5.3: los estímulos del Artículo Tercero del decreto LISR quedan en la cola, no como contenido verificado', () => {

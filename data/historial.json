@@ -120,6 +120,22 @@
       "tipo": "verificacion",
       "descripcion": "ADU-2026-001 pasa a verificada con las RGCE 2027 (reglas 3.7.36 y 3.7.37). RMF 2027 localizada (PEN-FIS-001), texto pendiente de cotejo.",
       "motivo": "Publicaciones del DOF del 29/12/2026."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.5.6",
+      "registro": "ADU-2026-001",
+      "tipo": "correccion",
+      "descripcion": "Umbral del embargo por valor corregido de 50% a 30% (actos del SAT); el registro vuelve a revisión por las disposiciones de la ANAM.",
+      "motivo": "Primera Resolución de Modificaciones a las RGCE 2027, DOF 31/12/2026, código 5809989."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.5.6",
+      "registro": "FIS-2027-001",
+      "tipo": "verificacion",
+      "descripcion": "RMF 2027 incorporada en FIS-2027-001, 003, 004, 006 y 007; nuevo parámetro de recargos por mora (2.07%).",
+      "motivo": "RMF 2027, DOF 29/12/2026 vespertina, PDF del Portal del SAT."
     }
   ]
 }

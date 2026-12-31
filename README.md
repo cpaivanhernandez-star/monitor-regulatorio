@@ -7,8 +7,8 @@ Monitor público, estático e informativo de reformas y obligaciones fiscales, l
 > **Aviso.** Herramienta informativa. No es asesoría legal, fiscal ni financiera individualizada. Cada ficha indica su fuente, su estado de verificación y su fecha de última verificación. Verifica el texto oficial antes de decidir.
 
 - **Fecha de corte:** 6 de diciembre de 2026
-- **Versión:** 0.5.3 (cotejo de FIS-2027-002, FIS-2027-005 y ADU-2026-001 con documentos oficiales). R5-001 cerrado por la verificación focalizada; publicación autorizada por el titular el 07/12/2026. Pendientes no bloqueantes: TEC-004, QA-004, R5-002 y R5-003.
-- **Cobertura:** 29 registros (todos verificados con fuente oficial al 31/12/2026), 18 líneas activas en la cola de investigación y 6 ya incorporadas. No es un inventario exhaustivo: la cobertura y los pendientes se muestran dentro de la aplicación.
+- **Versión:** 0.5.6 (RGCE 2027 con su primera modificación y RMF 2027). R5-001 cerrado por la verificación focalizada; publicación autorizada por el titular el 07/12/2026. Pendientes no bloqueantes: TEC-004, QA-004, R5-002 y R5-003.
+- **Cobertura:** 29 registros (28 verificados con fuente oficial; 1 requiere revisión), 18 líneas activas en la cola de investigación y 6 ya incorporadas. No es un inventario exhaustivo: la cobertura y los pendientes se muestran dentro de la aplicación.
 
 ## Qué incluye
 

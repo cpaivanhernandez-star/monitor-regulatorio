@@ -1,4 +1,4 @@
-# Ejecutado: 2026-12-31 05:22 CST
+# Ejecutado: 2026-12-31 15:26 CST
 OK: SHA-256 del HTML coincide con el manifiesto
 OK: 18 archivos fuente idénticos a los usados en la build
 OK: CSP: script-src autoriza exactamente los 2 scripts incrustados
@@ -7,7 +7,7 @@ OK: Datos incrustados idénticos a data/ (6 archivos)
 OK: Contiene autoría
 OK: Contiene LinkedIn
 OK: Contiene aviso de derechos
-OK: Contiene versión 0.5.5
-Build 0.5.5 generada 2026-12-31T11:22:05.231Z con node v22.23.5, esbuild 0.28.2, ofuscada: true
+OK: Contiene versión 0.5.6
+Build 0.5.6 generada 2026-12-31T21:26:35.215Z con node v22.23.5, esbuild 0.28.2, ofuscada: true
 Verificación de la build OK
 exit 0

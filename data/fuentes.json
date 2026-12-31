@@ -406,19 +406,41 @@
       "url_alterna": "https://sidof.segob.gob.mx/notas/5809155",
       "fecha_publicacion": "2026-12-29",
       "fecha_consulta": "2026-12-31",
-      "localizador": "Reglas 3.7.36 y 3.7.37 (edición matutina)",
+      "localizador": "Reglas 1.1.2, 3.7.36 y 3.7.37 original (edición matutina); la 3.7.37 fue reformada el 31/12/2026 (F-SIDOF-5809989)",
       "alcance_probatorio": "oficial_texto_publicado"
     },
     {
       "id": "F-SIDOF-5809324",
       "emisor": "SHCP / SAT / DOF",
       "titulo": "Resolución Miscelánea Fiscal para 2027 y sus anexos 3, 4, 5, 6, 7, 8, 15 y 25",
-      "url": "https://sidof.segob.gob.mx/notas/5809324",
-      "url_alterna": "https://dof.gob.mx/nota_detalle.php?codigo=5809324&fecha=29/12/2026",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/rmf/RMF_2027-DOF-29122026.pdf",
+      "url_alterna": "https://sidof.segob.gob.mx/notas/5809324",
       "fecha_publicacion": "2026-12-29",
       "fecha_consulta": "2026-12-31",
-      "localizador": "Ficha de publicación en SIDOF (título, fecha y edición vespertina); el texto de las reglas no se ha cotejado",
-      "alcance_probatorio": "oficial_emisor"
+      "localizador": "Reglas 2.1.20, 3.9.1 a 3.9.4, 3.13.35 a 3.13.39; transitorios Primero, Quinto y Octavo (PDF del DOF en el Portal del SAT)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809989",
+      "emisor": "SHCP / SAT / DOF",
+      "titulo": "Primera Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2027",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809989",
+      "url_alterna": "https://sidof.segob.gob.mx/notas/5809989",
+      "fecha_publicacion": "2026-12-31",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Artículo Único (regla 3.7.37); transitorio Único",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SAT-RMF2027-A8",
+      "emisor": "SHCP / SAT / DOF",
+      "titulo": "Anexo 8 de la Resolución Miscelánea Fiscal para 2027: tarifas aplicables a pagos provisionales, retenciones y cálculo del ISR",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo8_RMF2027_DOF-29122026.pdf",
+      "url_alterna": "https://sidof.segob.gob.mx/notas/5809324",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Apartados B (retenciones) y C (ejercicios 2026 y 2027)",
+      "alcance_probatorio": "oficial_texto_publicado"
     }
   ]
 }

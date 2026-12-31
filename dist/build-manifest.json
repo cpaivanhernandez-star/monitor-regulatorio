@@ -1,6 +1,6 @@
 {
-  "version": "0.5.5",
-  "generado": "2026-12-31T11:22:05.231Z",
+  "version": "0.5.6",
+  "generado": "2026-12-31T21:26:35.215Z",
   "node": "v22.23.5",
   "revision": false,
   "herramientas": {
@@ -10,15 +10,15 @@
   "ofuscado": true,
   "salida": {
     "archivo": "monitor-regulatorio-2027.html",
-    "sha256": "57f5806ff2fd5e69a95b3c83f38a81cf968aed77da013cc47ab1a92cc214e868",
-    "bytes": 473196
+    "sha256": "592b310ca6b19c46ebaf1774968a8e50f44e605d6d7dfe08cc712332fa48205c",
+    "bytes": 507243
   },
   "csp_script_src": [
-    "'sha256-4ou3fz/0DjMuL4DUlziS66MylPVOZxTTKxzhP9+PXfs='",
-    "'sha256-AbzOMUmIjnCNT2Gc3a4Op5tKoLN9u/kDsqAQvz46lQw='"
+    "'sha256-Wzy1M0eaTmHe3oA0d8zmeh2S1iODWuqqTTmVuaF2/no='",
+    "'sha256-n8R03+6Ariyb5xNo9t+TzstjTbRUUOLU/Wfc+wW9URU='"
   ],
   "fuentes": {
-    "index.html": "6641cee5a40d5e1210927949838db0dfb98551e322543d9e84379ada9f1c5112",
+    "index.html": "6aa65a5a4155a3386f318cce4456665e121e0c7274b49a6d3fadc3c7a8800b2a",
     "css/styles.css": "d6c667e1670cab5622b221b5673edfa282ad287c4fa4e4e7109a59e0429ce1be",
     "js/app.js": "a543108d1feb896cc23e7ee5b94f4b055a2805ce33a2abacbfbceebffbdc3006",
     "js/calc.js": "8354a234495eda4329a41eb57788c1ad39090b0a04580ab170a430b98def90de",
@@ -30,11 +30,11 @@
     "js/simuladores.js": "4594500545a50e1839f0c8394a7c1e172d8c78b18384547d2e4343930ba013d1",
     "js/util.js": "3b4699bd1cf99c36b6373bd31be515195755354eb967d6d7b078575f368564f8",
     "js/vistas.js": "726746ab8a43bb5889b116e8c35b3412f99a70f4765b2c4b01fc15683e189106",
-    "data/reformas.json": "2fecf8c8c20e19f543a7e1c96fe2a7ea16776ec8b564eda9e96d8f36283d705d",
-    "data/pendientes.json": "d7ec136b288429b41499620474177e11a64c7f24244a38f4aab6e487df5a6b89",
-    "data/fuentes.json": "7acbd29f30418bfed35ec3120f5f83979e0c490bae3a840c38c1cb6fed08b522",
+    "data/reformas.json": "24d39686ff7e36b2e27d5ae54757815241166072720a8b59674e61b27de2d5e0",
+    "data/pendientes.json": "6f3f73903039b2d8493540371ac9b29954bb80dab7bcf0cf1fbd1219469c0ce4",
+    "data/fuentes.json": "50a4f62ece8bca5c7113eb6a0c8265e0501728164b03a4f5f48a8fe5296f8bbe",
     "data/perfiles.json": "9fcefffae342c18f904b091d7e576b21fef81d22ab2f5f4d3887f2ce52c23b35",
-    "data/parametros.json": "eb37fd808b93edf39c39d1e0ec4edefe3915dbbf5c324c5b8b06167c8cd98df1",
-    "data/historial.json": "93cad70a43d37bad640546b74a1f0c26fca2c41ef9fe1a9f5742c2f9bde40a7f"
+    "data/parametros.json": "c7308a955fbb59a7c7c9d5363eac9dda72e50da8e7cb62eb8572341427777f04",
+    "data/historial.json": "56c5800700b55b0c71b8eea7a51b0552d548860820d65fd40c43dc11708235d7"
   }
 }

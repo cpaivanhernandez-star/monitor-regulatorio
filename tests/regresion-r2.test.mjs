@@ -187,10 +187,10 @@ test('R2-001: FIS-2027-009 usa el texto legal ("parte efectivamente recibida u o
   assert.equal(/proporcional/i.test(r.despues), false, 'la ley no dice "proporcional"');
   assert.ok(r.elementos_pendientes.some((e) => e.alcance === 'interpretacion'));
 });
-test('R2-002: ADU-2026-001 (verificada desde v0.5.5); el plazo de la autoridad no se asigna al importador; multas del art. 185 acotadas', () => {
+test('R2-002: ADU-2026-001 en revisión; el plazo de la autoridad no se asigna al importador; multas del art. 185 acotadas', () => {
   const r = R('ADU-2026-001');
-  // v0.5.5: pasa a verificada con las RGCE 2027 (reglas 3.7.36 y 3.7.37); el resto de la expectativa se conserva.
-  assert.equal(r.estado_verificacion, 'verificada');
+  // v0.5.6: vuelve a revisión (expectativa original): la regla 3.7.37 reformada remite a disposiciones de la ANAM no localizadas.
+  assert.equal(r.estado_verificacion, 'requiere_revision');
   const p1 = r.plazos.find((p) => p.id === 'ADU-2026-001-P1');
   assert.equal(p1.naturaleza, 'autoridad'); assert.deepEqual(p1.perfiles, []);
   assert.match(r.despues, /solo para hidrocarburos y petrolíferos/);

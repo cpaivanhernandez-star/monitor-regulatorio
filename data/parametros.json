@@ -259,6 +259,20 @@
       "observaciones": "Prórroga; no es la tasa de recargos por mora."
     },
     {
+      "id": "P-RMF-RECARGO-MORA-2027",
+      "nombre": "Recargos por mora",
+      "valor": 2.07,
+      "unidad": "% mensual",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-SIDOF-5809324",
+      "localizador": "RMF 2027, regla 2.1.20",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "CFF art. 21; no confundir con prórroga ni pago a plazos."
+    },
+    {
       "id": "P-SM-2026-GENERAL",
       "nombre": "Salario mínimo general 2026",
       "valor": 315.04,

@@ -2,6 +2,14 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.5.6] — 2026-12-31 (corrección del umbral aduanero y RMF 2027)
+
+- **Corrección, ADU-2026-001:** la v0.5.5 mostró 50% con base en el texto original de la regla 3.7.37 (DOF 29/12/2026). La Primera Resolución de Modificaciones a las RGCE 2027 (DOF 31/12/2026, 5809989) la reformó antes de su entrada en vigor: para actos del SAT el umbral es **30%** en mercancías distintas de los capítulos 50 a 64 de la TIGIE. La afirmación de la v0.5.5 de que el 30% era un error de fuentes secundarias queda sin efecto.
+- ADU-2026-001 vuelve a **requiere revisión**: la fracción II de la regla remite a disposiciones de la ANAM que no se localizaron.
+- **RMF 2027** cotejada contra el PDF del DOF en el Portal del SAT: reglas 3.9.1 a 3.9.4 (FIS-2027-001), transitorio Octavo (FIS-2027-003), regla 2.1.20 (FIS-2027-004 y parámetro P-RMF-RECARGO-MORA-2027 = 2.07%), reglas 3.13.35 a 3.13.39 (FIS-2027-006 y FIS-2027-007).
+- PEN-FIS-001 y PEN-NOM-003 pasan a análisis parcial. Las tarifas de nómina 2027 están en el Anexo 8; falta el subsidio para el empleo, así que el simulador sigue deshabilitado.
+- Pruebas: se agrega `tests/regresion-v056.test.mjs` (6). Se ajustaron, comentadas, las expectativas superadas en `regresion-r2`, `regresion-v053` y `regresion-v055`.
+
 ## [0.5.5] — 2026-12-31 (RGCE 2027 y RMF 2027)
 
 - **ADU-2026-001 (Ley Aduanera) → verificada.** Las disposiciones del transitorio Segundo se publicaron en las Reglas Generales de Comercio Exterior para 2027 (DOF 29/12/2026, SIDOF 5809155), cotejadas contra el texto publicado. Regla 3.7.37: el embargo del art. 151 fr. VII procede para las mercancías de los capítulos 50 a 64 de la TIGIE sin porcentaje mínimo y, para las demás, cuando el valor declarado sea inferior en 50% o más; la autoridad tiene diez días para confirmar el valor inferior antes del procedimiento. Regla 3.7.36: sustitución del embargo por depósito en cuentas aduaneras de garantía o en efectivo (fichas 150/LA y 151/LA). Algunas fuentes secundarias citan 30%; el texto oficial dice 50%.
