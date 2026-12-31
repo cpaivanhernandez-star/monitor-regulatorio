@@ -20,6 +20,7 @@ const numero = (x) => typeof x === 'number' && Number.isFinite(x);
 export const FILAS_TABLA = {
   'P-CEAV-TABLA': (f) => typeof f.rango === 'string' && ['SM', 'UMA'].includes(f.base) && (f.desde === null || numero(f.desde)) && (f.hasta === null || numero(f.hasta))
     && f.por_ejercicio && typeof f.por_ejercicio === 'object' && Object.entries(f.por_ejercicio).every(([y, v]) => /^\d{4}$/.test(y) && numero(v) && v >= 0 && v <= 100),
+  'P-ISR-NOMINA-2027': (f) => ['7', '10', '15', 'mensual'].includes(f.periodo) && numero(f.limite_inferior) && (f.limite_superior === null || numero(f.limite_superior)) && numero(f.cuota_fija) && numero(f.porcentaje) && f.porcentaje > 0 && f.porcentaje < 100,
   'P-RESICO-PF-MENSUAL': (f) => numero(f.hasta) && numero(f.tasa) && f.tasa > 0 && f.tasa < 100,
   'P-RESICO-PF-ANUAL': (f) => numero(f.hasta) && numero(f.tasa) && f.tasa > 0 && f.tasa < 100,
   'P-LISR-78E-CAUSALES': (f) => /^[IVX]+$/.test(f.fraccion) && typeof f.descripcion === 'string' && ['total', 'parcial', 'condicionado', 'indeterminado'].includes(f.efecto)
@@ -182,6 +183,10 @@ export function validar(datos, { root = ROOT, terms = [], escanear = true } = {}
         const anios = Object.keys(p.valor[0]?.por_ejercicio || {});
         if (!p.valor.every((f) => Object.keys(f.por_ejercicio).join() === anios.join())) err(`${p.id}: ejercicios distintos entre filas`);
         for (let i = 2; i < p.valor.length; i++) if (p.valor[i].desde !== null && p.valor[i - 1].hasta !== null && p.valor[i].desde <= p.valor[i - 1].hasta) err(`${p.id}: rangos traslapados en fila ${i + 1}`);
+      }
+      if (p.id === 'P-ISR-NOMINA-2027') for (let i = 1; i < p.valor.length; i++) { // tramos contiguos dentro de cada periodo
+        const a = p.valor[i - 1], b = p.valor[i];
+        if (a.periodo === b.periodo && Math.round((b.limite_inferior - a.limite_superior) * 100) !== 1) err(`${p.id}: tramos no contiguos en fila ${i + 1}`);
       }
       if (p.id.startsWith('P-RESICO')) for (let i = 1; i < p.valor.length; i++) if (p.valor[i].hasta <= p.valor[i - 1].hasta) err(`${p.id}: límites no crecientes en fila ${i + 1}`);
     }

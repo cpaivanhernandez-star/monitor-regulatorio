@@ -2,6 +2,16 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.5.7] — 2026-12-31 (ISR de nómina 2027)
+
+- **NOM-2026-002 (nuevo, verificado):** subsidio para el empleo 2027 (DOF 28/12/2026 vespertina, 5809124) y tarifas de retención del Anexo 8 de la RMF 2027. Enero: 17.82% de la UMA mensual 2026 = $635.50; desde febrero: 17.13% de la UMA 2027; límite de ingresos mensuales $12,699.39.
+- **Simulador de ISR de nómina habilitado:** mensual, 15, 10 y 7 días. Desde febrero exige capturar la UMA 2027, que sigue pendiente, y rotula el resultado como no oficial.
+- Parámetros: P-ISR-NOMINA-2027 pasa a verificado (44 tramos leídos del PDF oficial); se agregan P-SUBEMP-LIMITE-2027, P-SUBEMP-PCT-ENE-2027, P-SUBEMP-PCT-2027, P-UMA-2026-DIARIA y P-UMA-2026-MENSUAL. El validador exige tramos contiguos.
+- PEN-NOM-003 pasa a incorporado. PEN-NOM-002 (UMA 2027) registra la fecha de difusión del INEGI: 7/01/2027.
+- Comparativo: se corrigen la leyenda obsoleta de la tabla de cesantía y vejez (ya verificada) y la columna 2026 de recargos por prórroga, que mostraba el valor de 2027. Ayudas del simulador de cesantía y vejez actualizadas con el salario mínimo 2027 y la UMA 2026.
+- NOM-2025-001 se titula "Salarios mínimos 2026 y 2027".
+- Pruebas: 190 (+8 en `tests/regresion-v057.test.mjs`; se ajustó, comentada, una expectativa de `regresion-v056`).
+
 ## [0.5.6] — 2026-12-31 (corrección del umbral aduanero y RMF 2027)
 
 - **Corrección, ADU-2026-001:** la v0.5.5 mostró 50% con base en el texto original de la regla 3.7.37 (DOF 29/12/2026). La Primera Resolución de Modificaciones a las RGCE 2027 (DOF 31/12/2026, 5809989) la reformó antes de su entrada en vigor: para actos del SAT el umbral es **30%** en mercancías distintas de los capítulos 50 a 64 de la TIGIE. La afirmación de la v0.5.5 de que el 30% era un error de fuentes secundarias queda sin efecto.

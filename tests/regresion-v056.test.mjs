@@ -32,6 +32,6 @@ test('v0.5.6: RESICO trimestral y opción de IVA al 7% con su regla', () => {
   assert.match(R('FIS-2027-006').despues, /624,999\.99 \(2\.00%\)/);
   for (const id of ['FIS-2027-006', 'FIS-2027-007']) assert.ok(R(id).evidencia.some((e) => /3\.13\.38/.test(e.localizador)), id);
 });
-test('v0.5.6: RMF y tarifas de nómina quedan como análisis parcial', () => {
-  assert.equal(pen['PEN-FIS-001'].estado_analisis, 'parcial'); assert.equal(pen['PEN-NOM-003'].estado_analisis, 'parcial');
+test('v0.5.6: la RMF queda como análisis parcial', () => {
+  assert.equal(pen['PEN-FIS-001'].estado_analisis, 'parcial'); // v0.5.7: PEN-NOM-003 pasa a incorporado; ver regresion-v057.
 });

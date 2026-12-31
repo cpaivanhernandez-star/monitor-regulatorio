@@ -329,6 +329,34 @@
       "observaciones": null
     },
     {
+      "id": "P-UMA-2026-DIARIA",
+      "nombre": "UMA diaria 2026",
+      "valor": 117.31,
+      "unidad": "MXN/día",
+      "region": "Nacional",
+      "inicio_vigencia": "2026-02-01",
+      "fin_vigencia": "2027-01-31",
+      "fuente": "F-INEGI-UMA-2026",
+      "localizador": "Cuadro 1",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-UMA-2026-MENSUAL",
+      "nombre": "UMA mensual 2026",
+      "valor": 3566.22,
+      "unidad": "MXN",
+      "region": "Nacional",
+      "inicio_vigencia": "2026-02-01",
+      "fin_vigencia": "2027-01-31",
+      "fuente": "F-INEGI-UMA-2026",
+      "localizador": "Cuadro 1",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
       "id": "P-UMA-2027",
       "nombre": "UMA diaria 2027",
       "valor": null,
@@ -340,7 +368,7 @@
       "localizador": null,
       "redondeo": 2,
       "estado": "pendiente",
-      "observaciones": "El INEGI la publica en enero."
+      "observaciones": "El INEGI la publica en enero (dentro de los primeros diez días) y rige desde el 1/02/2027. En enero de 2027 sigue vigente la UMA 2026."
     },
     {
       "id": "P-ISN-NL-2027",
@@ -358,17 +386,368 @@
     },
     {
       "id": "P-ISR-NOMINA-2027",
-      "nombre": "Tarifa de retención ISR nómina 2027 (art. 96 LISR)",
-      "valor": null,
+      "nombre": "Tarifas de retención ISR nómina 2027 (art. 96 LISR): 7, 10, 15 días y mensual",
+      "valor": [
+        {
+          "periodo": "7",
+          "limite_inferior": 0.01,
+          "limite_superior": 194.46,
+          "cuota_fija": 0.0,
+          "porcentaje": 1.92
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 194.47,
+          "limite_superior": 1650.67,
+          "cuota_fija": 3.71,
+          "porcentaje": 6.4
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 1650.68,
+          "limite_superior": 2900.87,
+          "cuota_fija": 96.95,
+          "porcentaje": 10.88
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 2900.88,
+          "limite_superior": 3372.11,
+          "cuota_fija": 232.96,
+          "porcentaje": 16.0
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 3372.12,
+          "limite_superior": 4037.32,
+          "cuota_fija": 308.35,
+          "porcentaje": 17.92
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 4037.33,
+          "limite_superior": 8142.75,
+          "cuota_fija": 427.56,
+          "porcentaje": 21.36
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 8142.76,
+          "limite_superior": 12834.08,
+          "cuota_fija": 1304.45,
+          "porcentaje": 23.52
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 12834.09,
+          "limite_superior": 24502.45,
+          "cuota_fija": 2407.86,
+          "porcentaje": 30.0
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 24502.46,
+          "limite_superior": 32669.91,
+          "cuota_fija": 5908.35,
+          "porcentaje": 32.0
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 32669.92,
+          "limite_superior": 98009.66,
+          "cuota_fija": 8521.94,
+          "porcentaje": 34.0
+        },
+        {
+          "periodo": "7",
+          "limite_inferior": 98009.67,
+          "limite_superior": null,
+          "cuota_fija": 30737.49,
+          "porcentaje": 35.0
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 0.01,
+          "limite_superior": 277.8,
+          "cuota_fija": 0.0,
+          "porcentaje": 1.92
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 277.81,
+          "limite_superior": 2358.1,
+          "cuota_fija": 5.3,
+          "porcentaje": 6.4
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 2358.11,
+          "limite_superior": 4144.1,
+          "cuota_fija": 138.5,
+          "porcentaje": 10.88
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 4144.11,
+          "limite_superior": 4817.3,
+          "cuota_fija": 332.8,
+          "porcentaje": 16.0
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 4817.31,
+          "limite_superior": 5767.6,
+          "cuota_fija": 440.5,
+          "porcentaje": 17.92
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 5767.61,
+          "limite_superior": 11632.5,
+          "cuota_fija": 610.8,
+          "porcentaje": 21.36
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 11632.51,
+          "limite_superior": 18334.4,
+          "cuota_fija": 1863.5,
+          "porcentaje": 23.52
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 18334.41,
+          "limite_superior": 35003.5,
+          "cuota_fija": 3439.8,
+          "porcentaje": 30.0
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 35003.51,
+          "limite_superior": 46671.3,
+          "cuota_fija": 8440.5,
+          "porcentaje": 32.0
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 46671.31,
+          "limite_superior": 140013.8,
+          "cuota_fija": 12174.2,
+          "porcentaje": 34.0
+        },
+        {
+          "periodo": "10",
+          "limite_inferior": 140013.81,
+          "limite_superior": null,
+          "cuota_fija": 43910.7,
+          "porcentaje": 35.0
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 0.01,
+          "limite_superior": 416.7,
+          "cuota_fija": 0.0,
+          "porcentaje": 1.92
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 416.71,
+          "limite_superior": 3537.15,
+          "cuota_fija": 7.95,
+          "porcentaje": 6.4
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 3537.16,
+          "limite_superior": 6216.15,
+          "cuota_fija": 207.75,
+          "porcentaje": 10.88
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 6216.16,
+          "limite_superior": 7225.95,
+          "cuota_fija": 499.2,
+          "porcentaje": 16.0
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 7225.96,
+          "limite_superior": 8651.4,
+          "cuota_fija": 660.75,
+          "porcentaje": 17.92
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 8651.41,
+          "limite_superior": 17448.75,
+          "cuota_fija": 916.2,
+          "porcentaje": 21.36
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 17448.76,
+          "limite_superior": 27501.6,
+          "cuota_fija": 2795.25,
+          "porcentaje": 23.52
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 27501.61,
+          "limite_superior": 52505.25,
+          "cuota_fija": 5159.7,
+          "porcentaje": 30.0
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 52505.26,
+          "limite_superior": 70006.95,
+          "cuota_fija": 12660.75,
+          "porcentaje": 32.0
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 70006.96,
+          "limite_superior": 210020.7,
+          "cuota_fija": 18261.3,
+          "porcentaje": 34.0
+        },
+        {
+          "periodo": "15",
+          "limite_inferior": 210020.71,
+          "limite_superior": null,
+          "cuota_fija": 65866.05,
+          "porcentaje": 35.0
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 0.01,
+          "limite_superior": 844.59,
+          "cuota_fija": 0.0,
+          "porcentaje": 1.92
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 844.6,
+          "limite_superior": 7168.51,
+          "cuota_fija": 16.22,
+          "porcentaje": 6.4
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 7168.52,
+          "limite_superior": 12598.02,
+          "cuota_fija": 420.95,
+          "porcentaje": 10.88
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 12598.03,
+          "limite_superior": 14644.64,
+          "cuota_fija": 1011.68,
+          "porcentaje": 16.0
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 14644.65,
+          "limite_superior": 17533.64,
+          "cuota_fija": 1339.14,
+          "porcentaje": 17.92
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 17533.65,
+          "limite_superior": 35362.83,
+          "cuota_fija": 1856.84,
+          "porcentaje": 21.36
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 35362.84,
+          "limite_superior": 55736.68,
+          "cuota_fija": 5665.16,
+          "porcentaje": 23.52
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 55736.69,
+          "limite_superior": 106410.5,
+          "cuota_fija": 10457.09,
+          "porcentaje": 30.0
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 106410.51,
+          "limite_superior": 141880.66,
+          "cuota_fija": 25659.23,
+          "porcentaje": 32.0
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 141880.67,
+          "limite_superior": 425641.99,
+          "cuota_fija": 37009.69,
+          "porcentaje": 34.0
+        },
+        {
+          "periodo": "mensual",
+          "limite_inferior": 425642.0,
+          "limite_superior": null,
+          "cuota_fija": 133488.54,
+          "porcentaje": 35.0
+        }
+      ],
       "unidad": "tabla",
       "region": "Nacional",
       "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-12-31",
+      "fuente": "F-SAT-RMF2027-A8",
+      "localizador": "Anexo 8, apartado B, numerales II a V",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "El Anexo 8 incluye además una tarifa diaria para pagos por trabajo realizado, que el simulador no usa."
+    },
+    {
+      "id": "P-SUBEMP-LIMITE-2027",
+      "nombre": "Subsidio para el empleo 2027: límite de ingresos mensuales",
+      "valor": 12699.39,
+      "unidad": "MXN",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
       "fin_vigencia": null,
-      "fuente": null,
-      "localizador": null,
-      "redondeo": null,
-      "estado": "pendiente",
-      "observaciones": "Sin fuente oficial verificada; el simulador de ISR nómina queda deshabilitado."
+      "fuente": "F-SIDOF-5809124",
+      "localizador": "Artículo Segundo, párrafo primero",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": null
+    },
+    {
+      "id": "P-SUBEMP-PCT-ENE-2027",
+      "nombre": "Subsidio para el empleo: porcentaje de la UMA mensual, enero de 2027",
+      "valor": 17.82,
+      "unidad": "%",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-01-01",
+      "fin_vigencia": "2027-01-31",
+      "fuente": "F-SIDOF-5809124",
+      "localizador": "Transitorio Segundo",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "Se aplica sobre la UMA 2026, vigente hasta el 31/01/2027."
+    },
+    {
+      "id": "P-SUBEMP-PCT-2027",
+      "nombre": "Subsidio para el empleo: porcentaje de la UMA mensual, desde febrero de 2027",
+      "valor": 17.13,
+      "unidad": "%",
+      "region": "Nacional",
+      "inicio_vigencia": "2027-02-01",
+      "fin_vigencia": null,
+      "fuente": "F-SIDOF-5809124",
+      "localizador": "Artículo Segundo, párrafo primero; transitorio Segundo",
+      "redondeo": 2,
+      "estado": "verificado",
+      "observaciones": "Se aplica sobre la UMA 2027, aún no publicada."
     },
     {
       "id": "P-CEAV-TABLA",

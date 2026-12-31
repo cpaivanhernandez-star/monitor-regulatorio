@@ -24,7 +24,7 @@ TEC-019, SEG-005, PRO-003 y QA-002: el auditor no tiene navegador, registro npm 
 - **PEN-FIS-004:** estímulos del Artículo Tercero del decreto de la LISR, localizados y pendientes de análisis.
 - **Salario mínimo 2027:** la CONASAMI lo aprobó el 07/12/2026 (348.12 general; 462.91 ZLFN); falta su publicación en el DOF para cotejarlo e incorporarlo.
 - **UMA 2027 e ISN Nuevo León 2027:** sin publicación verificada; parámetros sin valor.
-- **ISR de nómina 2027:** tarifas publicadas en el Anexo 8 de la RMF 2027; falta localizar el subsidio para el empleo 2027, por lo que el simulador de ISR de nómina sigue deshabilitado.
+- **ISR de nómina 2027:** simulador habilitado con las tarifas del Anexo 8 y el subsidio para el empleo. Desde febrero depende de la UMA 2027, que captura el usuario hasta que el INEGI la publique. No cubre pagos catorcenales, exenciones ni ajuste anual.
 - **RMF 2027:** cotejada en las reglas que tocan a los registros del monitor; el resto de las reglas y anexos sigue sin analizar.
 
 ## Cobertura temática

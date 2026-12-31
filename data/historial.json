@@ -136,6 +136,14 @@
       "tipo": "verificacion",
       "descripcion": "RMF 2027 incorporada en FIS-2027-001, 003, 004, 006 y 007; nuevo parámetro de recargos por mora (2.07%).",
       "motivo": "RMF 2027, DOF 29/12/2026 vespertina, PDF del Portal del SAT."
+    },
+    {
+      "fecha": "2026-12-31",
+      "version": "0.5.7",
+      "registro": "NOM-2026-002",
+      "tipo": "alta",
+      "descripcion": "Alta del ISR de nómina 2027 (tarifas y subsidio para el empleo) y activación de su simulador.",
+      "motivo": "DOF 28/12/2026 (5809124) y Anexo 8 de la RMF 2027."
     }
   ]
 }

@@ -7,8 +7,8 @@ Monitor público, estático e informativo de reformas y obligaciones fiscales, l
 > **Aviso.** Herramienta informativa. No es asesoría legal, fiscal ni financiera individualizada. Cada ficha indica su fuente, su estado de verificación y su fecha de última verificación. Verifica el texto oficial antes de decidir.
 
 - **Fecha de corte:** 6 de diciembre de 2026
-- **Versión:** 0.5.6 (RGCE 2027 con su primera modificación y RMF 2027). R5-001 cerrado por la verificación focalizada; publicación autorizada por el titular el 07/12/2026. Pendientes no bloqueantes: TEC-004, QA-004, R5-002 y R5-003.
-- **Cobertura:** 29 registros (28 verificados con fuente oficial; 1 requiere revisión), 18 líneas activas en la cola de investigación y 6 ya incorporadas. No es un inventario exhaustivo: la cobertura y los pendientes se muestran dentro de la aplicación.
+- **Versión:** 0.5.7 (ISR de nómina 2027 y subsidio para el empleo). R5-001 cerrado por la verificación focalizada; publicación autorizada por el titular el 07/12/2026. Pendientes no bloqueantes: TEC-004, QA-004, R5-002 y R5-003.
+- **Cobertura:** 30 registros (29 verificados con fuente oficial; 1 requiere revisión), 17 líneas activas en la cola de investigación y 7 ya incorporadas. No es un inventario exhaustivo: la cobertura y los pendientes se muestran dentro de la aplicación.
 
 ## Qué incluye
 
@@ -19,7 +19,7 @@ Monitor público, estático e informativo de reformas y obligaciones fiscales, l
 | Calendario | Vista de lista y mensual; distingue vigencia de vencimiento. Exporta "ICS completo (verificados)", "CSV de la vista" (respeta filtros) y "CSV completo". |
 | Índice de exposición regulatoria | Perfiles múltiples con desglose por perfil, supuestos por entrada de aplicabilidad, índice = impacto × exposición (hasta 25), sustento "provisional" en registros en revisión y urgencia aparte (próximo, vencido, sin plazo). No mide cumplimiento ni riesgo residual. |
 | Comparativo 2026 vs 2027 | Antes y después con artículos, transitorios y parámetros. |
-| Simuladores | Capítulo X LISR (residencia, Título II, PTU, pérdidas con signo, causales del art. 78-E y escenarios A/B de interpretación), coeficiente de utilidad 2027, jornada por año, cesantía y vejez por ejercicio (tabla 2027 sin certificar), ISN con tasa capturada; ISR de nómina deshabilitado hasta tener parámetros. Todos los factores salen de `data/parametros.json`. |
+| Simuladores | Capítulo X LISR (residencia, Título II, PTU, pérdidas con signo, causales del art. 78-E y escenarios A/B de interpretación), coeficiente de utilidad 2027, jornada por año, cesantía y vejez por ejercicio (tabla 2027 sin certificar), ISN con tasa capturada; ISR de nómina 2027 con subsidio para el empleo. Todos los factores salen de `data/parametros.json`. |
 | Checklist | Acciones por registro con estado editable local; exporta CSV y JSON. |
 | Fuentes y parámetros | Biblioteca de fuentes con alcance probatorio y tabla de parámetros con vigencia y estado. |
 | Historial | Cambios del dataset y de cada registro. |

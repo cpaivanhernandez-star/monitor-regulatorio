@@ -1,7 +1,7 @@
 // Simuladores con fórmula, unidades, supuestos, fuente y vigencia visibles. Ejemplos ficticios.
 // Todos los factores provienen de data/parametros.json mediante parametrosSimulador() (TEC-003).
 import { h, fmtMXN, fmtNum, fmtFecha, store } from './util.js';
-import { simJornada, simCapituloX, simCoeficiente, simCEAV, simISN, parametrosSimulador, formatearEntrada } from './calc.js';
+import { simJornada, simCapituloX, simCoeficiente, simCEAV, simISN, simISRNomina, parametrosSimulador, formatearEntrada } from './calc.js';
 import { enlaceFuente } from './vistas.js';
 
 // Campos de captura en texto para mostrar separadores de miles (1,234,567). Los importes (MXN) llevan el signo de pesos
@@ -36,7 +36,7 @@ function tarjetaSim({ id, titulo, estado, campos, calcular, formula, supuestos, 
     salida.replaceChildren(...res.filter((x) => x != null)); // evita que un elemento opcional vacío se pinte como el texto "null"
   };
   for (const c of campos) { c.inp.addEventListener('input', correr); c.inp.addEventListener('change', correr); }
-  const etiquetaEstado = { oficial: ['Parámetros verificados', 'v-verificada'], revision: ['Parámetros en revisión: resultado no oficial', 'v-requiere_revision'], supuesto: ['Tasa capturada por el usuario: resultado no oficial', 'v-requiere_revision'], tabla_verificada: ['Tabla verificada; UMA y salario mínimo son supuestos', 'v-requiere_revision'] }[estado];
+  const etiquetaEstado = { oficial: ['Parámetros verificados', 'v-verificada'], revision: ['Parámetros en revisión: resultado no oficial', 'v-requiere_revision'], supuesto: ['Tasa capturada por el usuario: resultado no oficial', 'v-requiere_revision'], tabla_verificada: ['Tabla verificada; UMA y salario mínimo son supuestos', 'v-requiere_revision'], isr: ['Enero verificado; desde febrero la UMA es supuesto', 'v-verificada'] }[estado];
   const art = h('article', { class: 'sim', id: `sim-${id}`, 'aria-labelledby': `sim-${id}-t` },
     h('header', {}, h('h3', { id: `sim-${id}-t` }, titulo), h('span', { class: `ins ${etiquetaEstado[1]}` }, etiquetaEstado[0])),
     h('div', { class: 'sim-cuerpo' }, h('form', { class: 'sim-campos', onsubmit: (e) => e.preventDefault() }, campos.map((c) => c.el)), salida),
@@ -138,8 +138,8 @@ export function vistaSimuladores(cont, ctx) {
   const anios = Object.keys(ceav.valor[0].por_ejercicio);
   const eA = selector('e-anio', 'Ejercicio', anios.map((y) => [y, y]), anios[anios.length - 1], 'Solo ejercicios con tabla cargada; cualquier otro se rechaza.');
   const eS = campo('e-sbc', 'SBC diario del trabajador', 900, { unidad: 'MXN' });
-  const eU = campo('e-uma', 'UMA diaria (supuesto)', '', { unidad: 'MXN', ayuda: 'La UMA 2027 no está publicada; captura el valor que quieras suponer.' });
-  const eM = campo('e-sm', 'Salario mínimo diario (supuesto)', '', { unidad: 'MXN', ayuda: 'El salario mínimo 2027 no está publicado.' });
+  const eU = campo('e-uma', 'UMA diaria (supuesto)', '', { unidad: 'MXN', ayuda: `UMA 2026 (hasta el 31/01/2027): ${fmtMXN(P.get('P-UMA-2026-DIARIA').valor)}. La UMA 2027 no está publicada; captura el valor que quieras suponer.` });
+  const eM = campo('e-sm', 'Salario mínimo diario (supuesto)', '', { unidad: 'MXN', ayuda: `Publicado para 2027: ${fmtMXN(P.get('P-SM-2027-GENERAL').valor)} general; ${fmtMXN(P.get('P-SM-2027-ZLFN').valor)} en la frontera norte.` });
   const simE = tarjetaSim({ id: 'ceav', titulo: 'Cuota patronal de cesantía y vejez', estado: ceav.oficial ? 'tabla_verificada' : 'revision', ctx, campos: [eA, eS, eU, eM],
     calcular: (v) => {
       const r = simCEAV({ sbc: v['e-sbc'], uma: v['e-uma'], sm: v['e-sm'], anio: v['e-anio'] }, ceav.valor, { oficial: ceav.oficial }); if (!r.ok) return err(r.errores);
@@ -161,8 +161,23 @@ export function vistaSimuladores(cont, ctx) {
     supuestos: ['No contempla exenciones, conceptos excluidos ni estímulos estatales.', 'La base y la tasa dependen de la ley de cada entidad.'],
     fuentes: [], vigencia: 'Según la ley estatal que captures' });
 
-  const isr = h('article', { class: 'sim deshabilitado', 'aria-labelledby': 'sim-isr-t' }, h('header', {}, h('h3', { id: 'sim-isr-t' }, 'ISR de nómina 2027'), h('span', { class: 'ins v-pendiente' }, 'Deshabilitado')),
-    h('p', {}, 'No se calcula: la tarifa del art. 96 LISR, el subsidio para el empleo y la UMA aplicables a 2027 no están verificados en fuente oficial. Se habilitará cuando los parámetros completos del periodo estén validados (ver cola PEN-NOM-002 y PEN-NOM-003).'));
+  // 6. ISR de nómina (habilitado en v0.5.7)
+  const nM = selector('n-mes', 'Mes', [['enero', 'Enero de 2027'], ['feb-dic', 'Febrero a diciembre de 2027']], 'enero');
+  const nP = selector('n-per', 'Periodo de pago', [['mensual', 'Mensual'], ['15', '15 días'], ['10', '10 días'], ['7', '7 días']], 'mensual');
+  const nB = campo('n-b', 'Ingreso gravable del periodo', 12000, { unidad: 'MXN', ayuda: 'Sin la parte exenta.' });
+  const nI = campo('n-i', 'Ingreso gravable total del mes', '', { unidad: 'MXN', ayuda: `Solo para 7, 10 o 15 días. Define el derecho al subsidio: hasta ${fmtMXN(prm.isr.limite)} al mes.` });
+  const nU = campo('n-u', 'UMA mensual 2027 (supuesto)', '', { unidad: 'MXN', ayuda: 'Solo de febrero en adelante. El INEGI la publica en enero de 2027.' });
+  const isr = tarjetaSim({ id: 'isr', titulo: 'ISR de nómina 2027', estado: 'isr', ctx, campos: [nM, nP, nB, nI, nU],
+    calcular: (v) => {
+      const r = simISRNomina({ mes: v['n-mes'], periodo: v['n-per'], base: v['n-b'], ingresoMes: v['n-i'], uma: v['n-u'] }, prm.isr); if (!r.ok) return err(r.errores);
+      return [r.umaSupuesta ? h('p', { class: 'aviso-fuerte', role: 'note' }, 'Resultado no oficial: usa la UMA 2027 que capturaste.') : null,
+        grande('ISR a retener en el periodo', fmtMXN(r.retencion), `ISR según tarifa ${fmtMXN(r.isr)} menos subsidio aplicado ${fmtMXN(r.aplicado)}`),
+        h('p', {}, r.conDerecho ? `Subsidio del periodo: ${fmtMXN(r.subsidio)} (${fmtNum(r.pct)}% de la UMA mensual de ${fmtMXN(r.uma)}).` : `Sin subsidio: el ingreso del mes es cero o rebasa ${fmtMXN(prm.isr.limite)}.`),
+        r.tramo ? h('p', { class: 'nota' }, `Tramo: desde ${fmtMXN(r.tramo.limite_inferior)}; cuota fija ${fmtMXN(r.tramo.cuota_fija)}; ${fmtNum(r.tramo.porcentaje)}% sobre el excedente.`) : null];
+    },
+    formula: 'ISR = cuota fija + (ingreso gravable − límite inferior) × porcentaje. Subsidio mensual = UMA mensual × 17.82% (enero) o 17.13% (desde febrero); por periodo = subsidio mensual ÷ 30.4 × días, sin exceder el mensual. Retención = máximo entre 0 e ISR − subsidio.',
+    supuestos: ['No se retiene a quien en el mes solo perciba el salario mínimo general de su área geográfica (art. 96 LISR): el simulador no aplica esa regla.', 'No calcula exenciones, pagos por separación, aguinaldo, PTU, pagos catorcenales ni el ajuste anual.', 'En pagos de 7, 10 o 15 días no controla el subsidio ya aplicado en el mes; la suma no debe exceder el máximo mensual.', 'Datos de ejemplo ficticios.'],
+    fuentes: ['F-SAT-RMF2027-A8', 'F-SIDOF-5809124', 'F-INEGI-UMA-2026', 'F-CD-LISR-2026'], vigencia: 'Tarifas: ejercicio 2027. Factor de 17.82%: enero de 2027; 17.13%: desde el 1 de febrero de 2027' });
 
   cont.replaceChildren(h('header', { class: 'vista-cab' }, h('h2', {}, 'Simuladores'),
     h('p', {}, 'Cada cálculo muestra fórmula, unidades, supuestos, fuentes y vigencia. Los factores provienen de la tabla única de parámetros. Los ejemplos son ficticios. Resultados informativos; no sustituyen un cálculo profesional.')),

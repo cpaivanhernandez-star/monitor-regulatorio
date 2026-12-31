@@ -72,13 +72,14 @@
       "materia": "NOM",
       "titulo": "UMA 2027",
       "descripcion": "Valor diario, mensual y anual publicado por el INEGI.",
-      "motivo": "Se publica en enero con vigencia desde febrero.",
+      "motivo": "Se publica en enero con vigencia desde febrero. De ella depende el subsidio para el empleo desde febrero (NOM-2026-002).",
       "fuente_a_consultar": "https://www.inegi.org.mx/temas/uma/",
-      "esperado": "Enero de 2027 (sin fecha confirmada)",
+      "esperado": "Difusión del INEGI programada para el 7/01/2027; vigencia desde el 1/02/2027",
       "prioridad": "alta",
       "relacionado": [
         "LAB-2026-002",
-        "RET-2020-001"
+        "RET-2020-001",
+        "NOM-2026-002"
       ],
       "estado_publicacion": "no_localizada",
       "estado_analisis": "sin_analizar",
@@ -89,14 +90,14 @@
       "materia": "NOM",
       "titulo": "Tarifas de retención ISR nómina 2027 (art. 96 LISR) y subsidio para el empleo",
       "descripcion": "Verificar si hay actualización de tarifas en RMF/anexos y decreto de subsidio para 2027.",
-      "motivo": "Las tarifas de retención 2027 están en el Anexo 8 de la RMF 2027 (apartado B). Falta localizar el subsidio para el empleo aplicable en 2027, por lo que el simulador de ISR de nómina sigue deshabilitado.",
-      "fuente_a_consultar": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo8_RMF2027_DOF-29122026.pdf",
-      "esperado": "Tarifas publicadas el 29/12/2026; subsidio para el empleo 2027 sin localizar",
+      "motivo": "Decreto del subsidio (DOF 28/12/2026, 5809124) y tarifas del Anexo 8 de la RMF 2027 cotejados el 31/12/2026. Incorporados en NOM-2026-002 y en el simulador de ISR de nómina.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5809124",
+      "esperado": "Publicados el 28 y el 29/12/2026",
       "prioridad": "alta",
       "relacionado": [],
       "estado_publicacion": "localizada",
-      "estado_analisis": "parcial",
-      "incorporado_en": null
+      "estado_analisis": "incorporado",
+      "incorporado_en": "NOM-2026-002"
     },
     {
       "id": "PEN-NOM-004",

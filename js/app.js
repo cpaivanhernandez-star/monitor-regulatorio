@@ -114,11 +114,11 @@ function vistaComparativo(cont) {
     h('div', { class: 'scroll' }, h('table', { class: 'stack' },
       h('thead', {}, h('tr', {}, ['Parámetro', '2026', '2027', 'Estado', 'Fuente'].map((t) => h('th', { scope: 'col' }, t)))),
       h('tbody', {},
-        [['Jornada máxima semanal (h)', 'P-JORNADA-MAX-2026', 'P-JORNADA-MAX-2027'], ['Límite semanal de horas extra (h)', 'P-HEXTRA-LIM-2026', 'P-HEXTRA-LIM-2027'], ['Salario mínimo general (MXN/día)', 'P-SM-2026-GENERAL', 'P-SM-2027-GENERAL'], ['Recargos por prórroga (% mensual)', 'P-LIF-RECARGO-PRORROGA-2027', 'P-LIF-RECARGO-PRORROGA-2027']].map(([n, a, b]) => {
-          const pa = P.get(a), pb = P.get(b);
-          return h('tr', {}, h('td', {}, n), h('td', { class: 'num' }, pa.valor ?? 'Pendiente'), h('td', { class: 'num' }, pb.valor ?? 'Pendiente'), h('td', {}, `${pa.estado} / ${pb.estado}`), h('td', {}, ctx.D.fuentesMap.get(pb.fuente || pa.fuente)?.titulo || '—'));
+        [['Jornada máxima semanal (h)', 'P-JORNADA-MAX-2026', 'P-JORNADA-MAX-2027'], ['Límite semanal de horas extra (h)', 'P-HEXTRA-LIM-2026', 'P-HEXTRA-LIM-2027'], ['Salario mínimo general (MXN/día)', 'P-SM-2026-GENERAL', 'P-SM-2027-GENERAL'], ['Salario mínimo frontera norte (MXN/día)', 'P-SM-2026-ZLFN', 'P-SM-2027-ZLFN'], ['UMA diaria (MXN)', 'P-UMA-2026-DIARIA', 'P-UMA-2027'], ['Subsidio para el empleo: límite de ingresos mensuales (MXN)', null, 'P-SUBEMP-LIMITE-2027'], ['Subsidio para el empleo: % de la UMA desde febrero', null, 'P-SUBEMP-PCT-2027'], ['Recargos por prórroga (% mensual)', null, 'P-LIF-RECARGO-PRORROGA-2027'], ['Recargos por mora (% mensual)', null, 'P-RMF-RECARGO-MORA-2027']].map(([n, a, b]) => {
+          const pa = a ? P.get(a) : null, pb = P.get(b);
+          return h('tr', {}, h('td', {}, n), h('td', { class: 'num' }, pa ? pa.valor ?? 'Pendiente' : 'Sin parámetro cargado'), h('td', { class: 'num' }, pb.valor ?? 'Pendiente'), h('td', {}, pa ? `${pa.estado} / ${pb.estado}` : pb.estado), h('td', {}, ctx.D.fuentesMap.get(pb.fuente || pa?.fuente)?.titulo || '—'));
         }),
-        tabla.valor.map((t) => h('tr', {}, h('td', {}, `Cesantía y vejez patronal: ${t.rango} (%)`), h('td', { class: 'num' }, t.por_ejercicio['2026'].toFixed(3)), h('td', { class: 'num' }, t.por_ejercicio['2027'].toFixed(3)), h('td', {}, 'requiere revisión'), h('td', {}, 'Secundaria; tabla oficial en imagen')))))));
+        tabla.valor.map((t) => h('tr', {}, h('td', {}, `Cesantía y vejez patronal: ${t.rango} (%)`), h('td', { class: 'num' }, t.por_ejercicio['2026'].toFixed(3)), h('td', { class: 'num' }, t.por_ejercicio['2027'].toFixed(3)), h('td', {}, tabla.estado), h('td', {}, ctx.D.fuentesMap.get(tabla.fuente)?.titulo || '—')))))));
 }
 
 // ---------- Checklist ----------

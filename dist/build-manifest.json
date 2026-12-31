@@ -1,6 +1,6 @@
 {
-  "version": "0.5.6",
-  "generado": "2026-12-31T21:26:35.215Z",
+  "version": "0.5.7",
+  "generado": "2026-12-31T21:37:11.758Z",
   "node": "v22.23.5",
   "revision": false,
   "herramientas": {
@@ -10,31 +10,31 @@
   "ofuscado": true,
   "salida": {
     "archivo": "monitor-regulatorio-2027.html",
-    "sha256": "592b310ca6b19c46ebaf1774968a8e50f44e605d6d7dfe08cc712332fa48205c",
-    "bytes": 507243
+    "sha256": "fde7af4ec90ed9cfb0c4e94735239be91a1f2f5201b8bb02ff186012ce115b60",
+    "bytes": 530667
   },
   "csp_script_src": [
-    "'sha256-Wzy1M0eaTmHe3oA0d8zmeh2S1iODWuqqTTmVuaF2/no='",
-    "'sha256-n8R03+6Ariyb5xNo9t+TzstjTbRUUOLU/Wfc+wW9URU='"
+    "'sha256-Ws5rOSqODf+xVCnYjlPwKwg+Gs62mQBgZ+98+S+rtgI='",
+    "'sha256-m8dj9mU/xhjPUIlkY7xp+erLKcJXkZ8XetcLnzqtiaw='"
   ],
   "fuentes": {
-    "index.html": "6aa65a5a4155a3386f318cce4456665e121e0c7274b49a6d3fadc3c7a8800b2a",
+    "index.html": "9edf4ecf6df9818386cb444d6aebd64a55d0344110ff5496d80a56cb52014b93",
     "css/styles.css": "d6c667e1670cab5622b221b5673edfa282ad287c4fa4e4e7109a59e0429ce1be",
-    "js/app.js": "a543108d1feb896cc23e7ee5b94f4b055a2805ce33a2abacbfbceebffbdc3006",
-    "js/calc.js": "8354a234495eda4329a41eb57788c1ad39090b0a04580ab170a430b98def90de",
+    "js/app.js": "adc77457a30fef43265db6bf2144291a9d01574d91af3083b282e81699d06b54",
+    "js/calc.js": "e774d4f0727a7dec9657049cd4dfcd8d5a3ea1eb5437995f150c61c8712a7749",
     "js/calendario.js": "40e533170b53d0394c23c751ce1f9f1d224dc68eed1e094be10e41f5de48f89a",
     "js/datos.js": "466937f4e1b7b0946fd9190428381895ffb18fe9c0fb18f112c38682f2dad3bf",
     "js/filtros.js": "b4451078d40f70a5bdab2136b4e44cf6fa5137fc9a99c843a6bd61c4828883c2",
     "js/proteccion.js": "515013e0a90f31b4aec00ef64ed280ea5f88fbce0643b301599dfbe662941508",
     "js/riesgos.js": "ed2f865fcbac1797b32a69a7eae4579d9b893fafd158a19f58eaaf722f3e0b23",
-    "js/simuladores.js": "4594500545a50e1839f0c8394a7c1e172d8c78b18384547d2e4343930ba013d1",
+    "js/simuladores.js": "8896e38ffb72adcb3973f8aa4c936cbfaf354d2471209e16941342849b0bc20d",
     "js/util.js": "3b4699bd1cf99c36b6373bd31be515195755354eb967d6d7b078575f368564f8",
     "js/vistas.js": "726746ab8a43bb5889b116e8c35b3412f99a70f4765b2c4b01fc15683e189106",
-    "data/reformas.json": "24d39686ff7e36b2e27d5ae54757815241166072720a8b59674e61b27de2d5e0",
-    "data/pendientes.json": "6f3f73903039b2d8493540371ac9b29954bb80dab7bcf0cf1fbd1219469c0ce4",
-    "data/fuentes.json": "50a4f62ece8bca5c7113eb6a0c8265e0501728164b03a4f5f48a8fe5296f8bbe",
+    "data/reformas.json": "972ba9dc08a52a45d625b98b0955ee8d322adff52053040d40303dea6f774a8c",
+    "data/pendientes.json": "06e150d960285820111b17673c30e80069908853eecc97c4e17218ba10fc3f0b",
+    "data/fuentes.json": "09473bb6f7d39fc6f71edf18770795b867a27e36a95acd02400b07f9ff9cb6db",
     "data/perfiles.json": "9fcefffae342c18f904b091d7e576b21fef81d22ab2f5f4d3887f2ce52c23b35",
-    "data/parametros.json": "c7308a955fbb59a7c7c9d5363eac9dda72e50da8e7cb62eb8572341427777f04",
-    "data/historial.json": "56c5800700b55b0c71b8eea7a51b0552d548860820d65fd40c43dc11708235d7"
+    "data/parametros.json": "8bc20bc7ba7bd0768d52b4041306085311678668928edd1bc339641f56a39194",
+    "data/historial.json": "ba2409fd72a903ab6676a988409241164734b2e4f6d8eb19e67f1c4bbd595922"
   }
 }

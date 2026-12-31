@@ -2674,7 +2674,7 @@
     },
     {
       "id": "NOM-2025-001",
-      "titulo": "Salarios mínimos 2026 (base de comparación para 2027)",
+      "titulo": "Salarios mínimos 2026 y 2027",
       "materias": [
         "NOM",
         "LAB"
@@ -2763,6 +2763,165 @@
           "afirmacion": "Equivalentes mensuales 2027: $10,588.65 (ZSMG) y $14,080.18 (ZLFN)",
           "localizador": "Resolutivo Cuarto",
           "fuente": "F-DOF-5808309"
+        }
+      ]
+    },
+    {
+      "id": "NOM-2026-002",
+      "titulo": "ISR de nómina 2027: tarifas de retención (Anexo 8 RMF) y subsidio para el empleo",
+      "materias": [
+        "NOM",
+        "FIS"
+      ],
+      "autoridades": [
+        "SHCP",
+        "SAT"
+      ],
+      "ordenamiento": "Decreto que otorga el subsidio para el empleo; Anexo 8 de la RMF 2027",
+      "articulos": [
+        "Artículo Segundo del decreto",
+        "LISR 96",
+        "Regla 3.12.2 RMF 2027"
+      ],
+      "transitorios": [
+        "Primero (vigencia)",
+        "Segundo (enero de 2027)"
+      ],
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "NOM-2026-002-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-01-01",
+          "descripcion": "Entra en vigor el decreto; en enero el subsidio es 17.82% de la UMA mensual 2026",
+          "fundamento": "Transitorios Primero y Segundo",
+          "sujetos": "Personas que hagan pagos por salarios",
+          "condicion": null,
+          "fuente": "F-SIDOF-5809124",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorios Primero y Segundo",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "NOM-2026-002-P2",
+          "tipo": "inicio_aplicacion",
+          "fecha": "2027-02-01",
+          "descripcion": "Cambia el factor del subsidio a 17.13% de la UMA mensual 2027",
+          "fundamento": "Artículo Segundo, párrafo primero; transitorio Segundo",
+          "sujetos": "Personas que hagan pagos por salarios",
+          "condicion": "Requiere la UMA 2027 que publique el INEGI",
+          "fuente": "F-SIDOF-5809124",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Artículo Segundo, párrafo primero; transitorio Segundo",
+          "perfiles": [],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": true
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "parametro",
+      "antes": "Subsidio de 15.02% de la UMA mensual con límite de ingresos mensuales de $11,492.66.",
+      "despues": "Subsidio de 17.13% de la UMA mensual (17.82% en enero de 2027, sobre la UMA 2026: $635.50) con límite de ingresos mensuales de $12,699.39. En periodos menores a un mes: monto mensual ÷ 30.4 × días del periodo, sin exceder el máximo mensual. Las tarifas de retención 2027 están en el Anexo 8 de la RMF 2027, apartado B.",
+      "resumen": "El decreto del DOF 28/12/2026 (vespertina) sube el subsidio para el empleo y su límite de ingresos desde el 1/01/2027. Hay que ajustar la nómina dos veces: en enero (17.82% sobre la UMA 2026) y en febrero (17.13% sobre la UMA 2027).",
+      "sujetos": [
+        "Personas que hagan pagos por salarios y sus trabajadores con ingresos mensuales de hasta $12,699.39"
+      ],
+      "excepciones": [
+        "El límite de ingresos no considera primas de antigüedad, retiro e indemnizaciones u otros pagos por separación."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "empleador",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Art. 96 LISR; Artículo Segundo del decreto",
+          "explicacion": "Quien paga salarios calcula la retención y aplica el subsidio.",
+          "supuestos": [
+            "tiene_empleados"
+          ]
+        }
+      ],
+      "impactos": [
+        "Cálculo de retenciones y timbrado de nómina desde la primera nómina de enero"
+      ],
+      "acciones": [
+        "Cargar en el sistema de nómina las tarifas 2027 y el límite de $12,699.39",
+        "Configurar 17.82% sobre la UMA 2026 para enero",
+        "Cambiar a 17.13% sobre la UMA 2027 desde febrero"
+      ],
+      "responsables_sugeridos": [
+        "Nómina",
+        "Fiscal"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5809124",
+        "F-SAT-RMF2027-A8",
+        "F-INEGI-UMA-2026",
+        "F-SIDOF-5809324"
+      ],
+      "fecha_ultima_verificacion": "2026-12-31",
+      "observaciones": "Las tarifas se extrajeron del PDF del Anexo 8 en el Portal del SAT.",
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2026-12-31",
+          "tipo": "alta",
+          "descripcion": "Alta con el decreto cotejado en SIDOF (5809124) y las tarifas del Anexo 8 de la RMF 2027."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Subsidio de 17.13% de la UMA mensual; límite de ingresos mensuales de $12,699.39",
+          "localizador": "Artículo Segundo, párrafo primero",
+          "fuente": "F-SIDOF-5809124"
+        },
+        {
+          "afirmacion": "Periodos menores a un mes: monto mensual entre 30.4 por los días del periodo, con tope mensual",
+          "localizador": "Artículo Segundo, párrafos tercero y cuarto",
+          "fuente": "F-SIDOF-5809124"
+        },
+        {
+          "afirmacion": "Enero de 2027: 17.82% en sustitución de 17.13%",
+          "localizador": "Transitorio Segundo",
+          "fuente": "F-SIDOF-5809124"
+        },
+        {
+          "afirmacion": "Vigencia desde el 1/01/2027",
+          "localizador": "Transitorio Primero",
+          "fuente": "F-SIDOF-5809124"
+        },
+        {
+          "afirmacion": "Antes: 15.02% y $11,492.66",
+          "localizador": "Considerandos",
+          "fuente": "F-SIDOF-5809124"
+        },
+        {
+          "afirmacion": "Tarifas de retención 2027 para 7, 10 y 15 días y mensual",
+          "localizador": "Anexo 8, apartado B, numerales II a V",
+          "fuente": "F-SAT-RMF2027-A8"
+        },
+        {
+          "afirmacion": "Las retenciones por periodos usan las tarifas del Anexo 8",
+          "localizador": "RMF 2027, regla 3.12.2",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "UMA mensual 2026: $3,566.22",
+          "localizador": "Cuadro 1",
+          "fuente": "F-INEGI-UMA-2026"
         }
       ]
     },

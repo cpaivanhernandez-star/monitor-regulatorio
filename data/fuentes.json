@@ -441,6 +441,28 @@
       "fecha_consulta": "2026-12-31",
       "localizador": "Apartados B (retenciones) y C (ejercicios 2026 y 2027)",
       "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809124",
+      "emisor": "Presidencia de la República / SHCP / DOF",
+      "titulo": "Decreto por el que se modifica el diverso que otorga el subsidio para el empleo",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809124",
+      "url_alterna": "https://sidof.segob.gob.mx/notas/5809124",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Artículo Único (Artículo Segundo, párrafos primero, tercero, cuarto y quinto); transitorios Primero y Segundo",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-INEGI-UMA-2026",
+      "emisor": "INEGI",
+      "titulo": "Unidad de Medida y Actualización (UMA) 2026, comunicado de prensa 1/26",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf",
+      "url_alterna": "https://www.inegi.org.mx/temas/uma/",
+      "fecha_publicacion": "2026-01-08",
+      "fecha_consulta": "2026-12-31",
+      "localizador": "Cuadro 1",
+      "alcance_probatorio": "oficial_emisor"
     }
   ]
 }

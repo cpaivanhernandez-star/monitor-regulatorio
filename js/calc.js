@@ -191,7 +191,11 @@ export function parametrosSimulador(pm) {
     },
     causales78E: get('P-LISR-78E-CAUSALES', 'tabla').valor,
     jornada: Object.fromEntries([2026, 2027, 2028, 2029, 2030].map((y) => [y, get(`P-JORNADA-MAX-${y}`).valor])),
-    ceav: { ...ceav, oficial: ceav.estado === 'verificado' }
+    ceav: { ...ceav, oficial: ceav.estado === 'verificado' },
+    isr: {
+      tarifas: get('P-ISR-NOMINA-2027', 'tabla').valor, limite: get('P-SUBEMP-LIMITE-2027').valor, pctEnero: get('P-SUBEMP-PCT-ENE-2027').valor,
+      pct: get('P-SUBEMP-PCT-2027').valor, uma2026: get('P-UMA-2026-MENSUAL').valor
+    }
   };
 }
 
@@ -385,6 +389,31 @@ export function simISN({ base, tasa }) {
   exigir(errores, 'Tasa', T, { max: 100 });
   if (errores.length) return { ok: false, errores };
   return { ok: true, impuesto: B * T / 100 };
+}
+
+const centavos = (x) => Math.round((x + Number.EPSILON) * 100) / 100;
+/**
+ * Retención de ISR por salarios 2027 (art. 96 LISR; Anexo 8 RMF 2027) y subsidio para el empleo (decreto DOF 28/12/2026).
+ * Enero usa 17.82% de la UMA 2026; desde febrero, 17.13% de la UMA 2027 que capture el usuario mientras no se publique.
+ */
+export function simISRNomina({ mes, periodo, base, ingresoMes, uma }, f) {
+  const B = num(base), mensual = periodo === 'mensual', enero = mes === 'enero';
+  const M = mensual ? B : num(ingresoMes), U = enero ? f.uma2026 : num(uma);
+  const errores = [];
+  if (!['enero', 'feb-dic'].includes(mes)) errores.push('Mes: elige enero o febrero a diciembre.');
+  const tramos = f.tarifas.filter((t) => t.periodo === periodo);
+  if (!tramos.length) errores.push('Periodo de pago: sin tarifa cargada.');
+  exigir(errores, 'Ingreso gravable del periodo', B, { max: 1e9 });
+  if (!mensual) exigir(errores, 'Ingreso gravable total del mes', M, { max: 1e9 });
+  if (!enero) exigir(errores, 'UMA mensual 2027 (supuesto)', U, { minExclusivo: true, max: 1e6 });
+  if (!errores.length && M < B) errores.push('Ingreso gravable total del mes: no puede ser menor que el del periodo.');
+  if (errores.length) return { ok: false, errores };
+  const bc = centavos(B);
+  const tramo = [...tramos].reverse().find((t) => bc >= t.limite_inferior) || null;
+  const isr = tramo ? centavos(tramo.cuota_fija + (bc - tramo.limite_inferior) * tramo.porcentaje / 100) : 0;
+  const pct = enero ? f.pctEnero : f.pct, maximo = U * pct / 100, conDerecho = bc > 0 && centavos(M) <= f.limite;
+  const subsidio = conDerecho ? centavos(mensual ? maximo : Math.min(maximo, maximo / 30.4 * Number(periodo))) : 0;
+  return resultadoFinito({ ok: true, isr, subsidio, aplicado: Math.min(isr, subsidio), retencion: centavos(Math.max(0, isr - subsidio)), pct, uma: U, conDerecho, tramo, umaSupuesta: !enero });
 }
 
 // ---------- Checklist (TEC-015) ----------

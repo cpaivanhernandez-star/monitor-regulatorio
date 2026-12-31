@@ -145,7 +145,7 @@
   "ficha_abre": true,
   "ficha_tiene_pendientes_o_localizador": 13,
   "busqueda": [
-   11,
+   12,
    1
   ],
   "ficha_cierra_esc": true,
@@ -168,7 +168,7 @@
   "indice": {
    "top_con_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
    "top_sin_empleados": "FIS-2027-001 — LISR: mecanismo de control de deducciones autorizadas y pérdidas fiscales (Capítulo X, arts. 78-A a 78-F)\t\n✓\nVerificada\t5\t5\t25 · Crítico\nSin dete",
-   "resumen": "Bajo: 5 · Medio: 3 · Alto: 4 · Crítico: 2 · No determinado: 15",
+   "resumen": "Bajo: 6 · Medio: 3 · Alto: 4 · Crítico: 2 · No determinado: 15",
    "provisional": 2
   },
   "formato_captura": {
@@ -201,20 +201,20 @@
   "ceav_2027": "Cuota patronal diaria estimada 2027\n$77.43\n8.603% del SBC · rango 4.01 UMA en adelante · 7.5000 veces la UMA",
   "ceav_2026": "Cuota patronal diaria estimada 2026\n$67.62\n7.513% del SBC · rango 4.01 UMA en adelante · 7.5000 veces la UMA",
   "coef": "Coeficiente ajustado — no concluyente\n0.0916\nFactor 2.6162 · sin redondeo: 0.09156700000000001",
-  "isr_deshabilitado": 1,
+  "isr_deshabilitado": 0,
   "storage_sin_recordar": [],
   "ics": {
-   "eventos": 71,
+   "eventos": 73,
    "inicio": true,
    "max_octetos": 75,
    "uids_unicos": true
   },
   "csv": {
-   "filas": 92,
+   "filas": 94,
    "encabezado": "fecha,registro,tipo,descripcion,fundamento,localizador,naturaleza,sujetos,perfiles,condicion,verificado,derivado,fuente",
    "formula_sin_neutralizar": false
   },
-  "checklist_renglones_plazo": 53,
+  "checklist_renglones_plazo": 54,
   "checklist_sin_recordar_tras_recarga": "pendiente",
   "checklist_con_recordar_tras_recarga": "hecho",
   "storage_con_recordar": [
