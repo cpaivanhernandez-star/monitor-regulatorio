@@ -815,6 +815,182 @@
       "fecha_consulta": "2027-01-01",
       "localizador": "Art. 2, Anexo 3 y transitorios",
       "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SAT-RMF2027-A3",
+      "emisor": "SAT / DOF",
+      "titulo": "Anexo 3 de la RMF 2027: criterios sobre prácticas fiscales indebidas",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo3_RMF2027_DOF-29122026.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-29",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Criterio 45/ISR/PI",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SAT-RMF2027-A7",
+      "emisor": "SAT / DOF",
+      "titulo": "Anexo 7 de la RMF 2027: criterios normativos",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo7_RMF2027_DOF-29122026.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-29",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Apartado A, criterios de ISR",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5537450",
+      "emisor": "CNBV / DOF",
+      "titulo": "Disposiciones de carácter general aplicables a las instituciones de tecnología financiera",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5537450",
+      "url_alterna": null,
+      "fecha_publicacion": "2018-09-10",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 6 a 11",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5555030",
+      "emisor": "CNBV / DOF",
+      "titulo": "Resolución que adiciona los reportes regulatorios de las instituciones de tecnología financiera",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5555030",
+      "url_alterna": null,
+      "fecha_publicacion": "2019-03-25",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 100 a 103",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5737794",
+      "emisor": "CNBV / DOF",
+      "titulo": "Resolución que adiciona el reporte R24 G-2470 y sustituye el Anexo 19",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5737794",
+      "url_alterna": null,
+      "fecha_publicacion": "2024-09-02",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 100, 101 fr. I y 103; transitorio Segundo; Anexo 19",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-CD-LGOAAC",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Ley General de Organizaciones y Actividades Auxiliares del Crédito (texto vigente; última reforma DOF 14-11-2025)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGOAAC.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "1985-01-14",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 81-A Bis, 81-B, 81-D, 86 Bis, 95 Bis y 101",
+      "alcance_probatorio": "oficial_compilacion"
+    },
+    {
+      "id": "F-SIDOF-5374024",
+      "emisor": "CNBV / DOF",
+      "titulo": "Disposiciones relativas al Registro de Centros Cambiarios y Transmisores de Dinero",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5374024",
+      "url_alterna": null,
+      "fecha_publicacion": "2014-12-03",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Art. 7",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5339488",
+      "emisor": "CNBV / DOF",
+      "titulo": "Disposiciones para la obtención del dictamen técnico",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5339488",
+      "url_alterna": null,
+      "fecha_publicacion": "2014-04-04",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Considerandos y art. 8",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5799960",
+      "emisor": "CNBV / DOF",
+      "titulo": "Acuerdo general de simplificación de trámites ante la CNBV",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5799960",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-09-30",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. Tercero a Quinto; transitorios",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5552303",
+      "emisor": "Banco de México / DOF",
+      "titulo": "Circular 4/2019: operaciones con activos virtuales",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5552303",
+      "url_alterna": null,
+      "fecha_publicacion": "2019-03-08",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Disposiciones 2.a a 9.a y 17.a",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5601553",
+      "emisor": "Banco de México / DOF",
+      "titulo": "Circular 37/2020: modificación a la Circular 4/2019",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5601553",
+      "url_alterna": null,
+      "fecha_publicacion": "2020-09-30",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Disposición 11.a",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-PROFECO-RPCA-2026",
+      "emisor": "PROFECO",
+      "titulo": "Modificación a los Lineamientos del Registro Público de Contratos de Adhesión (texto íntegro)",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1120186/VERSIO_N_CORRIDA_ACDO_MOD_CONTRATOS_ADHESIO_N_vf8122026.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-23",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 2, 4, 10, 11, 13, 14, 17 y 31",
+      "alcance_probatorio": "oficial_emisor"
+    },
+    {
+      "id": "F-SIDOF-5808836",
+      "emisor": "PROFECO / DOF",
+      "titulo": "Acuerdo que modifica los Lineamientos del Registro Público de Contratos de Adhesión",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808836",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-23",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Único y transitorios",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5808838",
+      "emisor": "PROFECO / DOF",
+      "titulo": "Actualización de montos y multas de la Ley Federal de Protección al Consumidor para 2027",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808838",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-23",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Puntos Sexto y Séptimo; transitorio Único",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-CD-LFPC",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Ley Federal de Protección al Consumidor (compilación consultada: última reforma DOF 23-12-2025)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "1992-12-24",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 5, 85 a 87 Ter",
+      "alcance_probatorio": "oficial_compilacion"
+    },
+    {
+      "id": "F-CD-LFPIORPI",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (texto vigente; última reforma DOF 16-07-2025)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2012-10-17",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 3 fr. VI, 13 a 15, 33 Bis, 33 Ter y 53 a 55",
+      "alcance_probatorio": "oficial_compilacion"
     }
   ]
 }

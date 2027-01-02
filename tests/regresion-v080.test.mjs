@@ -24,5 +24,5 @@ test('v0.8.0: inversión extranjera — el monto del art. 9o. no se confunde con
 });
 test('v0.8.0: cada alta tiene evidencia oficial y la cola no cierra lo que falta', () => {
   for (const id of ['SEG-2026-001', 'VIV-2025-001', 'DAT-2025-001', 'ECO-2026-001', 'FIN-2026-001', 'FIN-2018-001', 'INT-2027-001', 'FIS-2027-017', 'FIS-2026-001']) assert.ok(R(id).evidencia.length >= 4, id);
-  for (const id of ['PEN-FIN-001', 'PEN-NOM-004', 'PEN-USF-001']) assert.equal(P.find((x) => x.id === id).estado_analisis, 'parcial');
+  for (const id of ['PEN-NOM-004']) assert.equal(P.find((x) => x.id === id).estado_analisis, 'parcial'); // v0.9.0: cerrado con texto oficial; ver regresion-v090.
 });

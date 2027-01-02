@@ -34,5 +34,5 @@ test('v0.5.6: RESICO trimestral y opción de IVA al 7% con su regla', () => {
   for (const id of ['FIS-2027-006', 'FIS-2027-007']) assert.ok(R(id).evidencia.some((e) => /3\.13\.38/.test(e.localizador)), id);
 });
 test('v0.5.6: la RMF queda como análisis parcial', () => {
-  assert.equal(pen['PEN-FIS-001'].estado_analisis, 'parcial'); // v0.5.7: PEN-NOM-003 pasa a incorporado; ver regresion-v057.
+  assert.equal(pen['PEN-FIS-001'].estado_analisis, 'incorporado'); // v0.9.0: cerrado con texto oficial; ver regresion-v090. // v0.5.7: PEN-NOM-003 pasa a incorporado; ver regresion-v057.
 });

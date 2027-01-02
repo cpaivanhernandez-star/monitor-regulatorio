@@ -8,17 +8,17 @@
       "materia": "FIS",
       "titulo": "Resolución Miscelánea Fiscal 2027 y anexos",
       "descripcion": "Incluye reglas del art. 78-F LISR (Capítulo X), actualización de cuotas LFD y facilidades.",
-      "motivo": "La RMF 2027 se comparó regla por regla con la de 2026 y lo aplicable a los perfiles del monitor está en FIS-2027-001 a 015. Leídos los anexos 1 (formas oficiales, sin obligaciones nuevas), 5 y 8 y la ficha 9/LIF del Anexo 2; faltan los demás anexos y fichas. Fuera de alcance: hidrocarburos, donatarias, sector primario, seguros, tabacos y estímulos sectoriales.",
+      "motivo": "RMF 2027 y sus diez anexos revisados en el alcance de los perfiles (FIS-2027-001 a 018). Fuera de alcance: hidrocarburos, donatarias, sector primario, seguros, tabacos y estímulos sectoriales.",
       "fuente_a_consultar": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/rmf/RMF_2027-DOF-29122026.pdf",
-      "esperado": "Reglas comparadas en el alcance autorizado; faltan anexos",
+      "esperado": "Incorporado el 1/01/2027",
       "prioridad": "alta",
       "relacionado": [
         "FIS-2027-001",
         "FIS-2027-005"
       ],
       "estado_publicacion": "localizada",
-      "estado_analisis": "parcial",
-      "incorporado_en": null
+      "estado_analisis": "incorporado",
+      "incorporado_en": "FIS-2027-012"
     },
     {
       "id": "PEN-FIS-002",
@@ -102,11 +102,11 @@
     {
       "id": "PEN-NOM-004",
       "materia": "VIV",
-      "titulo": "UMI 2027 y parámetros INFONAVIT",
-      "descripcion": "Valor de la UMI y efectos de la reforma a la Ley del INFONAVIT en descuentos y aportaciones.",
-      "motivo": "Obligaciones patronales de la Ley del INFONAVIT incorporadas en VIV-2025-001. No se localizó el valor de la UMI 2027.",
+      "titulo": "UMI 2027",
+      "descripcion": "Valor de la Unidad Mixta INFONAVIT para créditos en veces salario mínimo.",
+      "motivo": "Las obligaciones patronales ya están en VIV-2025-001. Solo falta el valor 2027, que el INFONAVIT aún no publica.",
       "fuente_a_consultar": "https://portalmx.infonavit.org.mx/",
-      "esperado": "Falta el valor de la UMI 2027",
+      "esperado": "En espera de publicación del INFONAVIT",
       "prioridad": "media",
       "relacionado": [
         "VIV-2025-001"
@@ -169,9 +169,9 @@
       "materia": "PAG",
       "titulo": "Disposiciones Banxico/CNBV sobre QR en terminales y homologación de apps",
       "descripcion": "Facultades del art. 19 de la Ley de Economía Digital.",
-      "motivo": "Barrido del índice del DOF del 1/01/2026 al 1/01/2027: no se localizaron disposiciones de Banxico o CNBV que desarrollen el art. 19.",
+      "motivo": "El art. 19 es una facultad de Banxico y CNBV. No se localizó disposición alguna en el índice del DOF del 1/01/2026 al 1/01/2027. No hay nada más que investigar hasta que se publique.",
       "fuente_a_consultar": "https://www.banxico.org.mx/",
-      "esperado": "Sin fecha",
+      "esperado": "En espera de que la autoridad lo emita; sin fecha",
       "prioridad": "media",
       "relacionado": [
         "PAG-2026-001"
@@ -201,9 +201,9 @@
       "materia": "FIN",
       "titulo": "Disposiciones CNBV para IFPE, transmisores de dinero y remesas con efecto en 2027",
       "descripcion": "Autorizaciones, reportes regulatorios, segregación de fondos.",
-      "motivo": "Incorporados: formatos PLD (PLD-2026-005), Circular 16/2026 de Banxico (FIN-2026-001) y segregación de recursos con el cambio de la CNBV de julio de 2026 (FIN-2018-001). Faltan las disposiciones completas de reportes regulatorios y capital, y el régimen propio de transmisores de dinero.",
+      "motivo": "Cubierto: reportes y capital (FIN-2018-002), segregación (FIN-2018-001), transmisores de dinero (FIN-2011-001), Circular 16/2026 (FIN-2026-001) y formatos PLD (PLD-2026-005).",
       "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5809922",
-      "esperado": "Falta el detalle de reportes regulatorios y capital",
+      "esperado": "Incorporado el 1/01/2027",
       "prioridad": "media",
       "relacionado": [
         "PLD-2026-005",
@@ -211,22 +211,22 @@
         "FIN-2018-001"
       ],
       "estado_publicacion": "localizada",
-      "estado_analisis": "parcial",
-      "incorporado_en": null
+      "estado_analisis": "incorporado",
+      "incorporado_en": "FIN-2018-002"
     },
     {
       "id": "PEN-FIN-002",
       "materia": "FIN",
       "titulo": "Activos virtuales y stablecoins",
       "descripcion": "Estado de la regulación de Banxico para operaciones con activos virtuales.",
-      "motivo": "Barrido del índice del DOF del 1/01/2026 al 1/01/2027: no se localizó una disposición de Banxico sobre activos virtuales. El régimen vigente de la LRITF no se ha analizado.",
-      "fuente_a_consultar": "https://www.banxico.org.mx/",
-      "esperado": "Sin fecha",
+      "motivo": "Régimen vigente de Banxico (circulares 4/2019 y 37/2020) en FIN-2019-001. Sin cambios en el DOF de 2026.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5552303",
+      "esperado": "Incorporado el 1/01/2027",
       "prioridad": "baja",
       "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
-      "incorporado_en": null
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "FIN-2019-001"
     },
     {
       "id": "PEN-PLD-001",
@@ -249,14 +249,14 @@
       "materia": "USF",
       "titulo": "Disposiciones CONDUSEF/PROFECO con efecto 2027",
       "descripcion": "Transparencia, contratos de adhesión, comercio electrónico.",
-      "motivo": "Barrido del índice del DOF del 1/01/2026 al 1/01/2027: (1) PROFECO modificó el registro de contratos de adhesión (DOF 23/12/2026, 5808836) y unificó su formato, pero el DOF remite a una liga cuyo texto no se ha leído; (2) la reforma a la Ley Federal de Protección al Consumidor y a las leyes de seguros (DOF 23/12/2026, 5808800) se dirige a seguros de gastos médicos, fuera de los perfiles del monitor.",
+      "motivo": "Lineamientos de PROFECO y multas 2027 en USF-2026-001. La reforma de seguros de gastos médicos (5808800) queda fuera de los perfiles.",
       "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5808836",
-      "esperado": "Falta el texto de los lineamientos de PROFECO",
+      "esperado": "Incorporado el 1/01/2027",
       "prioridad": "baja",
       "relacionado": [],
       "estado_publicacion": "localizada",
-      "estado_analisis": "parcial",
-      "incorporado_en": null
+      "estado_analisis": "incorporado",
+      "incorporado_en": "USF-2026-001"
     },
     {
       "id": "PEN-DAT-001",
@@ -315,20 +315,6 @@
       "estado_publicacion": "localizada",
       "estado_analisis": "incorporado",
       "incorporado_en": "ADU-2026-001"
-    },
-    {
-      "id": "PEN-JUR-001",
-      "materia": "JUR",
-      "titulo": "Jurisprudencias SCJN/TFJA relevantes 2026",
-      "descripcion": "Criterios con efecto en obligaciones 2027.",
-      "motivo": "No investigado.",
-      "fuente_a_consultar": "https://sjf2.scjn.gob.mx/",
-      "esperado": "Sin fecha",
-      "prioridad": "baja",
-      "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
-      "incorporado_en": null
     },
     {
       "id": "PEN-INT-001",

@@ -340,6 +340,12 @@
       "nombre": "Tiene excepciones vigentes a requerimientos de información del Banco de México",
       "default": null,
       "tipo": "condicion"
+    },
+    {
+      "id": "contrato_registro_obligatorio",
+      "nombre": "Usa contratos de adhesión que una norma oficial mexicana obliga a registrar ante PROFECO",
+      "default": null,
+      "tipo": "condicion"
     }
   ],
   "filtros_adicionales": {

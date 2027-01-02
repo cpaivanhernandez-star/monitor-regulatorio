@@ -1,5 +1,5 @@
-# Ejecutado: 2027-01-01 19:26 CST · escaneo de TODO el proyecto (incluida esta evidencia) con la lista de términos del titular pasada por variable de entorno (no se guarda en el repositorio)
-Registros: 49 (verificados 49, en revisión 0); cola activa: 10 (+14 incorporados); fuentes: 74; parámetros: 42
+# Ejecutado: 2027-01-01 19:47 CST · escaneo de TODO el proyecto (incluida esta evidencia) con la lista de términos del titular pasada por variable de entorno (no se guarda en el repositorio)
+Registros: 54 (verificados 54, en revisión 0); cola activa: 5 (+18 incorporados); fuentes: 90; parámetros: 42
 Términos privados cargados: 69
 Validación OK
 exit 0

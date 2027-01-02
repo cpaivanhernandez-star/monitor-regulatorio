@@ -31,5 +31,5 @@ test('v0.7.0: ANAM — 30%, PRAC previo al embargo y Anexo I sin transcribir', (
 test('v0.7.0: Nuevo León sigue sin tasa y la cola de CNBV no se da por cerrada', () => {
   const e = P.find((x) => x.id === 'PEN-EST-001'); assert.notEqual(e.estado_analisis, 'incorporado'); assert.match(e.motivo, /No se carga tasa/);
   assert.equal(J('parametros').parametros.find((x) => x.id === 'P-ISN-NL-2027').valor, null);
-  assert.equal(P.find((x) => x.id === 'PEN-FIN-001').estado_analisis, 'parcial');
+  assert.equal(P.find((x) => x.id === 'PEN-FIN-001').estado_analisis, 'incorporado'); // v0.9.0: cerrado con texto oficial; ver regresion-v090.
 });

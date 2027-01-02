@@ -2756,10 +2756,12 @@
       "fuentes": [
         "F-SIDOF-5809324",
         "F-SAT-RMF2026-COMP",
-        "F-SAT-RMF2027-A1"
+        "F-SAT-RMF2027-A1",
+        "F-SAT-RMF2027-A3",
+        "F-SAT-RMF2027-A7"
       ],
       "fecha_ultima_verificacion": "2027-01-01",
-      "observaciones": "Comparación automatizada del texto de 1,088 reglas (RMF 2026 compilada a su tercera modificación, más la cuarta y la quinta) y lectura directa de las reglas citadas. No sustituye la lectura de la RMF completa.",
+      "observaciones": "Comparación automatizada del texto de 1,088 reglas (RMF 2026 compilada a su tercera modificación, más la cuarta y la quinta) y lectura directa de las reglas citadas. No sustituye la lectura de la RMF completa. Anexos: la RMF 2027 tiene diez. Los anexos 3 y 7 y el catálogo de fichas del Anexo 2 se compararon por nombre con los de 2026; los anexos 4, 6, 15 y 25 (bancos autorizados, catálogo de actividades, ISAN e hidrocarburos) no crean obligaciones para los perfiles del monitor.",
       "impacto": 3,
       "conflictos": [],
       "opinion": null,
@@ -2773,15 +2775,15 @@
           "fecha": "2027-01-01",
           "tipo": "verificacion",
           "descripcion": "Revisado el Anexo 1 (formas oficiales)."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Revisión de los anexos de la RMF 2027 que faltaban."
         }
       ],
       "vigencia_verificada": true,
-      "elementos_pendientes": [
-        {
-          "descripcion": "Anexos de la RMF 2027 distintos del 1, 5 y 8, y fichas del Anexo 2 distintas de la 9/LIF, sin analizar.",
-          "alcance": "accesorio"
-        }
-      ],
+      "elementos_pendientes": [],
       "evidencia": [
         {
           "afirmacion": "Catálogo y balanza de cierre; 20 de abril personas morales, 31 de mayo quienes dictaminan, 22 de mayo personas físicas",
@@ -2842,6 +2844,16 @@
           "afirmacion": "Formas oficiales aprobadas para 2027; no crea obligaciones nuevas",
           "localizador": "Apartados A y B",
           "fuente": "F-SAT-RMF2027-A1"
+        },
+        {
+          "afirmacion": "Un criterio nuevo aplicable: 45/ISR/PI (ver FIS-2027-018)",
+          "localizador": "Índice del Anexo 3",
+          "fuente": "F-SAT-RMF2027-A3"
+        },
+        {
+          "afirmacion": "Criterios de 2026 renumerados; sale el de devolución del subsidio para el empleo",
+          "localizador": "Índice del Anexo 7",
+          "fuente": "F-SAT-RMF2027-A7"
         }
       ]
     },
@@ -3970,6 +3982,121 @@
       ]
     },
     {
+      "id": "FIS-2027-018",
+      "titulo": "Nómina: el SAT considera práctica indebida acreditar subsidio para el empleo \"entregado\" al trabajador (45/ISR/PI)",
+      "materias": [
+        "FIS",
+        "NOM"
+      ],
+      "autoridades": [
+        "SAT"
+      ],
+      "ordenamiento": "Anexo 3 de la RMF 2027",
+      "articulos": [
+        "45/ISR/PI"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "FIS-2027-018-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-01-01",
+          "descripcion": "Vigencia del Anexo 3 de la RMF 2027",
+          "fundamento": "RMF 2027, transitorio Primero",
+          "sujetos": "Empleadores",
+          "condicion": null,
+          "fuente": "F-SIDOF-5809324",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "RMF 2027, transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "El Anexo 7 de 2026 incluía el criterio \"Subsidio para el empleo. Es factible recuperar vía devolución el remanente no acreditado\"; ya no aparece en el de 2027.",
+      "despues": "Práctica indebida: emitir CFDI de nómina que manifieste subsidio entregado al trabajador, acreditar ese importe contra ISR propio o retenido, y asesorar o participar en ello. El criterio alcanza a CFDI ya emitidos (\"emitan o hayan emitido\").",
+      "resumen": "Criterio nuevo. Desde el decreto de mayo de 2024 el subsidio solo reduce el ISR del trabajador; nunca se entrega en efectivo. Por eso el patrón no tiene nada que acreditar contra su ISR ni contra el retenido a terceros.",
+      "sujetos": [
+        "Patrones",
+        "Asesores"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "empleador",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Criterio 45/ISR/PI",
+          "explicacion": "Revisar timbrado y acreditamientos desde mayo de 2024.",
+          "supuestos": [
+            "tiene_empleados"
+          ]
+        }
+      ],
+      "impactos": [
+        "CFDI de nómina",
+        "Papeles de trabajo de retenciones"
+      ],
+      "acciones": [
+        "Buscar en los CFDI de nómina importes de subsidio entregado al trabajador",
+        "Revisar si se acreditaron contra ISR propio o retenido y corregir",
+        "Configurar la nómina para que el subsidio no exceda el ISR del trabajador"
+      ],
+      "responsables_sugeridos": [
+        "Nómina",
+        "Fiscal"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SAT-RMF2027-A3",
+        "F-SAT-RMF2027-A7",
+        "F-SIDOF-5809324"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Los criterios de prácticas indebidas expresan la posición del SAT; no son ley. Cálculo del subsidio 2027: NOM-2026-002.",
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta al comparar los anexos 3 y 7 de la RMF 2027 con los de 2026."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Conductas consideradas práctica indebida",
+          "localizador": "Criterio 45/ISR/PI, fr. I a III",
+          "fuente": "F-SAT-RMF2027-A3"
+        },
+        {
+          "afirmacion": "Primer antecedente: RMF para 2027",
+          "localizador": "Criterio 45/ISR/PI, origen",
+          "fuente": "F-SAT-RMF2027-A3"
+        },
+        {
+          "afirmacion": "El criterio de devolución del remanente no aparece en 2027",
+          "localizador": "Apartado A, criterios de ISR",
+          "fuente": "F-SAT-RMF2027-A7"
+        },
+        {
+          "afirmacion": "Vigencia desde el 1/01/2027",
+          "localizador": "Transitorio Primero",
+          "fuente": "F-SIDOF-5809324"
+        }
+      ]
+    },
+    {
       "id": "FIS-2026-001",
       "titulo": "Estímulo por el sorteo El Buen Fin: acreditamiento de premios contra ISR (vigente hasta el 31/12/2027)",
       "materias": [
@@ -4876,8 +5003,8 @@
         "F-INEGI-UMA-2026",
         "F-SIDOF-5809324"
       ],
-      "fecha_ultima_verificacion": "2026-12-31",
-      "observaciones": "Las tarifas se extrajeron del PDF del Anexo 8 en el Portal del SAT.",
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Las tarifas se extrajeron del PDF del Anexo 8 en el Portal del SAT. Si el subsidio excede el ISR del trabajador, la diferencia no se entrega ni se acredita: ver FIS-2027-018.",
       "impacto": 4,
       "conflictos": [],
       "opinion": null,
@@ -4886,6 +5013,11 @@
           "fecha": "2026-12-31",
           "tipo": "alta",
           "descripcion": "Alta con el decreto cotejado en SIDOF (5809124) y las tarifas del Anexo 8 de la RMF 2027."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Relacionada con el criterio 45/ISR/PI (FIS-2027-018)."
         }
       ],
       "vigencia_verificada": true,
@@ -7529,7 +7661,7 @@
           "tipo": "no_aplicable",
           "condicion": null,
           "fundamento": "LRITF",
-          "explicacion": "Se rige por la LGOAAC; esta ficha no cubre ese régimen.",
+          "explicacion": "Se rige por la LGOAAC: ver FIN-2011-001.",
           "supuestos": []
         },
         {
@@ -7570,15 +7702,15 @@
           "fecha": "2027-01-01",
           "tipo": "alta",
           "descripcion": "Alta con lectura de los arts. 45 a 47 LRITF y de la resolución de la CNBV del 6/07/2026."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Reportes y capital incorporados en FIN-2018-002."
         }
       ],
       "vigencia_verificada": true,
-      "elementos_pendientes": [
-        {
-          "descripcion": "Disposiciones de la CNBV y del Banco de México con el detalle de reportes regulatorios y capital: no revisadas completas.",
-          "alcance": "accesorio"
-        }
-      ],
+      "elementos_pendientes": [],
       "evidencia": [
         {
           "afirmacion": "Segregación, depósito el mismo día y límite en cuentas a la vista",
@@ -7609,6 +7741,598 @@
           "afirmacion": "Anexo 21; 60 días hábiles; silencio en sentido negativo",
           "localizador": "Arts. 15 y 15 Bis",
           "fuente": "F-SIDOF-5792667"
+        }
+      ]
+    },
+    {
+      "id": "FIN-2018-002",
+      "titulo": "Fintech: reportes regulatorios a la CNBV y capital mínimo (calendario 2027)",
+      "materias": [
+        "FIN"
+      ],
+      "autoridades": [
+        "CNBV"
+      ],
+      "ordenamiento": "Disposiciones de carácter general aplicables a las instituciones de tecnología financiera",
+      "articulos": [
+        "6 a 10",
+        "100 a 103",
+        "Anexo 19"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2018-09-10",
+      "fecha_vigencia": "2018-09-25",
+      "plazos": [
+        {
+          "id": "FIN-2018-002-P1",
+          "tipo": "presentacion",
+          "fecha": "2027-01-15",
+          "descripcion": "Enviar por SITI el reporte R24 G-2470 de diciembre de 2026",
+          "fundamento": "Art. 101 fr. I inciso a)",
+          "sujetos": "Instituciones de fondos de pago electrónico",
+          "condicion": "Cada mes, en los primeros 10 días hábiles. Fecha derivada para enero de 2027.",
+          "fuente": "F-SIDOF-5737794",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Art. 101 fr. I inciso a)",
+          "perfiles": [
+            "ifpe"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2018-002-P2",
+          "tipo": "presentacion",
+          "fecha": null,
+          "descripcion": "Enviar cada mes, dentro del mes siguiente, las series R01, R08, R10, R13 (B-13211 y B-13221) y R26",
+          "fundamento": "Art. 101 fr. I inciso b)",
+          "sujetos": "Instituciones de fondos de pago electrónico",
+          "condicion": "Recurrente: último día de cada mes por el mes anterior",
+          "fuente": "F-SIDOF-5737794",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Art. 101 fr. I inciso b)",
+          "perfiles": [
+            "ifpe"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2018-002-P3",
+          "tipo": "presentacion",
+          "fecha": "2027-01-31",
+          "descripcion": "Enviar las series R13 (A-13111 y A-13161) y R27 del cuarto trimestre de 2026",
+          "fundamento": "Art. 101 fr. II",
+          "sujetos": "Instituciones de fondos de pago electrónico",
+          "condicion": "Dentro del mes siguiente al cierre del trimestre",
+          "fuente": "F-SIDOF-5555030",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Art. 101 fr. II",
+          "perfiles": [
+            "ifpe"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2018-002-P4",
+          "tipo": "presentacion",
+          "fecha": "2027-04-30",
+          "descripcion": "Enviar las series R13 (A-13111 y A-13161) y R27 del primer trimestre de 2027",
+          "fundamento": "Art. 101 fr. II",
+          "sujetos": "Instituciones de fondos de pago electrónico",
+          "condicion": "Dentro del mes siguiente al cierre del trimestre",
+          "fuente": "F-SIDOF-5555030",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Art. 101 fr. II",
+          "perfiles": [
+            "ifpe"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2018-002-P5",
+          "tipo": "presentacion",
+          "fecha": "2027-07-31",
+          "descripcion": "Enviar las series R13 (A-13111 y A-13161) y R27 del segundo trimestre de 2027",
+          "fundamento": "Art. 101 fr. II",
+          "sujetos": "Instituciones de fondos de pago electrónico",
+          "condicion": "Dentro del mes siguiente al cierre del trimestre",
+          "fuente": "F-SIDOF-5555030",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Art. 101 fr. II",
+          "perfiles": [
+            "ifpe"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2018-002-P6",
+          "tipo": "presentacion",
+          "fecha": "2027-10-31",
+          "descripcion": "Enviar las series R13 (A-13111 y A-13161) y R27 del tercer trimestre de 2027",
+          "fundamento": "Art. 101 fr. II",
+          "sujetos": "Instituciones de fondos de pago electrónico",
+          "condicion": "Dentro del mes siguiente al cierre del trimestre",
+          "fuente": "F-SIDOF-5555030",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Art. 101 fr. II",
+          "perfiles": [
+            "ifpe"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2018-002-P7",
+          "tipo": "cumplimiento",
+          "fecha": "2027-12-31",
+          "descripcion": "Tener suscrito y pagado el capital mínimo del año",
+          "fundamento": "Art. 8",
+          "sujetos": "Instituciones de fondos de pago electrónico",
+          "condicion": "Último día hábil del año, con el valor de la UDI del 31/12/2026",
+          "fuente": "F-SIDOF-5537450",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Art. 8",
+          "perfiles": [
+            "ifpe"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "obligacion_recurrente",
+      "antes": null,
+      "despues": "Capital: 500,000 UDI si solo opera en moneda nacional; 700,000 UDI si además opera con moneda extranjera o activos virtuales, actúa como cámara de compensación, usa derivados sobre activos virtuales o tiene deuda inscrita en el Registro Nacional de Valores. Efectivo, con autorización: hasta 10,000 UDI mensuales por cliente al recibir y 1,500 UDI diarias al entregar. Envío: una sola vez y sin posibilidad de modificarlo; si no hay datos, se envía vacío; lo incompleto o sin calidad se tiene por no presentado.",
+      "resumen": "Las instituciones de fondos de pago electrónico envían reportes mensuales y trimestrales por SITI. El R24 G-2470, de clientes y operaciones, es el de plazo más corto: 10 días hábiles. El capital mínimo es de 500,000 o 700,000 UDI según las operaciones autorizadas.",
+      "sujetos": [
+        "Instituciones de fondos de pago electrónico"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "ifpe",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 6 a 8, 100 y 101",
+          "explicacion": "Destinataria.",
+          "supuestos": []
+        },
+        {
+          "perfil": "transmisor_dinero",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "Disposiciones de la CNBV para ITF",
+          "explicacion": "Tiene su propio régimen: FIN-2011-001.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "Disposiciones de la CNBV para ITF",
+          "explicacion": "No es institución de tecnología financiera por el solo hecho de agregar pagos.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Calendario de cierre contable"
+      ],
+      "acciones": [
+        "Cerrar la información del R24 antes del décimo día hábil",
+        "Conciliar los reportes entre sí antes de enviarlos",
+        "Verificar el capital con la UDI del 31/12/2026"
+      ],
+      "responsables_sugeridos": [
+        "Contabilidad",
+        "Cumplimiento"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5537450",
+        "F-SIDOF-5555030",
+        "F-SIDOF-5737794"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "La compilación vigente publicada por la CNBV, con reformas hasta el 6/07/2026, coincide en series y plazos. Las instituciones de financiamiento colectivo tienen otras series (arts. 98 y 99), fuera de los perfiles del monitor.",
+      "impacto": 5,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de las Disposiciones de la CNBV y de sus modificaciones sobre reportes."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Capital mínimo de 500,000 y 700,000 UDI",
+          "localizador": "Arts. 6 y 7",
+          "fuente": "F-SIDOF-5537450"
+        },
+        {
+          "afirmacion": "Suscrito y pagado el último día hábil del año",
+          "localizador": "Art. 8",
+          "fuente": "F-SIDOF-5537450"
+        },
+        {
+          "afirmacion": "Límites de efectivo",
+          "localizador": "Art. 9",
+          "fuente": "F-SIDOF-5537450"
+        },
+        {
+          "afirmacion": "Series y reportes",
+          "localizador": "Art. 100",
+          "fuente": "F-SIDOF-5555030"
+        },
+        {
+          "afirmacion": "Trimestrales: R13 y R27",
+          "localizador": "Art. 101 fr. II",
+          "fuente": "F-SIDOF-5555030"
+        },
+        {
+          "afirmacion": "Envío por SITI, único y con validaciones",
+          "localizador": "Art. 103",
+          "fuente": "F-SIDOF-5555030"
+        },
+        {
+          "afirmacion": "R24 G-2470 en 10 días hábiles; demás series mensuales en el mes siguiente",
+          "localizador": "Art. 101 fr. I",
+          "fuente": "F-SIDOF-5737794"
+        }
+      ]
+    },
+    {
+      "id": "FIN-2011-001",
+      "titulo": "Transmisores de dinero: registro ante la CNBV cada tres años, dictamen técnico y reportes",
+      "materias": [
+        "FIN",
+        "PLD"
+      ],
+      "autoridades": [
+        "CNBV",
+        "SHCP"
+      ],
+      "ordenamiento": "Ley General de Organizaciones y Actividades Auxiliares del Crédito",
+      "articulos": [
+        "81-A Bis",
+        "81-B",
+        "81-D",
+        "86 Bis",
+        "95 Bis",
+        "101"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2014-01-10",
+      "fecha_vigencia": "2014-01-11",
+      "plazos": [
+        {
+          "id": "FIN-2011-001-P1",
+          "tipo": "cumplimiento",
+          "fecha": null,
+          "descripcion": "Renovar cada tres años el registro ante la CNBV, con dictamen técnico favorable vigente",
+          "fundamento": "Art. 81-B LGOAAC; art. 7 de las disposiciones del registro",
+          "sujetos": "Transmisores de dinero",
+          "condicion": "Depende de la fecha de cada registro; la solicitud se presenta 90 días antes del vencimiento",
+          "fuente": "F-CD-LGOAAC",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Art. 81-B LGOAAC; art. 7 de las disposiciones del registro",
+          "perfiles": [
+            "transmisor_dinero"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2011-001-P2",
+          "tipo": "entrada_vigor",
+          "fecha": "2026-10-01",
+          "descripcion": "Trámite único de inscripción o renovación (CNBV-2026-006), con formato oficial",
+          "fundamento": "Acuerdo DOF 30/09/2026, transitorio Primero",
+          "sujetos": "Transmisores de dinero",
+          "condicion": "Fecha derivada: día siguiente a la publicación.",
+          "fuente": "F-SIDOF-5799960",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Acuerdo DOF 30/09/2026, transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "obligacion_recurrente",
+      "antes": "Inscripción y renovación eran dos trámites distintos.",
+      "despues": "Requisitos: establecimiento exclusivo, dictamen técnico de prevención de lavado (vigencia de tres años), aviso a la CNBV en tres días hábiles cuando se transmita más de 2% de las acciones y leyenda \"transmisor de dinero\" en la publicidad. Prevención de lavado (art. 95 Bis): reportes de operaciones relevantes, inusuales, internas preocupantes y transferencias internacionales; conservación de 10 años. Cambios de consejeros o directivos: aviso en 10 días hábiles.",
+      "resumen": "Solo puede transmitir dinero una sociedad anónima o de responsabilidad limitada con registro vigente ante la CNBV, que se renueva cada tres años. Operar sin registro es delito.",
+      "sujetos": [
+        "Transmisores de dinero"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "transmisor_dinero",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 81-A Bis y 81-B",
+          "explicacion": "Destinatario.",
+          "supuestos": []
+        },
+        {
+          "perfil": "remesas",
+          "tipo": "condicionada",
+          "condicion": "Si recibe recursos en México para transferirlos o entregarlos a cambio de una contraprestación",
+          "fundamento": "Art. 81-A Bis",
+          "explicacion": "La actividad define la figura, no el nombre comercial.",
+          "supuestos": []
+        },
+        {
+          "perfil": "ifpe",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "Art. 25 fr. II LRITF",
+          "explicacion": "Puede prestar el servicio al amparo de su autorización como institución de fondos de pago electrónico.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "condicionada",
+          "condicion": "Si además de cobrar por cuenta de comercios transfiere recursos de un remitente a un beneficiario designado",
+          "fundamento": "Art. 81-A Bis",
+          "explicacion": "Requiere análisis del flujo de dinero.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Continuidad de la operación"
+      ],
+      "acciones": [
+        "Anotar el vencimiento del registro y del dictamen técnico",
+        "Preparar la renovación con 150 días de anticipación",
+        "Revisar avisos de cambios accionarios"
+      ],
+      "responsables_sugeridos": [
+        "Cumplimiento",
+        "Legal"
+      ],
+      "sanciones": [
+        {
+          "supuesto": "No reportar operaciones, o incumplir las reglas de identificación y conservación",
+          "minimo": 10000,
+          "maximo": 100000,
+          "unidad": "días de salario",
+          "fundamento": "Art. 95 Bis LGOAAC",
+          "fuente": "F-CD-LGOAAC"
+        },
+        {
+          "supuesto": "Demás incumplimientos del art. 95 Bis",
+          "minimo": 2000,
+          "maximo": 30000,
+          "unidad": "días de salario",
+          "fundamento": "Art. 95 Bis LGOAAC",
+          "fuente": "F-CD-LGOAAC"
+        }
+      ],
+      "fuentes": [
+        "F-CD-LGOAAC",
+        "F-SIDOF-5374024",
+        "F-SIDOF-5339488",
+        "F-SIDOF-5799960",
+        "F-CD-LRITF"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Operar sin registro: prisión de 3 a 15 años y multa de hasta 100,000 días de salario (art. 101). Formatos de la Lista de Personas Bloqueadas: ver PLD-2026-005.",
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de la LGOAAC vigente, de las disposiciones de registro y dictamen, y del acuerdo de simplificación de la CNBV."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "El art. 8 de las disposiciones del dictamen pide solicitar la renovación \"en un plazo no mayor a 150 días naturales previos a su vencimiento\"; no fija un mínimo de anticipación.",
+          "alcance": "interpretacion"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Definición y registro obligatorio",
+          "localizador": "Art. 81-A Bis",
+          "fuente": "F-CD-LGOAAC"
+        },
+        {
+          "afirmacion": "Requisitos y renovación cada tres años",
+          "localizador": "Art. 81-B",
+          "fuente": "F-CD-LGOAAC"
+        },
+        {
+          "afirmacion": "Dictamen técnico previo",
+          "localizador": "Art. 86 Bis",
+          "fuente": "F-CD-LGOAAC"
+        },
+        {
+          "afirmacion": "Reportes, conservación de 10 años y multas",
+          "localizador": "Art. 95 Bis",
+          "fuente": "F-CD-LGOAAC"
+        },
+        {
+          "afirmacion": "Delito por operar sin registro",
+          "localizador": "Art. 101",
+          "fuente": "F-CD-LGOAAC"
+        },
+        {
+          "afirmacion": "Solicitud de renovación 90 días antes; avisos en 10 días hábiles",
+          "localizador": "Art. 7",
+          "fuente": "F-SIDOF-5374024"
+        },
+        {
+          "afirmacion": "Dictamen con vigencia trianual; renovación",
+          "localizador": "Considerandos; art. 8",
+          "fuente": "F-SIDOF-5339488"
+        },
+        {
+          "afirmacion": "Trámite único CNBV-2026-006",
+          "localizador": "Arts. Tercero y Quinto; transitorio Primero",
+          "fuente": "F-SIDOF-5799960"
+        }
+      ]
+    },
+    {
+      "id": "FIN-2019-001",
+      "titulo": "Activos virtuales: bancos y fintech solo pueden usarlos en operaciones internas y con autorización de Banxico",
+      "materias": [
+        "FIN"
+      ],
+      "autoridades": [
+        "Banxico"
+      ],
+      "ordenamiento": "Circular 4/2019 del Banco de México",
+      "articulos": [
+        "2.a a 9.a",
+        "11.a",
+        "17.a"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2019-03-08",
+      "fecha_vigencia": "2019-03-09",
+      "plazos": [
+        {
+          "id": "FIN-2019-001-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2019-03-09",
+          "descripcion": "Entrada en vigor de la Circular 4/2019",
+          "fundamento": "Transitoria Primera",
+          "sujetos": "Instituciones de crédito y de tecnología financiera",
+          "condicion": "Fecha derivada: día siguiente a la publicación.",
+          "fuente": "F-SIDOF-5552303",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Transitoria Primera",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "obligacion_recurrente",
+      "antes": null,
+      "despues": "La solicitud incluye modelo de operación, manual operativo y marco integral de riesgos, que se revisa cada año. Un tercero independiente evalúa el cumplimiento cada dos años. Los cambios al manual requieren autorización; el silencio de Banxico equivale a negativa. El barrido del índice del DOF de 2026 no mostró cambios.",
+      "resumen": "Bancos e instituciones de tecnología financiera no pueden ofrecer a sus clientes compra, transmisión ni custodia de activos virtuales. Solo pueden usarlos en procesos internos, con autorización previa del Banco de México y sin trasladar el riesgo al cliente.",
+      "sujetos": [
+        "Instituciones de crédito",
+        "Instituciones de tecnología financiera"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "ifpe",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Disposiciones 2.a y 3.a",
+          "explicacion": "Aplica si pretende usar activos virtuales; no puede ofrecerlos a clientes.",
+          "supuestos": []
+        },
+        {
+          "perfil": "fintech_sin_custodia",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "Disposición 2.a",
+          "explicacion": "La Circular solo se dirige a instituciones autorizadas. Ofrecer activos virtuales de forma habitual puede ser actividad vulnerable (Ley antilavado).",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Diseño de productos"
+      ],
+      "acciones": [
+        "No lanzar productos con activos virtuales o stablecoins para clientes desde una institución autorizada",
+        "Solicitar autorización antes de un uso interno"
+      ],
+      "responsables_sugeridos": [
+        "Legal",
+        "Cumplimiento"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5552303",
+        "F-SIDOF-5601553"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "La Circular no usa el término \"stablecoin\"; las características de la disposición 4.a se analizan caso por caso.",
+      "impacto": 2,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de las circulares 4/2019 y 37/2020."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Solo operaciones internas con autorización; prohibido trasladar el riesgo; no elegibles intercambio, transmisión o custodia a clientes",
+          "localizador": "Disposición 3.a",
+          "fuente": "F-SIDOF-5552303"
+        },
+        {
+          "afirmacion": "Características de los activos",
+          "localizador": "Disposición 4.a",
+          "fuente": "F-SIDOF-5552303"
+        },
+        {
+          "afirmacion": "Solicitud, manual y marco de riesgos",
+          "localizador": "Disposición 6.a",
+          "fuente": "F-SIDOF-5552303"
+        },
+        {
+          "afirmacion": "Cambios al manual y silencio negativo",
+          "localizador": "Disposición 8.a",
+          "fuente": "F-SIDOF-5552303"
+        },
+        {
+          "afirmacion": "Evaluación cada dos años",
+          "localizador": "Disposición 17.a",
+          "fuente": "F-SIDOF-5552303"
+        },
+        {
+          "afirmacion": "Precisión sobre el órgano de administración que aprueba la contratación de terceros",
+          "localizador": "Disposición 11.a fr. II",
+          "fuente": "F-SIDOF-5601553"
         }
       ]
     },
@@ -7681,7 +8405,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Obligaciones reubicadas en la Ley; beneficiario controlador (arts. 33 Bis y 33 Ter); alertas en 24 horas; conservación de 10 años; capacitación y auditoría anuales.",
+      "despues": "Obligaciones reubicadas en la Ley; beneficiario controlador (arts. 33 Bis y 33 Ter); alertas en 24 horas; conservación de 10 años; capacitación y auditoría anuales. Toda sociedad mercantil, realice o no actividades vulnerables, debe determinar a su beneficiario controlador, conservar el soporte, presentar aviso en el sistema electrónico de la Secretaría de Economía cuando se transmitan acciones o partes sociales, y registrar ahí los datos para identificarlo (arts. 33 Bis y 33 Ter). Primera infracción: la Secretaría no sanciona si se cumple de forma espontánea antes de la verificación y se reconoce la falta (art. 55).",
       "resumen": "Refuerza el régimen de actividades vulnerables: avisos a más tardar el día 17 del mes siguiente, presentación dentro de 24 horas cuando haya sospecha, conservación de documentación por al menos 10 años, capacitación anual del representante de cumplimiento y obligaciones sobre beneficiario controlador. Las obligaciones del art. 18 fr. VII a XI entran en vigor según las reglas de carácter general (ver PLD-2026-003).",
       "sujetos": [
         "Quienes realizan actividades vulnerables (art. 17)",
@@ -7701,34 +8425,34 @@
         },
         {
           "perfil": "pm_general",
-          "tipo": "condicionada",
-          "condicion": "Sociedad mercantil: requerimientos y registro de beneficiario controlador",
+          "tipo": "directa",
+          "condicion": null,
           "fundamento": "Arts. 33 Bis y 33 Ter LFPIORPI",
-          "explicacion": "Alcance a confirmar artículo por artículo.",
+          "explicacion": "Obligación de toda sociedad mercantil, aunque no realice actividades vulnerables.",
           "supuestos": []
         },
         {
           "perfil": "holding",
-          "tipo": "condicionada",
-          "condicion": "Sociedad mercantil: beneficiario controlador",
+          "tipo": "directa",
+          "condicion": null,
           "fundamento": "Arts. 33 Bis y 33 Ter",
-          "explicacion": "Alcance a confirmar.",
+          "explicacion": "Obligación de toda sociedad mercantil; incluye el aviso al transmitir acciones.",
           "supuestos": []
         },
         {
           "perfil": "ifpe",
-          "tipo": "no_determinada",
+          "tipo": "indirecta",
           "condicion": null,
-          "fundamento": "Régimen PLD sectorial financiero",
-          "explicacion": "Las entidades financieras tienen régimen PLD propio (disposiciones sectoriales). No se extrapola la LFPIORPI salvo actividades vulnerables distintas de su objeto.",
+          "fundamento": "Arts. 3 fr. VI, 13 a 15 LFPIORPI; art. 58 LRITF",
+          "explicacion": "Es Entidad Financiera para esta ley: cumple por medio de su régimen sectorial. Como sociedad mercantil, también le aplican los arts. 33 Bis y 33 Ter.",
           "supuestos": []
         },
         {
           "perfil": "transmisor_dinero",
-          "tipo": "no_determinada",
+          "tipo": "indirecta",
           "condicion": null,
-          "fundamento": "Régimen PLD sectorial",
-          "explicacion": "Determinar si su figura está en el régimen financiero o en el de actividades vulnerables.",
+          "fundamento": "Arts. 3 fr. VI, 13 a 15 LFPIORPI; art. 95 Bis LGOAAC",
+          "explicacion": "Es Entidad Financiera para esta ley: cumple por medio de su régimen sectorial (FIN-2011-001). Como sociedad mercantil, también le aplican los arts. 33 Bis y 33 Ter.",
           "supuestos": []
         },
         {
@@ -7755,12 +8479,38 @@
         "Oficial de cumplimiento",
         "Legal"
       ],
-      "sanciones": [],
-      "fuentes": [
-        "F-DOF-5763161"
+      "sanciones": [
+        {
+          "supuesto": "Requerimientos, obligaciones del art. 18, avisos con hasta 30 días de retraso o sin requisitos",
+          "minimo": 200,
+          "maximo": 2000,
+          "unidad": "UMA",
+          "fundamento": "Arts. 53 fr. I a IV y 54 fr. I",
+          "fuente": "F-CD-LFPIORPI"
+        },
+        {
+          "supuesto": "Incumplir el art. 33 o las obligaciones de beneficiario controlador",
+          "minimo": 2000,
+          "maximo": 10000,
+          "unidad": "UMA",
+          "fundamento": "Arts. 53 fr. V y 54 fr. II",
+          "fuente": "F-CD-LFPIORPI"
+        },
+        {
+          "supuesto": "Omitir avisos o participar en operaciones prohibidas (o de 10% a 100% del valor de la operación, lo que resulte mayor)",
+          "minimo": 10000,
+          "maximo": 65000,
+          "unidad": "UMA",
+          "fundamento": "Arts. 53 fr. VI y VII y 54 fr. III",
+          "fuente": "F-CD-LFPIORPI"
+        }
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
-      "observaciones": "Montos de multas no transcritos; pendiente de cotejo.",
+      "fuentes": [
+        "F-DOF-5763161",
+        "F-CD-LFPIORPI"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Multas y arts. 33 Bis y 33 Ter cotejados el 1/01/2027 con el texto vigente de la ley.",
       "impacto": 4,
       "conflictos": [],
       "opinion": null,
@@ -7774,19 +8524,15 @@
           "fecha": "2026-12-06",
           "tipo": "correccion",
           "descripcion": "Auditoría 2.1 (no verificado integralmente): se declaran elementos pendientes; el contenido mostrado se limita a lo cotejado."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Se incorporan multas y el texto de los arts. 33 Bis y 33 Ter; se precisa a quién aplican."
         }
       ],
       "vigencia_verificada": true,
-      "elementos_pendientes": [
-        {
-          "descripcion": "Montos de multas.",
-          "alcance": "accesorio"
-        },
-        {
-          "descripcion": "Texto íntegro de los arts. 33 Bis y 33 Ter.",
-          "alcance": "accesorio"
-        }
-      ],
+      "elementos_pendientes": [],
       "evidencia": [
         {
           "afirmacion": "Obligaciones de quienes realizan actividades vulnerables y del beneficiario controlador",
@@ -7797,6 +8543,26 @@
           "afirmacion": "Vigencia al día siguiente; reglas en 12 meses",
           "localizador": "Transitorios Primero y Segundo",
           "fuente": "F-DOF-5763161"
+        },
+        {
+          "afirmacion": "Beneficiario controlador y aviso por transmisión de acciones",
+          "localizador": "Arts. 33 Bis y 33 Ter",
+          "fuente": "F-CD-LFPIORPI"
+        },
+        {
+          "afirmacion": "Multas",
+          "localizador": "Arts. 53 y 54",
+          "fuente": "F-CD-LFPIORPI"
+        },
+        {
+          "afirmacion": "Cumplimiento espontáneo",
+          "localizador": "Art. 55",
+          "fuente": "F-CD-LFPIORPI"
+        },
+        {
+          "afirmacion": "Entidades Financieras: régimen propio",
+          "localizador": "Arts. 3 fr. VI y 13 a 15",
+          "fuente": "F-CD-LFPIORPI"
         }
       ]
     },
@@ -9074,6 +9840,208 @@
           "afirmacion": "Aplicación automática desde el 1/04/2027",
           "localizador": "Decreto DOF 14/11/2025, transitorio Segundo",
           "fuente": "F-CD-LFPDPPP"
+        }
+      ]
+    },
+    {
+      "id": "USF-2026-001",
+      "titulo": "PROFECO: formato único para registrar contratos de adhesión y multas 2027",
+      "materias": [
+        "USF"
+      ],
+      "autoridades": [
+        "PROFECO"
+      ],
+      "ordenamiento": "Lineamientos del Registro Público de Contratos de Adhesión",
+      "articulos": [
+        "11",
+        "14",
+        "17"
+      ],
+      "transitorios": [
+        "Primero a Tercero"
+      ],
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vigencia": "2026-12-24",
+      "plazos": [
+        {
+          "id": "USF-2026-001-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2026-12-24",
+          "descripcion": "Entran en vigor los lineamientos modificados",
+          "fundamento": "Transitorio Primero",
+          "sujetos": "Proveedores",
+          "condicion": "Fecha derivada: día siguiente a la publicación.",
+          "fuente": "F-SIDOF-5808836",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "USF-2026-001-P2",
+          "tipo": "cumplimiento",
+          "fecha": null,
+          "descripcion": "Registrar ante PROFECO el contrato de adhesión de registro obligatorio antes de usarlo",
+          "fundamento": "Art. 87 LFPC",
+          "sujetos": "Proveedores con contratos de registro obligatorio",
+          "condicion": "Antes de su utilización y cada vez que se modifique",
+          "fuente": "F-CD-LFPC",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Art. 87 LFPC",
+          "perfiles": [
+            "comercio",
+            "plataforma_digital",
+            "pm_general"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "contrato_registro_obligatorio"
+          ],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Cuatro formatos distintos.",
+      "despues": "Se pide la Constancia de Situación Fiscal con la actividad que se va a comercializar. PROFECO resuelve en 30 días hábiles los de registro obligatorio; si no responde, se entienden aprobados (art. 87 LFPC). Las prevenciones se atienden en 5 días hábiles. El registro es intransferible y solo vale para la sucursal solicitada. Un contrato obligatorio sin registro no produce efectos contra el consumidor.",
+      "resumen": "El registro, la modificación, la baja y la adopción de modelos de contratos de adhesión se piden ahora con un solo formato. No cambia qué contratos deben registrarse: eso lo fijan las normas oficiales mexicanas.",
+      "sujetos": [
+        "Proveedores que usan contratos de adhesión"
+      ],
+      "excepciones": [
+        "La ley no aplica a los servicios regulados por leyes financieras que supervisan la CNBV u otros órganos de la SHCP (art. 5)."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "comercio",
+          "tipo": "condicionada",
+          "condicion": "Si una norma oficial mexicana obliga a registrar su contrato de adhesión",
+          "fundamento": "Arts. 86 y 87 LFPC",
+          "explicacion": "Depende del giro.",
+          "supuestos": []
+        },
+        {
+          "perfil": "plataforma_digital",
+          "tipo": "condicionada",
+          "condicion": "Si una norma oficial mexicana obliga a registrar su contrato de adhesión",
+          "fundamento": "Arts. 86 y 87 LFPC",
+          "explicacion": "Depende del servicio.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pm_general",
+          "tipo": "condicionada",
+          "condicion": "Si una norma oficial mexicana obliga a registrar su contrato de adhesión",
+          "fundamento": "Arts. 86 y 87 LFPC",
+          "explicacion": "Depende del giro.",
+          "supuestos": []
+        },
+        {
+          "perfil": "ifpe",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "Art. 5 LFPC",
+          "explicacion": "Servicio financiero supervisado por la CNBV.",
+          "supuestos": []
+        },
+        {
+          "perfil": "transmisor_dinero",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "Art. 5 LFPC",
+          "explicacion": "Servicio financiero supervisado por la CNBV.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Contratos con consumidores"
+      ],
+      "acciones": [
+        "Usar el formato único",
+        "Verificar por sucursal que el contrato esté registrado"
+      ],
+      "responsables_sugeridos": [
+        "Legal"
+      ],
+      "sanciones": [
+        {
+          "supuesto": "Usar un contrato de registro obligatorio sin registrarlo",
+          "minimo": 1135.4,
+          "maximo": 4440720.54,
+          "unidad": "MXN",
+          "fundamento": "Arts. 87 y 128 LFPC; acuerdo de montos 2027",
+          "fuente": "F-SIDOF-5808838"
+        },
+        {
+          "supuesto": "Casos particularmente graves (además, clausura de hasta 90 días)",
+          "minimo": 237117.92,
+          "maximo": 6639301.3,
+          "unidad": "MXN",
+          "fundamento": "Art. 128 Bis LFPC; acuerdo de montos 2027",
+          "fuente": "F-SIDOF-5808838"
+        }
+      ],
+      "fuentes": [
+        "F-PROFECO-RPCA-2026",
+        "F-SIDOF-5808836",
+        "F-SIDOF-5808838",
+        "F-CD-LFPC"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 2,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura del texto íntegro publicado por PROFECO y del acuerdo de montos 2027."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Formato único y Constancia de Situación Fiscal",
+          "localizador": "Art. 11 fr. I y IV",
+          "fuente": "F-PROFECO-RPCA-2026"
+        },
+        {
+          "afirmacion": "30 días hábiles; prevención de 5 días hábiles",
+          "localizador": "Art. 14",
+          "fuente": "F-PROFECO-RPCA-2026"
+        },
+        {
+          "afirmacion": "Registro intransferible y por sucursal",
+          "localizador": "Art. 17 fr. I",
+          "fuente": "F-PROFECO-RPCA-2026"
+        },
+        {
+          "afirmacion": "Vigencia y formatos sin efectos",
+          "localizador": "Transitorios Primero y Tercero",
+          "fuente": "F-SIDOF-5808836"
+        },
+        {
+          "afirmacion": "Multas 2027 de los arts. 128 y 128 Bis",
+          "localizador": "Puntos Sexto y Séptimo",
+          "fuente": "F-SIDOF-5808838"
+        },
+        {
+          "afirmacion": "Exclusión de servicios financieros",
+          "localizador": "Art. 5",
+          "fuente": "F-CD-LFPC"
+        },
+        {
+          "afirmacion": "Registro previo, aprobación por silencio y efectos",
+          "localizador": "Art. 87",
+          "fuente": "F-CD-LFPC"
         }
       ]
     },

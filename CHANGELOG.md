@@ -2,6 +2,13 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.9.0] — 2027-01-01 (cierre de temas con texto oficial disponible)
+
+- **Nuevos:** FIN-2018-002 (reportes y capital de fintech), FIN-2011-001 (transmisores de dinero), FIN-2019-001 (activos virtuales), USF-2026-001 (contratos de adhesión) y FIS-2027-018 (criterio 45/ISR/PI, subsidio para el empleo).
+- **Huecos cerrados:** PLD-2025-001 (multas y beneficiario controlador), FIN-2018-001 y FIS-2027-012 (anexos de la RMF 2027).
+- **Cola:** solo conserva lo que la autoridad no ha publicado o es de pago. PEN-JUR-001 sale de la cola: la jurisprudencia es una búsqueda por asunto, no una publicación pendiente; queda declarada fuera de alcance en `docs/no-resueltos.md`.
+- Pruebas: `tests/regresion-v090.test.mjs`.
+
 ## [0.8.0] — 2027-01-01 (barrido del DOF 2026 y temas sin investigar)
 
 - **Nuevos:** SEG-2026-001 (ICSOE y tarjeta patronal digital), VIV-2025-001 (INFONAVIT), DAT-2025-001 (datos personales), ECO-2026-001 (inversión extranjera), FIN-2026-001 (Circular 16/2026 de Banxico), FIN-2018-001 (segregación de recursos en fintech), INT-2027-001 (precios de transferencia), FIS-2027-017 (regiones fronterizas) y FIS-2026-001 (sorteo El Buen Fin).

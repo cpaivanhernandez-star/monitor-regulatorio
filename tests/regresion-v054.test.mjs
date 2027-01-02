@@ -25,5 +25,5 @@ test('v0.5.4: PEN-NOM-001 incorporado; la RMF 2027 no se incorpora sin cotejo', 
   const pen = Object.fromEntries(J('pendientes').pendientes.map((e) => [e.id, e]));
   assert.equal(pen['PEN-NOM-001'].estado_analisis, 'incorporado');
   // v0.5.5: la expectativa sobre ADU-2026-001 pasa a regresion-v055 (verificada con las RGCE 2027).
-  assert.equal(pen['PEN-FIS-001'].estado_analisis === 'incorporado', false);
+  assert.equal(pen['PEN-FIS-001'].estado_analisis, 'incorporado'); // v0.9.0: cerrado con texto oficial; ver regresion-v090.
 });

@@ -352,6 +352,70 @@
       "tipo": "verificacion",
       "descripcion": "Resolución para SOFOM no reguladas y asesores en inversiones.",
       "motivo": "Texto oficial del DOF."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.9.0",
+      "registro": "FIN-2018-002",
+      "tipo": "alta",
+      "descripcion": "Alta: Fintech: reportes regulatorios a la CNBV y capital mínimo (calendario 2027).",
+      "motivo": "Cierre de los temas que tenían texto oficial disponible."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.9.0",
+      "registro": "FIN-2011-001",
+      "tipo": "alta",
+      "descripcion": "Alta: Transmisores de dinero: registro ante la CNBV cada tres años, dictamen técnico y reportes.",
+      "motivo": "Cierre de los temas que tenían texto oficial disponible."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.9.0",
+      "registro": "FIN-2019-001",
+      "tipo": "alta",
+      "descripcion": "Alta: Activos virtuales: bancos y fintech solo pueden usarlos en operaciones internas y con autorización de Banxico.",
+      "motivo": "Cierre de los temas que tenían texto oficial disponible."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.9.0",
+      "registro": "USF-2026-001",
+      "tipo": "alta",
+      "descripcion": "Alta: PROFECO: formato único para registrar contratos de adhesión y multas 2027.",
+      "motivo": "Cierre de los temas que tenían texto oficial disponible."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.9.0",
+      "registro": "FIS-2027-018",
+      "tipo": "alta",
+      "descripcion": "Alta: Nómina: el SAT considera práctica indebida acreditar subsidio para el empleo \"entregado\" al trabajador (45/ISR/PI).",
+      "motivo": "Cierre de los temas que tenían texto oficial disponible."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.9.0",
+      "registro": "PLD-2025-001",
+      "tipo": "verificacion",
+      "descripcion": "Multas y arts. 33 Bis y 33 Ter.",
+      "motivo": "Texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.9.0",
+      "registro": "FIN-2018-001",
+      "tipo": "verificacion",
+      "descripcion": "Cierre de pendiente.",
+      "motivo": "Texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.9.0",
+      "registro": "FIS-2027-012",
+      "tipo": "verificacion",
+      "descripcion": "Anexos de la RMF 2027.",
+      "motivo": "Texto oficial."
     }
   ]
 }
