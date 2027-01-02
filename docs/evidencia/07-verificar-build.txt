@@ -1,4 +1,4 @@
-# Ejecutado: 2027-01-01 18:41 CST
+# Ejecutado: 2027-01-01 19:26 CST
 OK: SHA-256 del HTML coincide con el manifiesto
 OK: 18 archivos fuente idénticos a los usados en la build
 OK: CSP: script-src autoriza exactamente los 2 scripts incrustados
@@ -7,7 +7,7 @@ OK: Datos incrustados idénticos a data/ (6 archivos)
 OK: Contiene autoría
 OK: Contiene LinkedIn
 OK: Contiene aviso de derechos
-OK: Contiene versión 0.7.0
-Build 0.7.0 generada 2027-01-02T00:41:49.595Z con node v22.23.5, esbuild 0.28.2, ofuscada: true
+OK: Contiene versión 0.8.0
+Build 0.8.0 generada 2027-01-02T01:26:42.021Z con node v22.23.5, esbuild 0.28.2, ofuscada: true
 Verificación de la build OK
 exit 0

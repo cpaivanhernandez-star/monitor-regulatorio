@@ -316,6 +316,30 @@
       "nombre": "Se registró antes del 1/02/2027 como agencia aduanal, despachante sin agente, fideicomiso u otra figura jurídica",
       "default": null,
       "tipo": "condicion"
+    },
+    {
+      "id": "partes_relacionadas",
+      "nombre": "Celebra operaciones con partes relacionadas",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "informativas_76a",
+      "nombre": "Está obligada a las declaraciones informativas del art. 76-A LISR (dictamen obligatorio, art. 32-H CFF fr. I a IV y VI)",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "icsoe_contratos",
+      "nombre": "Presta servicios u obras especializados y tuvo cambios en contratos ya informados al IMSS",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "banxico_excepciones",
+      "nombre": "Tiene excepciones vigentes a requerimientos de información del Banco de México",
+      "default": null,
+      "tipo": "condicion"
     }
   ],
   "filtros_adicionales": {

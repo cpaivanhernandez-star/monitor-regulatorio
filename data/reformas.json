@@ -2434,7 +2434,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Estímulos similares en decretos del Ejecutivo: Istmo (05/06/2023), Progreso I y Mérida I (28/06/2024), Plan México (21/01/2025), Polos de Desarrollo Económico (22/05/2025) y economía circular (04/07/2025). Quien ya los aplica o inició trámites continúa con ellos hasta su conclusión (apartado C, fr. V a VIII).",
-      "despues": "Plan México (A, fr. I): deducción inmediata de 35% a 89% según el bien o la actividad, por bienes nuevos adquiridos del 1/01/2027 al 30/09/2030 y usados al menos dos años; deducción adicional de 25% del incremento en capacitación o innovación (ejercicios 2027 a 2030). Requiere proyecto y constancia del Comité de Evaluación, con bolsa limitada. Polos de Desarrollo Económico para el Bienestar (A, fr. II) y polos de economía circular (A, fr. III): deducción inmediata de 100% y deducción adicional de 25%; en economía circular, además, crédito de 100% contra derechos por uso del inmueble para desarrolladores. Istmo de Tehuantepec (B, fr. I) y Progreso I y Mérida I (B, fr. II): crédito de 100% del ISR por tres ejercicios y de 50% en los tres siguientes (hasta 90% si se superan los niveles mínimos de empleo), deducción inmediata de 100% durante seis ejercicios y crédito de 100% del IVA por cuatro años en operaciones dentro de los polos.",
+      "despues": "Plan México (A, fr. I): deducción inmediata de 35% a 89% según el bien o la actividad, por bienes nuevos adquiridos del 1/01/2027 al 30/09/2030 y usados al menos dos años; deducción adicional de 25% del incremento en capacitación o innovación (ejercicios 2027 a 2030). Requiere proyecto y constancia del Comité de Evaluación, con bolsa limitada. Polos de Desarrollo Económico para el Bienestar (A, fr. II) y polos de economía circular (A, fr. III): deducción inmediata de 100% y deducción adicional de 25%; en economía circular, además, crédito de 100% contra derechos por uso del inmueble para desarrolladores. Istmo de Tehuantepec (B, fr. I) y Progreso I y Mérida I (B, fr. II): crédito de 100% del ISR por tres ejercicios y de 50% en los tres siguientes (hasta 90% si se superan los niveles mínimos de empleo), deducción inmediata de 100% durante seis ejercicios y crédito de 100% del IVA por cuatro años en operaciones dentro de los polos. Decretos del 28/12/2026 (vigentes desde el 1/01/2027): derogan los beneficios de los decretos anteriores, que ahora están en la LISR, y conservan la operación administrativa. El Comité de Evaluación del Plan México fijará cada año el monto máximo por contribuyente. Las constancias, declaratorias y autorizaciones previas conservan su validez. Los estímulos del Plan México y de los dos tipos de polos del bienestar no dan lugar a devolución o compensación. En economía circular se abroga el decreto del 4/07/2025, pero quien ya inició trámites lo sigue aplicando hasta concluirlos.",
       "resumen": "El decreto de la LISR lleva a rango de ley, de 2027 a 2030, los estímulos del Plan México, de los polos de desarrollo y del sureste. No son automáticos: exigen opinión de cumplimiento positiva o estar al corriente, proyecto o ubicación en un polo y, según el caso, constancia o autorización. El estímulo no es ingreso acumulable y no se transmite por fusión o escisión.",
       "sujetos": [
         "Personas morales del Título II y del Título VII, Capítulo XII, y personas físicas con actividad empresarial del Título IV, Capítulo II, Sección I, que cumplan los requisitos de cada estímulo"
@@ -2496,9 +2496,12 @@
       "sanciones": [],
       "fuentes": [
         "F-CD-LISR-2026",
-        "F-SIDOF-5809324"
+        "F-SIDOF-5809324",
+        "F-SIDOF-5809119",
+        "F-SIDOF-5809117",
+        "F-SIDOF-5809118"
       ],
-      "fecha_ultima_verificacion": "2026-12-31",
+      "fecha_ultima_verificacion": "2027-01-01",
       "observaciones": "Leído completo en la LISR vigente (Cámara de Diputados), que reproduce el decreto. Las tablas para deducir el remanente al enajenar los bienes no se transcriben. Mientras no haya lineamientos nuevos aplican los anteriores en lo que no se opongan (apartado C, fr. X).",
       "impacto": 3,
       "conflictos": [],
@@ -2508,12 +2511,17 @@
           "fecha": "2026-12-31",
           "tipo": "alta",
           "descripcion": "Alta al resolver PEN-FIS-004: lectura completa del Artículo Tercero y de los capítulos de la RMF 2027 que lo reglamentan."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Se incorporan los tres decretos del 28/12/2026 que adecuan los estímulos anteriores."
         }
       ],
       "vigencia_verificada": true,
       "elementos_pendientes": [
         {
-          "descripcion": "Lineamientos nuevos del Comité de Evaluación, SEMARNAT y SHCP (plazo de la autoridad: 31/01/2027) y adecuación de los decretos previos.",
+          "descripcion": "Lineamientos del Comité de Evaluación, del Comité Intersecretarial de Promoción, de SEMARNAT y de SHCP (plazo de la autoridad: 31/01/2027).",
           "alcance": "accesorio"
         }
       ],
@@ -2577,6 +2585,21 @@
           "afirmacion": "Los proyectos en curso siguen con las reglas de la RMF 2026 hasta su conclusión",
           "localizador": "RMF 2027, transitorio Trigésimo Primero",
           "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Derogación de los beneficios anteriores; Comité de Evaluación y monto máximo; constancias previas válidas",
+          "localizador": "Artículo Primero; transitorios Segundo y Tercero",
+          "fuente": "F-SIDOF-5809119"
+        },
+        {
+          "afirmacion": "Declaratorias de polos; lineamientos a más tardar el 31/01/2027; actos previos válidos",
+          "localizador": "Artículo Único; transitorios Segundo y Tercero",
+          "fuente": "F-SIDOF-5809117"
+        },
+        {
+          "afirmacion": "Reglas de los polos de economía circular; abrogación del decreto de 2025 y trámites iniciados",
+          "localizador": "Arts. 1 a 9; transitorios Segundo y Tercero",
+          "fuente": "F-SIDOF-5809118"
         }
       ]
     },
@@ -3620,6 +3643,457 @@
           "afirmacion": "Vigencia 1/01/2027",
           "localizador": "Transitorio Único",
           "fuente": "F-SIDOF-5808625"
+        }
+      ]
+    },
+    {
+      "id": "INT-2027-001",
+      "titulo": "Partes relacionadas y precios de transferencia: calendario 2027 y reglas renumeradas",
+      "materias": [
+        "INT",
+        "FIS"
+      ],
+      "autoridades": [
+        "SAT"
+      ],
+      "ordenamiento": "Ley del Impuesto sobre la Renta",
+      "articulos": [
+        "76 fr. IX, X y XII",
+        "76-A",
+        "179",
+        "180"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "INT-2027-001-P1",
+          "tipo": "presentacion",
+          "fecha": "2027-05-15",
+          "descripcion": "Presentar la información de operaciones con partes relacionadas de 2026",
+          "fundamento": "Art. 76 fr. X LISR",
+          "sujetos": "Personas morales con partes relacionadas",
+          "condicion": "Solo con operaciones con partes relacionadas",
+          "fuente": "F-CD-LISR-2026",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Art. 76 fr. X LISR",
+          "perfiles": [
+            "pm_general",
+            "holding",
+            "internacional"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "partes_relacionadas"
+          ],
+          "continua": false
+        },
+        {
+          "id": "INT-2027-001-P2",
+          "tipo": "presentacion",
+          "fecha": "2027-05-15",
+          "descripcion": "Presentar la declaración informativa local de 2026",
+          "fundamento": "Art. 76-A fr. II y párrafo segundo LISR",
+          "sujetos": "Contribuyentes del art. 76-A",
+          "condicion": "Solo obligados del art. 76-A",
+          "fuente": "F-CD-LISR-2026",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Art. 76-A fr. II y párrafo segundo LISR",
+          "perfiles": [
+            "pm_general",
+            "holding",
+            "internacional"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "informativas_76a"
+          ],
+          "continua": false
+        },
+        {
+          "id": "INT-2027-001-P3",
+          "tipo": "presentacion",
+          "fecha": "2027-12-31",
+          "descripcion": "Presentar la declaración informativa maestra de 2026 y, en su caso, la de país por país",
+          "fundamento": "Art. 76-A fr. I y III y párrafo segundo LISR",
+          "sujetos": "Contribuyentes del art. 76-A",
+          "condicion": "País por país: controladoras con ingresos consolidados desde 12,000 mdp o designadas",
+          "fuente": "F-CD-LISR-2026",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Art. 76-A fr. I y III y párrafo segundo LISR",
+          "perfiles": [
+            "pm_general",
+            "holding",
+            "internacional"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "informativas_76a"
+          ],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "obligacion_recurrente",
+      "antes": "Las mismas obligaciones, con las reglas 3.9.1.1 a 3.9.1.5 de la RMF 2026.",
+      "despues": "Documentación comprobatoria por tipo de operación (art. 76 fr. IX), salvo quien no exceda $13 millones de ingresos empresariales o $3 millones por servicios profesionales. Los métodos del art. 180 se aplican en su orden. Ajustes que aumentan deducciones: requisitos de la regla 3.8.1.3, entre ellos CFDI del ajuste, escritos de quien elaboró el estudio y prueba de que la contraparte acumuló el ingreso. Ajustes fuera de plazo: aviso previo con la ficha 83/ISR (regla 3.8.1.4). Las declaraciones del art. 76-A obligan también a las partes relacionadas de quien dictamina por obligación (art. 32-H fr. VI CFF).",
+      "resumen": "La RMF 2027 no cambia el fondo de las reglas de ajustes de precios de transferencia: solo las renumera de 3.9.x a 3.8.x. Las operaciones con partes relacionadas, nacionales o extranjeras, deben pactarse a valor de mercado y documentarse.",
+      "sujetos": [
+        "Personas morales que operan con partes relacionadas"
+      ],
+      "excepciones": [
+        "Los límites de $13 y $3 millones no liberan de pactar a valor de mercado ni aplican a quien opera con regímenes fiscales preferentes o es contratista de hidrocarburos."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "pm_general",
+          "tipo": "condicionada",
+          "condicion": "Si celebra operaciones con partes relacionadas",
+          "fundamento": "Arts. 76 fr. IX, X y XII y 76-A LISR",
+          "explicacion": "Incluye operaciones entre empresas mexicanas del mismo grupo.",
+          "supuestos": []
+        },
+        {
+          "perfil": "holding",
+          "tipo": "condicionada",
+          "condicion": "Si celebra operaciones con partes relacionadas",
+          "fundamento": "Arts. 76 fr. IX, X y XII y 76-A LISR",
+          "explicacion": "Servicios, préstamos y regalías dentro del grupo.",
+          "supuestos": []
+        },
+        {
+          "perfil": "internacional",
+          "tipo": "condicionada",
+          "condicion": "Si celebra operaciones con partes relacionadas",
+          "fundamento": "Arts. 76 fr. IX, X y XII y 76-A LISR",
+          "explicacion": "Además, operaciones con residentes en el extranjero.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Contratos y estudios que citan reglas 3.9.x",
+        "Deducción de ajustes de cierre"
+      ],
+      "acciones": [
+        "Inventariar las operaciones entre empresas del grupo",
+        "Verificar si alguna sociedad dictamina por obligación: arrastra a sus partes relacionadas",
+        "Actualizar las citas a 3.8.x",
+        "Cerrar los ajustes de 2026 antes de la declaración anual"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal",
+        "Contabilidad"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-CD-LISR-2026",
+        "F-SIDOF-5809324",
+        "F-CD-CFF-2026"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Multa por la informativa del art. 76 fr. X: ver FIS-2027-015. Las reglas 3.8.1.1, 3.8.1.2 y 3.8.1.4 son idénticas a las de 2026 salvo el número; la 3.8.1.3 solo precisa que la retención se ubica por exigibilidad o devengo.",
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de los arts. 76 y 76-A LISR y de las reglas 3.8.1.1 a 3.8.1.5 y 3.8.10 a 3.8.13 de la RMF 2027, comparadas con las de 2026."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Documentación comprobatoria y límites de $13 y $3 millones",
+          "localizador": "Art. 76 fr. IX",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Informativa a más tardar el 15 de mayo",
+          "localizador": "Art. 76 fr. X",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Valor de mercado y orden de métodos",
+          "localizador": "Art. 76 fr. XII",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Maestra y país por país al 31 de diciembre; local al 15 de mayo",
+          "localizador": "Art. 76-A, párrafo segundo",
+          "fuente": "F-CD-LISR-2026"
+        },
+        {
+          "afirmacion": "Ajustes de precios de transferencia y requisitos de deducción",
+          "localizador": "Reglas 3.8.1.1 a 3.8.1.4",
+          "fuente": "F-SIDOF-5809324"
+        },
+        {
+          "afirmacion": "Partes relacionadas de quien dictamina por obligación",
+          "localizador": "Art. 32-H fr. VI",
+          "fuente": "F-CD-CFF-2026"
+        }
+      ]
+    },
+    {
+      "id": "FIS-2027-017",
+      "titulo": "Estímulos de las regiones fronterizas norte y sur y de combustibles: vigentes hasta el 31/12/2027",
+      "materias": [
+        "FIS"
+      ],
+      "autoridades": [
+        "SHCP",
+        "SAT"
+      ],
+      "ordenamiento": "Decretos de estímulos fiscales región fronteriza norte y sur",
+      "articulos": [],
+      "transitorios": [
+        "Único"
+      ],
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vigencia": "2026-12-28",
+      "plazos": [
+        {
+          "id": "FIS-2027-017-P1",
+          "tipo": "periodo",
+          "fecha": "2027-12-31",
+          "descripcion": "Concluye la vigencia de los estímulos fronterizos y complementarios a combustibles",
+          "fundamento": "Artículos Primero, Segundo, Cuarto y Quinto",
+          "sujetos": "Beneficiarios de los decretos",
+          "condicion": null,
+          "fuente": "F-SIDOF-5809123",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Artículos Primero, Segundo, Cuarto y Quinto",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Vigencia hasta el 31/12/2026.",
+      "despues": "Se amplían al 31/12/2027: región fronteriza norte (decreto del 31/12/2018), región fronteriza sur (30/12/2020), estímulos complementarios a combustibles (4/03/2022) y combustibles en la frontera sur (28/12/2020). El estímulo del IEPS a gasolinas y diésel (27/12/2016) se extiende al ejercicio 2027.",
+      "resumen": "Un decreto amplía un año los estímulos de las regiones fronterizas norte y sur y los del IEPS a combustibles. No cambia los requisitos ni los porcentajes.",
+      "sujetos": [
+        "Contribuyentes que aplican esos decretos"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "pm_general",
+          "tipo": "condicionada",
+          "condicion": "Solo si opera en la región fronteriza y cumple los requisitos del decreto",
+          "fundamento": "Decreto DOF 28/12/2026",
+          "explicacion": "No aplica por el solo hecho de estar en un estado fronterizo.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pf_empresarial",
+          "tipo": "condicionada",
+          "condicion": "Solo si opera en la región fronteriza y cumple los requisitos del decreto",
+          "fundamento": "Decreto DOF 28/12/2026",
+          "explicacion": "No aplica por el solo hecho de estar en un estado fronterizo.",
+          "supuestos": []
+        },
+        {
+          "perfil": "comercio",
+          "tipo": "condicionada",
+          "condicion": "Solo si opera en la región fronteriza y cumple los requisitos del decreto",
+          "fundamento": "Decreto DOF 28/12/2026",
+          "explicacion": "No aplica por el solo hecho de estar en un estado fronterizo.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Continuidad de ISR e IVA reducidos en la frontera"
+      ],
+      "acciones": [
+        "Confirmar requisitos y avisos del decreto base antes de aplicarlo en 2027"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5809123"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 2,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura del decreto DOF 28/12/2026 (vespertino)."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Los decretos base (requisitos, porcentajes y municipios) no se transcriben en esta ficha.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Región fronteriza norte hasta el 31/12/2027",
+          "localizador": "Artículo Primero",
+          "fuente": "F-SIDOF-5809123"
+        },
+        {
+          "afirmacion": "Región fronteriza sur hasta el 31/12/2027",
+          "localizador": "Artículo Segundo",
+          "fuente": "F-SIDOF-5809123"
+        },
+        {
+          "afirmacion": "IEPS a combustibles, ejercicio 2027",
+          "localizador": "Artículo Tercero",
+          "fuente": "F-SIDOF-5809123"
+        },
+        {
+          "afirmacion": "Estímulos complementarios y frontera sur de combustibles",
+          "localizador": "Artículos Cuarto y Quinto",
+          "fuente": "F-SIDOF-5809123"
+        }
+      ]
+    },
+    {
+      "id": "FIS-2026-001",
+      "titulo": "Estímulo por el sorteo El Buen Fin: acreditamiento de premios contra ISR (vigente hasta el 31/12/2027)",
+      "materias": [
+        "FIS",
+        "PAG"
+      ],
+      "autoridades": [
+        "SHCP",
+        "SAT"
+      ],
+      "ordenamiento": "Decreto de estímulos fiscales para incentivar el uso de medios de pago electrónicos",
+      "articulos": [
+        "Primero a Octavo"
+      ],
+      "transitorios": [
+        "Único"
+      ],
+      "fecha_publicacion": "2026-09-30",
+      "fecha_vigencia": "2026-10-01",
+      "plazos": [
+        {
+          "id": "FIS-2026-001-P1",
+          "tipo": "periodo",
+          "fecha": "2027-12-31",
+          "descripcion": "Concluye la vigencia del decreto",
+          "fundamento": "Transitorio Único",
+          "sujetos": "Entidades que entregan premios",
+          "condicion": null,
+          "fuente": "F-SIDOF-5799957",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Único",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Decretos anuales equivalentes.",
+      "despues": "Cubre compras con tarjeta del 13 al 17/11/2026. El acreditamiento procede desde el mes siguiente a la entrega del premio, si se envió al SAT la información requerida. Tope conjunto: 500 mdp. Ni el estímulo ni los premios son ingreso acumulable. Los premios no reclamados se pagan como aprovechamiento. Comercios participantes: ingresos de hasta $5 millones en el ejercicio anterior.",
+      "resumen": "Los emisores de tarjetas y las entidades que proveen terminales o infraestructura a comercios pueden acreditar contra su ISR, propio o retenido, los premios del sorteo El Buen Fin 2026 que entreguen por cuenta del Gobierno federal.",
+      "sujetos": [
+        "Emisores de tarjetas",
+        "Entidades participantes en redes que proveen terminales a receptores de pagos"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "emisor_tarjetas",
+          "tipo": "condicionada",
+          "condicion": "Si participó en el sorteo y entregó premios",
+          "fundamento": "Artículo Primero",
+          "explicacion": "Premios a tarjetahabientes.",
+          "supuestos": []
+        },
+        {
+          "perfil": "adquirente",
+          "tipo": "condicionada",
+          "condicion": "Si participó en el sorteo y entregó premios",
+          "fundamento": "Artículo Primero",
+          "explicacion": "Premios a comercios, por las terminales que provee.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "condicionada",
+          "condicion": "Si participó en el sorteo y entregó premios",
+          "fundamento": "Artículo Primero",
+          "explicacion": "Si provee terminales a comercios y participa en la red con contrato con la cámara o empresa especializada.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Flujo: el premio se entrega antes de acreditarlo"
+      ],
+      "acciones": [
+        "Conciliar premios entregados contra el acreditamiento",
+        "Conservar el envío de información al SAT"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal",
+        "Tesorería"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5799957"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 1,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura del decreto DOF 30/09/2026."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Sujetos, periodo, tope y límite de $5 millones",
+          "localizador": "Artículo Primero",
+          "fuente": "F-SIDOF-5799957"
+        },
+        {
+          "afirmacion": "Acreditamiento desde el mes siguiente; premios no reclamados",
+          "localizador": "Artículo Tercero",
+          "fuente": "F-SIDOF-5799957"
+        },
+        {
+          "afirmacion": "No acumulable",
+          "localizador": "Artículo Sexto",
+          "fuente": "F-SIDOF-5799957"
+        },
+        {
+          "afirmacion": "Vigencia hasta el 31/12/2027",
+          "localizador": "Transitorio Único",
+          "fuente": "F-SIDOF-5799957"
         }
       ]
     },
@@ -6751,6 +7225,394 @@
       ]
     },
     {
+      "id": "FIN-2026-001",
+      "titulo": "Banxico Circular 16/2026: reglas para suministrar información (fintech, transmisores de dinero y demás entidades)",
+      "materias": [
+        "FIN"
+      ],
+      "autoridades": [
+        "Banxico"
+      ],
+      "ordenamiento": "Circular 16/2026 del Banco de México",
+      "articulos": [
+        "4.1",
+        "4.7",
+        "4.10",
+        "Anexo 1"
+      ],
+      "transitorios": [
+        "Primera a Quinta"
+      ],
+      "fecha_publicacion": "2026-12-11",
+      "fecha_vigencia": "2027-12-13",
+      "plazos": [
+        {
+          "id": "FIN-2026-001-P1",
+          "tipo": "presentacion",
+          "fecha": null,
+          "descripcion": "Solicitar la acreditación de Representantes Calificados y Responsables Tecnológicos (120 días naturales desde la vigencia de las reglas 4.7 y 4.10)",
+          "fundamento": "Transitoria Segunda",
+          "sujetos": "Entidades que informan a Banxico, incluidas IFPE y transmisores de dinero",
+          "condicion": "Las reglas 4.7 y 4.10 rigen desde el día hábil bancario siguiente al 11/12/2026; el plazo concluye hacia mediados de abril de 2027. Quien ya tiene designaciones las conserva si no cambian.",
+          "fuente": "F-SIDOF-5807436",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitoria Segunda",
+          "perfiles": [
+            "ifpe",
+            "transmisor_dinero",
+            "camara_compensacion"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2026-001-P2",
+          "tipo": "presentacion",
+          "fecha": "2027-04-12",
+          "descripcion": "Notificar a Banxico que subsisten las causas de las excepciones otorgadas antes de la Circular",
+          "fundamento": "Transitoria Cuarta",
+          "sujetos": "Entidades que informan a Banxico, incluidas IFPE y transmisores de dinero",
+          "condicion": "Solo para conservarlas; si no se notifica, quedan sin efectos ese día",
+          "fuente": "F-SIDOF-5807436",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitoria Cuarta",
+          "perfiles": [
+            "ifpe",
+            "transmisor_dinero",
+            "camara_compensacion"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "banxico_excepciones"
+          ],
+          "continua": false
+        },
+        {
+          "id": "FIN-2026-001-P3",
+          "tipo": "implementacion",
+          "fecha": "2027-06-12",
+          "descripcion": "Cumplir los requerimientos de seguridad informática 4, 6, 10, 11 y 12 del Anexo 1",
+          "fundamento": "Transitoria Quinta",
+          "sujetos": "Entidades que informan a Banxico, incluidas IFPE y transmisores de dinero",
+          "condicion": "Gestión de cuentas, borrado seguro, antivirus, vulnerabilidades y desarrollo seguro",
+          "fuente": "F-SIDOF-5807436",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitoria Quinta",
+          "perfiles": [
+            "ifpe",
+            "transmisor_dinero",
+            "camara_compensacion"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": true
+        },
+        {
+          "id": "FIN-2026-001-P4",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-12-13",
+          "descripcion": "Entrada en vigor general",
+          "fundamento": "Transitoria Primera",
+          "sujetos": "Entidades que informan a Banxico, incluidas IFPE y transmisores de dinero",
+          "condicion": null,
+          "fuente": "F-SIDOF-5807436",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitoria Primera",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "FIN-2026-001-P5",
+          "tipo": "cumplimiento",
+          "fecha": "2027-12-14",
+          "descripcion": "Contar con todas las designaciones de las reglas 4.7 y 4.10",
+          "fundamento": "Transitoria Segunda",
+          "sujetos": "Entidades que informan a Banxico, incluidas IFPE y transmisores de dinero",
+          "condicion": null,
+          "fuente": "F-SIDOF-5807436",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitoria Segunda",
+          "perfiles": [
+            "ifpe",
+            "transmisor_dinero",
+            "camara_compensacion"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Requerimientos sujetos a los términos de cada oficio y manual.",
+      "despues": "Designar, además, operador, representante y responsable de seguridad informática del SAIF; pueden repetirse personas, pero deben ser empleadas de la entidad o de su grupo. Corregir errores en cinco días hábiles bancarios y eliminar inconsistencias públicas en tres. Contar con normativa interna por escrito de los 13 controles del Anexo 1.",
+      "resumen": "Unifica cómo las entidades financieras entregan información al Banco de México a través del SAIF. Exige al menos dos Representantes Calificados y dos Responsables Tecnológicos, y fija controles de seguridad informática.",
+      "sujetos": [
+        "Entidades que informan a Banxico, incluidas IFPE y transmisores de dinero"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "ifpe",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Regla 1, definición de Entidades",
+          "explicacion": "Mencionada expresamente.",
+          "supuestos": []
+        },
+        {
+          "perfil": "transmisor_dinero",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Regla 1, definición de Entidades",
+          "explicacion": "Mencionado expresamente.",
+          "supuestos": []
+        },
+        {
+          "perfil": "camara_compensacion",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Regla 1, definición de Entidades",
+          "explicacion": "Mencionada expresamente.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "Regla 1",
+          "explicacion": "No aparece entre las entidades enumeradas.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Designación de personal",
+        "Controles de seguridad del equipo que opera el SAIF"
+      ],
+      "acciones": [
+        "Verificar las designaciones vigentes ante Banxico",
+        "Inventariar excepciones otorgadas",
+        "Comparar los controles actuales con el Anexo 1"
+      ],
+      "responsables_sugeridos": [
+        "Cumplimiento",
+        "Sistemas"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5807436"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de la Circular 16/2026 (DOF 11/12/2026)."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Entidades obligadas",
+          "localizador": "Regla 1",
+          "fuente": "F-SIDOF-5807436"
+        },
+        {
+          "afirmacion": "Dos Representantes Calificados y dos Responsables Tecnológicos",
+          "localizador": "Regla 4.7",
+          "fuente": "F-SIDOF-5807436"
+        },
+        {
+          "afirmacion": "Operador, representante y responsable de seguridad del SAIF",
+          "localizador": "Regla 4.10",
+          "fuente": "F-SIDOF-5807436"
+        },
+        {
+          "afirmacion": "Controles de seguridad informática",
+          "localizador": "Anexo 1",
+          "fuente": "F-SIDOF-5807436"
+        },
+        {
+          "afirmacion": "Vigencia 13/12/2027; acreditación en 120 días naturales; designaciones al 14/12/2027",
+          "localizador": "Transitorias Primera y Segunda",
+          "fuente": "F-SIDOF-5807436"
+        },
+        {
+          "afirmacion": "Excepciones sin efecto el 12/04/2027 salvo notificación",
+          "localizador": "Transitoria Cuarta",
+          "fuente": "F-SIDOF-5807436"
+        },
+        {
+          "afirmacion": "Requerimientos 4, 6, 10, 11 y 12 desde el 12/06/2027",
+          "localizador": "Transitoria Quinta",
+          "fuente": "F-SIDOF-5807436"
+        }
+      ]
+    },
+    {
+      "id": "FIN-2018-001",
+      "titulo": "Fintech: recursos de clientes separados de los propios y registro por cliente (LRITF)",
+      "materias": [
+        "FIN"
+      ],
+      "autoridades": [
+        "CNBV",
+        "Banxico"
+      ],
+      "ordenamiento": "Ley para Regular las Instituciones de Tecnología Financiera",
+      "articulos": [
+        "29",
+        "45",
+        "46",
+        "47",
+        "57"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2018-03-09",
+      "fecha_vigencia": "2018-03-10",
+      "plazos": [
+        {
+          "id": "FIN-2018-001-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2026-07-07",
+          "descripcion": "Entra en vigor el formato del Anexo 21 para criterios y registros contables especiales",
+          "fundamento": "Resolución CNBV, transitorio Primero",
+          "sujetos": "Instituciones de tecnología financiera",
+          "condicion": "Fecha derivada: día siguiente a la publicación del 6/07/2026.",
+          "fuente": "F-SIDOF-5792667",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Resolución CNBV, transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "obligacion_recurrente",
+      "antes": null,
+      "despues": "Depósito, a más tardar al final del día de recepción, en cuentas a la vista a nombre de la institución distintas de las propias, en reportos de un día con valores gubernamentales o en fideicomiso de administración. En fondos de pago electrónico, el saldo en cuentas a la vista no puede superar el mayor entre un millón de UDI y el doble de la redención más alta en 24 horas de los últimos 365 días. Registro transaccional por cliente y derecho de separación en concurso. Los recursos entran y salen por cuentas bancarias; el efectivo requiere autorización de la CNBV. Desde julio de 2026, las solicitudes de criterios o registros contables especiales usan el Anexo 21; la CNBV resuelve en 60 días hábiles y el silencio es negativa.",
+      "resumen": "El dinero de los clientes no es ingreso ni recurso propio de la institución: debe mantenerse separado, identificado por cliente y depositado el mismo día en cuentas distintas a las de operación. La institución de fondos de pago electrónico no puede pagar intereses por los saldos.",
+      "sujetos": [
+        "Instituciones de tecnología financiera"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "ifpe",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 46 y 47 LRITF",
+          "explicacion": "Destinataria de la obligación.",
+          "supuestos": [
+            "custodia_fondos"
+          ]
+        },
+        {
+          "perfil": "transmisor_dinero",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "LRITF",
+          "explicacion": "Se rige por la LGOAAC; esta ficha no cubre ese régimen.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "LRITF",
+          "explicacion": "No es institución de tecnología financiera por el solo hecho de agregar pagos.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Conciliación diaria de fondos de clientes",
+        "Presentación en estados financieros"
+      ],
+      "acciones": [
+        "Conciliar cada día saldo por cliente, pasivo y cuentas segregadas",
+        "Vigilar el límite en cuentas a la vista",
+        "Revisar que no se mezclen comisiones propias con fondos de clientes"
+      ],
+      "responsables_sugeridos": [
+        "Contabilidad",
+        "Tesorería",
+        "Cumplimiento"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-CD-LRITF",
+        "F-SIDOF-5792667"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de los arts. 45 a 47 LRITF y de la resolución de la CNBV del 6/07/2026."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Disposiciones de la CNBV y del Banco de México con el detalle de reportes regulatorios y capital: no revisadas completas.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Segregación, depósito el mismo día y límite en cuentas a la vista",
+          "localizador": "Art. 46",
+          "fuente": "F-CD-LRITF"
+        },
+        {
+          "afirmacion": "Registro por cliente y derecho de separación",
+          "localizador": "Art. 47",
+          "fuente": "F-CD-LRITF"
+        },
+        {
+          "afirmacion": "Sin intereses; los recursos no son depósitos bancarios",
+          "localizador": "Art. 29",
+          "fuente": "F-CD-LRITF"
+        },
+        {
+          "afirmacion": "Entradas y salidas por cuentas; efectivo con autorización",
+          "localizador": "Art. 45",
+          "fuente": "F-CD-LRITF"
+        },
+        {
+          "afirmacion": "Reportes a CNBV, CONDUSEF y Banxico",
+          "localizador": "Art. 57",
+          "fuente": "F-CD-LRITF"
+        },
+        {
+          "afirmacion": "Anexo 21; 60 días hábiles; silencio en sentido negativo",
+          "localizador": "Arts. 15 y 15 Bis",
+          "fuente": "F-SIDOF-5792667"
+        }
+      ]
+    },
+    {
       "id": "PLD-2025-001",
       "titulo": "Reforma a la LFPIORPI (Ley antilavado) y al art. 400 Bis CPF",
       "materias": [
@@ -7900,7 +8762,7 @@
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Formatos de 2020 (tecnología financiera) y de 2004, reformados en 2013 (sistema financiero), sin anexo específico.",
-      "despues": "Tecnología financiera: clave de operación 06 y Anexo D, además del Anexo A. Sistema financiero: tipo de reporte 2, clave de operación 38 y Anexo 5. La resolución del sistema financiero cita las disposiciones de los transmisores de dinero del art. 81-A Bis LGOAAC, además de las de bancos, fondos de inversión, valores, centros cambiarios, casas de cambio, ahorro y crédito popular, uniones de crédito, cooperativas, Afores y seguros. La UIF entregará los catálogos por conducto del supervisor.",
+      "despues": "Tecnología financiera: clave de operación 06 y Anexo D, además del Anexo A. Sistema financiero: tipo de reporte 2, clave de operación 38 y Anexo 5. La resolución del sistema financiero cita las disposiciones de los transmisores de dinero del art. 81-A Bis LGOAAC, además de las de bancos, fondos de inversión, valores, centros cambiarios, casas de cambio, ahorro y crédito popular, uniones de crédito, cooperativas, Afores y seguros. La UIF entregará los catálogos por conducto del supervisor. SOFOM no reguladas y asesores en inversiones: resolución propia, con Anexo 3 (DOF 30/12/2026, 5809923), misma vigencia.",
       "resumen": "Desde el 1/12/2027, el reporte de 24 horas por una persona incluida en la Lista de Personas Bloqueadas se acompaña de un formato adicional. Aplica a instituciones de tecnología financiera (Anexo D) y, por mención expresa, a transmisores de dinero y otras entidades financieras (Anexo 5).",
       "sujetos": [
         "Instituciones de tecnología financiera, transmisores de dinero y demás entidades enumeradas"
@@ -7954,7 +8816,8 @@
       "sanciones": [],
       "fuentes": [
         "F-SIDOF-5809922",
-        "F-SIDOF-5809921"
+        "F-SIDOF-5809921",
+        "F-SIDOF-5809923"
       ],
       "fecha_ultima_verificacion": "2027-01-01",
       "observaciones": null,
@@ -7966,6 +8829,11 @@
           "fecha": "2027-01-01",
           "tipo": "alta",
           "descripcion": "Alta al cotejar las dos resoluciones de la UIF del DOF 30/12/2026."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Se añade la resolución para SOFOM no reguladas y asesores en inversiones."
         }
       ],
       "vigencia_verificada": true,
@@ -8000,6 +8868,409 @@
           "afirmacion": "Vigencia 1/12/2027",
           "localizador": "Transitorios Primero y Tercero",
           "fuente": "F-SIDOF-5809921"
+        },
+        {
+          "afirmacion": "SOFOM no reguladas y asesores en inversiones: Anexo 3, vigencia 1/12/2027",
+          "localizador": "Art. 2; transitorio Primero",
+          "fuente": "F-SIDOF-5809923"
+        }
+      ]
+    },
+    {
+      "id": "DAT-2025-001",
+      "titulo": "Protección de datos personales: obligaciones vigentes para empresas (ley de 2025)",
+      "materias": [
+        "DAT"
+      ],
+      "autoridades": [
+        "Secretaría Anticorrupción y Buen Gobierno"
+      ],
+      "ordenamiento": "Ley Federal de Protección de Datos Personales en Posesión de los Particulares",
+      "articulos": [
+        "7",
+        "8",
+        "14 a 19",
+        "29",
+        "31",
+        "35",
+        "36",
+        "58",
+        "59"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2025-03-20",
+      "fecha_vigencia": "2025-03-21",
+      "plazos": [
+        {
+          "id": "DAT-2025-001-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-04-01",
+          "descripcion": "Aplicación automática, a más tardar, de la reforma que homologa el art. 4 al Código Nacional de Procedimientos Civiles y Familiares",
+          "fundamento": "Decreto DOF 14/11/2025, transitorio Segundo",
+          "sujetos": "General",
+          "condicion": "Solo si antes no hubo declaratoria de aplicación",
+          "fuente": "F-CD-LFPDPPP",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Decreto DOF 14/11/2025, transitorio Segundo",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "obligacion_recurrente",
+      "antes": "Ley de 2010, con el INAI como autoridad.",
+      "despues": "Aviso de privacidad con los seis elementos del art. 15, que distinga las finalidades que requieren consentimiento. Aviso simplificado cuando los datos se obtienen por medios electrónicos. Persona o área de datos personales designada. Respuesta a solicitudes ARCO en 20 días hábiles y ejecución en los 15 siguientes. Las vulneraciones que afecten de forma significativa a la persona titular se le informan de inmediato. Las transferencias requieren comunicar el aviso al tercero, con las excepciones del art. 36, entre ellas las sociedades del mismo grupo con los mismos procesos y políticas.",
+      "resumen": "La ley de 2025 mantiene el aviso de privacidad, el consentimiento y los derechos ARCO. El consentimiento debe ser expreso para datos financieros o patrimoniales, y expreso y por escrito para datos sensibles.",
+      "sujetos": [
+        "Particulares que tratan datos personales"
+      ],
+      "excepciones": [
+        "No se requiere consentimiento en los supuestos del art. 9, como cumplir obligaciones de una relación jurídica con la persona titular."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "pm_general",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 7, 8 y 14 a 16",
+          "explicacion": "Trata datos de clientes, proveedores o personal.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pf_empresarial",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 7, 8 y 14 a 16",
+          "explicacion": "Trata datos en su actividad.",
+          "supuestos": []
+        },
+        {
+          "perfil": "empleador",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 7, 8 y 14 a 16",
+          "explicacion": "Datos del personal; biométricos del registro de jornada (ver LAB-2026-003).",
+          "supuestos": []
+        },
+        {
+          "perfil": "ifpe",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 7, 8 y 14 a 16",
+          "explicacion": "Datos financieros: consentimiento expreso, salvo excepciones.",
+          "supuestos": []
+        },
+        {
+          "perfil": "transmisor_dinero",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 7, 8 y 14 a 16",
+          "explicacion": "Datos financieros: consentimiento expreso, salvo excepciones.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Arts. 7, 8 y 14 a 16",
+          "explicacion": "Datos de comercios y pagadores.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Avisos de privacidad",
+        "Contratos con encargados y terceros"
+      ],
+      "acciones": [
+        "Actualizar avisos de privacidad que citen la ley de 2010 o al INAI",
+        "Separar finalidades que requieren consentimiento",
+        "Documentar el procedimiento ARCO y el de vulneraciones"
+      ],
+      "responsables_sugeridos": [
+        "Legal",
+        "Sistemas"
+      ],
+      "sanciones": [
+        {
+          "supuesto": "Infracciones de las fr. II a VII del art. 58 (por ejemplo, aviso de privacidad incompleto)",
+          "minimo": 100,
+          "maximo": 160000,
+          "unidad": "UMA",
+          "fundamento": "Art. 59 fr. II LFPDPPP",
+          "fuente": "F-CD-LFPDPPP"
+        },
+        {
+          "supuesto": "Infracciones de las fr. VIII a XVIII del art. 58 (por ejemplo, vulneración de seguridad imputable o falta de consentimiento expreso)",
+          "minimo": 200,
+          "maximo": 320000,
+          "unidad": "UMA",
+          "fundamento": "Art. 59 fr. III LFPDPPP",
+          "fuente": "F-CD-LFPDPPP"
+        }
+      ],
+      "fuentes": [
+        "F-CD-LFPDPPP"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Las sanciones pueden aumentar hasta dos veces con datos sensibles. No se localizó en el índice del DOF de 2026 un reglamento nuevo de esta ley.",
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de la ley vigente (Cámara de Diputados)."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Reglamento de la ley de 2025: no localizado.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Consentimiento expreso para datos financieros o patrimoniales",
+          "localizador": "Art. 7, párrafo quinto",
+          "fuente": "F-CD-LFPDPPP"
+        },
+        {
+          "afirmacion": "Consentimiento expreso y por escrito para datos sensibles",
+          "localizador": "Art. 8",
+          "fuente": "F-CD-LFPDPPP"
+        },
+        {
+          "afirmacion": "Contenido del aviso y modalidad simplificada",
+          "localizador": "Arts. 15 y 16",
+          "fuente": "F-CD-LFPDPPP"
+        },
+        {
+          "afirmacion": "Aviso inmediato de vulneraciones significativas",
+          "localizador": "Art. 19",
+          "fuente": "F-CD-LFPDPPP"
+        },
+        {
+          "afirmacion": "Plazos ARCO: 20 y 15 días",
+          "localizador": "Art. 31",
+          "fuente": "F-CD-LFPDPPP"
+        },
+        {
+          "afirmacion": "Transferencias y excepciones",
+          "localizador": "Arts. 35 y 36",
+          "fuente": "F-CD-LFPDPPP"
+        },
+        {
+          "afirmacion": "Multas de 100 a 160,000 y de 200 a 320,000 UMA",
+          "localizador": "Art. 59",
+          "fuente": "F-CD-LFPDPPP"
+        },
+        {
+          "afirmacion": "Aplicación automática desde el 1/04/2027",
+          "localizador": "Decreto DOF 14/11/2025, transitorio Segundo",
+          "fuente": "F-CD-LFPDPPP"
+        }
+      ]
+    },
+    {
+      "id": "ECO-2026-001",
+      "titulo": "Ley de Inversión Extranjera: autorización por seguridad nacional para adquirir más de 49% en sectores sensibles",
+      "materias": [
+        "ECO"
+      ],
+      "autoridades": [
+        "CNIE",
+        "Secretaría de Economía"
+      ],
+      "ordenamiento": "Ley de Inversión Extranjera",
+      "articulos": [
+        "28",
+        "30 Bis a 30 Sexies",
+        "38"
+      ],
+      "transitorios": [
+        "Primero",
+        "Segundo",
+        "Cuarto"
+      ],
+      "fecha_publicacion": "2026-11-19",
+      "fecha_vigencia": "2026-11-20",
+      "plazos": [
+        {
+          "id": "ECO-2026-001-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2026-11-20",
+          "descripcion": "Entrada en vigor (día siguiente a la publicación)",
+          "fundamento": "Transitorio Primero",
+          "sujetos": "Inversionistas extranjeros y sociedades mexicanas",
+          "condicion": "Fecha derivada: publicación del 19/11/2026.",
+          "fuente": "F-SIDOF-5804310",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "ECO-2026-001-P2",
+          "tipo": "publicacion",
+          "fecha": null,
+          "descripcion": "La CNIE publica el monto de activos del art. 30 Bis (180 días naturales desde el día siguiente a la publicación)",
+          "fundamento": "Transitorio Segundo",
+          "sujetos": "Comisión Nacional de Inversiones Extranjeras",
+          "condicion": "Plazo en días naturales; no se fija fecha exacta",
+          "fuente": "F-SIDOF-5804310",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Segundo",
+          "perfiles": [],
+          "naturaleza": "autoridad",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Revisión por seguridad nacional limitada al art. 30, ahora derogado.",
+      "despues": "La solicitud la presentan juntos la sociedad mexicana y el inversionista; la Comisión resuelve en 45 días hábiles y puede aprobar, condicionar o impedir la operación. En estos asuntos no opera la aprobación por falta de respuesta. Debajo del monto, la solicitud es voluntaria. Además de la multa, la Comisión puede ordenar la desinversión. Umbral general del art. 9o. (distinto al de seguridad nacional): $29,940,625,958.72 desde el 18/12/2026.",
+      "resumen": "La inversión extranjera que pretenda más de 49% de una sociedad mexicana en sectores sensibles necesita resolución favorable previa si los activos de la sociedad superan el monto que fijará la Comisión. Entre los sectores están sistemas digitales, tratamiento o almacenamiento de datos, ciberseguridad, inteligencia artificial y acceso a datos personales.",
+      "sujetos": [
+        "Inversionistas extranjeros",
+        "Sociedades mexicanas en los sectores del art. 30 Bis"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "holding",
+          "tipo": "condicionada",
+          "condicion": "Si inversión extranjera pretende más de 49% del capital y la actividad está en el art. 30 Bis",
+          "fundamento": "Art. 30 Bis",
+          "explicacion": "Revisar antes de vender o capitalizar con inversión extranjera.",
+          "supuestos": []
+        },
+        {
+          "perfil": "internacional",
+          "tipo": "condicionada",
+          "condicion": "Si inversión extranjera pretende más de 49% del capital y la actividad está en el art. 30 Bis",
+          "fundamento": "Art. 30 Bis",
+          "explicacion": "Revisar estructura y beneficiarios.",
+          "supuestos": []
+        },
+        {
+          "perfil": "ifpe",
+          "tipo": "condicionada",
+          "condicion": "Si inversión extranjera pretende más de 49% del capital y la actividad está en el art. 30 Bis",
+          "fundamento": "Art. 30 Bis",
+          "explicacion": "Posible por sistemas digitales o acceso a información sensible; la ley no menciona a las fintech por nombre.",
+          "supuestos": []
+        },
+        {
+          "perfil": "fintech_sin_custodia",
+          "tipo": "condicionada",
+          "condicion": "Si inversión extranjera pretende más de 49% del capital y la actividad está en el art. 30 Bis",
+          "fundamento": "Art. 30 Bis",
+          "explicacion": "Posible por sistemas digitales o acceso a información sensible.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Calendario y condiciones de rondas de inversión y fusiones"
+      ],
+      "acciones": [
+        "Incluir la autorización como condición previa en operaciones con extranjeros",
+        "Vigilar la resolución con el monto del art. 30 Bis"
+      ],
+      "responsables_sugeridos": [
+        "Legal",
+        "Dirección"
+      ],
+      "sanciones": [
+        {
+          "supuesto": "Transmitir acciones sin resolución favorable o pese a la negativa",
+          "minimo": 5000,
+          "maximo": 200000,
+          "unidad": "UMA",
+          "fundamento": "Art. 38 fr. VI LIE",
+          "fuente": "F-SIDOF-5804310"
+        },
+        {
+          "supuesto": "Incumplir las medidas de mitigación",
+          "minimo": 5000,
+          "maximo": 200000,
+          "unidad": "UMA",
+          "fundamento": "Art. 38 fr. VII LIE",
+          "fuente": "F-SIDOF-5804310"
+        },
+        {
+          "supuesto": "Omisión o retraso en inscripciones, reportes o avisos al Registro",
+          "minimo": 30,
+          "maximo": 100,
+          "unidad": "UMA",
+          "fundamento": "Art. 38 fr. IV LIE",
+          "fuente": "F-SIDOF-5804310"
+        }
+      ],
+      "fuentes": [
+        "F-SIDOF-5804310",
+        "F-SIDOF-5807956"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura del decreto DOF 19/11/2026."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Resolución general con el monto de activos del art. 30 Bis.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Sectores y umbral de 49%",
+          "localizador": "Art. 30 Bis",
+          "fuente": "F-SIDOF-5804310"
+        },
+        {
+          "afirmacion": "Solicitud conjunta; 45 días hábiles; sentidos de la resolución",
+          "localizador": "Arts. 30 Ter a 30 Quinquies",
+          "fuente": "F-SIDOF-5804310"
+        },
+        {
+          "afirmacion": "Sin aprobación por silencio en seguridad nacional",
+          "localizador": "Art. 28, segundo párrafo",
+          "fuente": "F-SIDOF-5804310"
+        },
+        {
+          "afirmacion": "Multas de 5,000 a 200,000 UMA y desinversión",
+          "localizador": "Art. 38 fr. VI y VII y párrafo segundo",
+          "fuente": "F-SIDOF-5804310"
+        },
+        {
+          "afirmacion": "Vigencia y plazo de la resolución general",
+          "localizador": "Transitorios Primero y Segundo",
+          "fuente": "F-SIDOF-5804310"
+        },
+        {
+          "afirmacion": "Monto del art. 9o.: $29,940,625,958.72",
+          "localizador": "Único",
+          "fuente": "F-SIDOF-5807956"
         }
       ]
     },
@@ -8125,6 +9396,342 @@
           "afirmacion": "Porcentajes 2026 y 2027 por rango de SBC (1.0 SM a 4.01 UMA en adelante)",
           "localizador": "Artículo Segundo transitorio, tabla, columnas 2026 y 2027",
           "fuente": "F-DOF-5607729"
+        }
+      ]
+    },
+    {
+      "id": "SEG-2026-001",
+      "titulo": "IMSS: Aviso de Actualización en el ICSOE y Tarjeta de Identificación Patronal Digital",
+      "materias": [
+        "SEG"
+      ],
+      "autoridades": [
+        "IMSS"
+      ],
+      "ordenamiento": "Ley del Seguro Social, art. 15 A; acuerdos del Consejo Técnico",
+      "articulos": [
+        "15 A párrafo tercero LSS",
+        "Lineamientos ICSOE 5.6 a 5.10, 8.1 y 11.1"
+      ],
+      "transitorios": [],
+      "fecha_publicacion": "2026-12-14",
+      "fecha_vigencia": "2026-12-21",
+      "plazos": [
+        {
+          "id": "SEG-2026-001-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2026-12-21",
+          "descripcion": "Entran en vigor los lineamientos modificados del ICSOE",
+          "fundamento": "Punto Quinto del Acuerdo",
+          "sujetos": "Prestadores de servicios u obras especializados",
+          "condicion": "Fecha derivada: quinto día hábil siguiente a la publicación del 14/12/2026.",
+          "fuente": "F-SIDOF-5807551",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Punto Quinto del Acuerdo",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "SEG-2026-001-P2",
+          "tipo": "presentacion",
+          "fecha": "2027-01-31",
+          "descripcion": "Presentar en el ICSOE el Aviso de Actualización por los cambios de septiembre a diciembre de 2026",
+          "fundamento": "Lineamiento 5.10",
+          "sujetos": "Prestadores de servicios u obras especializados",
+          "condicion": "Solo si cambiaron datos de contratos ya informados. El lineamiento fija el mes, no el día; se muestra el último día del mes.",
+          "fuente": "F-SIDOF-5807551",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Lineamiento 5.10",
+          "perfiles": [
+            "servicios_especializados"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "icsoe_contratos"
+          ],
+          "continua": false
+        },
+        {
+          "id": "SEG-2026-001-P3",
+          "tipo": "presentacion",
+          "fecha": "2027-05-31",
+          "descripcion": "Presentar en el ICSOE el Aviso de Actualización por los cambios de enero a abril de 2027",
+          "fundamento": "Lineamiento 5.10",
+          "sujetos": "Prestadores de servicios u obras especializados",
+          "condicion": "Solo si cambiaron datos de contratos ya informados. El lineamiento fija el mes, no el día; se muestra el último día del mes.",
+          "fuente": "F-SIDOF-5807551",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Lineamiento 5.10",
+          "perfiles": [
+            "servicios_especializados"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "icsoe_contratos"
+          ],
+          "continua": false
+        },
+        {
+          "id": "SEG-2026-001-P4",
+          "tipo": "presentacion",
+          "fecha": "2027-09-30",
+          "descripcion": "Presentar en el ICSOE el Aviso de Actualización por los cambios de mayo a agosto de 2027",
+          "fundamento": "Lineamiento 5.10",
+          "sujetos": "Prestadores de servicios u obras especializados",
+          "condicion": "Solo si cambiaron datos de contratos ya informados. El lineamiento fija el mes, no el día; se muestra el último día del mes.",
+          "fuente": "F-SIDOF-5807551",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Lineamiento 5.10",
+          "perfiles": [
+            "servicios_especializados"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "icsoe_contratos"
+          ],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "El ICSOE solo admitía informativas normales, sin información y complementarias; los cambios a contratos no tenían un aviso propio.",
+      "despues": "El Aviso de Actualización cubre datos de contacto del contratista y del contratante, objeto, servicio u obra y fechas de inicio y fin del contrato. Se firma con e.firma. Máximo cuatro complementarias por periodo. Si el IMSS detecta errores, pide corregirlos en 10 días hábiles. Las comunicaciones se hacen por Buzón IMSS. La Tarjeta de Identificación Patronal Digital admite hasta tres personas autorizadas y sustituye a la física (vigente desde 15 días naturales después del 8/09/2026).",
+      "resumen": "Quien presta servicios u obras especializados debe avisar al IMSS, en enero, mayo y septiembre, los cambios que hayan tenido los contratos ya informados. La Tarjeta de Identificación Patronal pasa a ser digital y se genera en el Buzón IMSS.",
+      "sujetos": [
+        "Prestadores de servicios u obras especializados",
+        "Patrones, por la tarjeta digital"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "servicios_especializados",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Art. 15 A LSS; lineamiento 5.10",
+          "explicacion": "Obligado al aviso cuando hay cambios.",
+          "supuestos": []
+        },
+        {
+          "perfil": "empleador",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Acuerdo 238, punto Primero",
+          "explicacion": "Por la tarjeta patronal digital.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Control de cambios de contratos especializados"
+      ],
+      "acciones": [
+        "Revisar en enero los contratos informados que cambiaron entre septiembre y diciembre",
+        "Habilitar y vigilar el Buzón IMSS",
+        "Generar la tarjeta patronal digital"
+      ],
+      "responsables_sugeridos": [
+        "Nómina",
+        "Legal"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5807551",
+        "F-SIDOF-5798132"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de los acuerdos del Consejo Técnico del IMSS (DOF 8/09/2026 y 14/12/2026)."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Si el aviso de enero de 2027 cubre cambios anteriores a la vigencia (21/12/2026): el texto remite al cuatrimestre inmediato anterior sin régimen transitorio.",
+          "alcance": "interpretacion"
+        },
+        {
+          "descripcion": "El punto Primero habla de generación obligatoria de la tarjeta digital y el Anexo I se dirige a quienes opten por ella.",
+          "alcance": "interpretacion"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Aviso de Actualización: definición y campos",
+          "localizador": "Lineamientos 2 fr. II y 5.7",
+          "fuente": "F-SIDOF-5807551"
+        },
+        {
+          "afirmacion": "Se presenta en mayo, septiembre y enero por el cuatrimestre inmediato anterior",
+          "localizador": "Lineamiento 5.10",
+          "fuente": "F-SIDOF-5807551"
+        },
+        {
+          "afirmacion": "Máximo cuatro complementarias por periodo",
+          "localizador": "Lineamiento 5.6",
+          "fuente": "F-SIDOF-5807551"
+        },
+        {
+          "afirmacion": "Corrección en 10 días hábiles",
+          "localizador": "Lineamiento 8.1",
+          "fuente": "F-SIDOF-5807551"
+        },
+        {
+          "afirmacion": "Vigencia al quinto día hábil siguiente",
+          "localizador": "Punto Quinto",
+          "fuente": "F-SIDOF-5807551"
+        },
+        {
+          "afirmacion": "Tarjeta digital mediante Buzón IMSS; sustituye a la física; vigencia a los 15 días naturales",
+          "localizador": "Puntos Primero, Segundo y Séptimo",
+          "fuente": "F-SIDOF-5798132"
+        }
+      ]
+    },
+    {
+      "id": "VIV-2025-001",
+      "titulo": "INFONAVIT: aportación de 5% y descuentos de crédito que no se suspenden por ausencias ni incapacidades",
+      "materias": [
+        "VIV"
+      ],
+      "autoridades": [
+        "INFONAVIT"
+      ],
+      "ordenamiento": "Ley del INFONAVIT",
+      "articulos": [
+        "29",
+        "30",
+        "35"
+      ],
+      "transitorios": [
+        "Primero (decreto DOF 21/02/2025)"
+      ],
+      "fecha_publicacion": "2025-02-21",
+      "fecha_vigencia": "2025-02-22",
+      "plazos": [
+        {
+          "id": "VIV-2025-001-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2025-02-22",
+          "descripcion": "Entrada en vigor de la reforma (día siguiente a su publicación)",
+          "fundamento": "Transitorio Primero",
+          "sujetos": "Patrones",
+          "condicion": "Fecha derivada: publicación del 21/02/2025.",
+          "fuente": "F-CD-LINFONAVIT",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "obligacion_recurrente",
+      "antes": "La suspensión por ausencias alcanzaba también a los descuentos de crédito.",
+      "despues": "Aportación: 5% con la base y el límite de la Ley del Seguro Social; se suspende por ausencias sin salario si se da aviso oportuno, pero no por incapacidades del IMSS. Descuentos de crédito: no se suspenden por ausencias ni incapacidades (art. 29, segundo párrafo). Pago: a más tardar el día 17 del mes siguiente (art. 35). Plataformas digitales: siguen vigentes las reglas de la prueba piloto hasta que se emitan nuevas disposiciones.",
+      "resumen": "El patrón paga 5% sobre el salario y retiene los abonos de crédito. Desde la reforma de 2025, la obligación de hacer los descuentos no se suspende por ausencias ni incapacidades. Aportaciones y descuentos tienen carácter fiscal.",
+      "sujetos": [
+        "Patrones"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "empleador",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Art. 29",
+          "explicacion": "Aplica a todo patrón con trabajadores inscritos.",
+          "supuestos": [
+            "tiene_empleados"
+          ]
+        },
+        {
+          "perfil": "plataforma_digital",
+          "tipo": "condicionada",
+          "condicion": "Si administra servicios de personas trabajadoras de plataformas (art. 291-A LFT)",
+          "fundamento": "Aviso DOF 29/04/2026",
+          "explicacion": "Sigue las reglas de la prueba piloto.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Costo cuando el trabajador no percibe salario suficiente para el descuento"
+      ],
+      "acciones": [
+        "Revisar el cálculo de descuentos en periodos con ausencias o incapacidades",
+        "Definir el tratamiento contable y laboral del importe no retenido"
+      ],
+      "responsables_sugeridos": [
+        "Nómina"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-CD-LINFONAVIT",
+        "F-SIDOF-5786264"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura de los arts. 29, 30 y 35 de la Ley del INFONAVIT vigente y del aviso sobre plataformas digitales."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "El art. 29 no dice cómo recupera el patrón el descuento si no hay salario del cual retener.",
+          "alcance": "interpretacion"
+        },
+        {
+          "descripcion": "Valor de la UMI 2027 (PEN-NOM-004).",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Aportación de 5% con base y límite de la LSS",
+          "localizador": "Art. 29 fr. II",
+          "fuente": "F-CD-LINFONAVIT"
+        },
+        {
+          "afirmacion": "Los descuentos no se suspenden por ausencias o incapacidades; la aportación subsiste en incapacidades",
+          "localizador": "Art. 29, segundo párrafo",
+          "fuente": "F-CD-LINFONAVIT"
+        },
+        {
+          "afirmacion": "Carácter fiscal",
+          "localizador": "Art. 30",
+          "fuente": "F-CD-LINFONAVIT"
+        },
+        {
+          "afirmacion": "Pago a más tardar el día 17",
+          "localizador": "Art. 35",
+          "fuente": "F-CD-LINFONAVIT"
+        },
+        {
+          "afirmacion": "Reglas de la prueba piloto vigentes hasta nuevas disposiciones",
+          "localizador": "Acuerdo Primero",
+          "fuente": "F-SIDOF-5786264"
         }
       ]
     }

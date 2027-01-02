@@ -1,4 +1,4 @@
-# Hallazgos no resueltos por completo y motivos (v0.7.0)
+# Hallazgos no resueltos por completo y motivos (v0.8.0)
 
 No se rechazó ningún hallazgo. R5 (ronda integral final) dejó un bloqueante, R5-001, corregido en v0.5.1 y pendiente de su verificación focalizada. Quedan **cuatro** pendientes, todos clasificados por R5 como **no bloqueantes** (mejoras posteriores):
 
@@ -29,4 +29,4 @@ TEC-019, SEG-005, PRO-003 y QA-002: el auditor no tiene navegador, registro npm 
 
 ## Cobertura temática
 
-Siguen sin cobertura suficiente: IMSS e INFONAVIT (más allá de CEAV), transmisores de dinero, IFPE, CONDUSEF y PROFECO, protección de datos y contribuciones estatales. La cola de investigación (13 líneas activas) lo señala; el titular debe aceptar expresamente este alcance antes de publicar (condición de liberación de R4).
+Siguen sin cobertura suficiente: reportes regulatorios y capital de IFPE, régimen de transmisores de dinero, CONDUSEF y PROFECO, activos virtuales, jurisprudencia y contribuciones estatales. La cola de investigación (10 líneas activas) lo señala; el titular debe aceptar expresamente este alcance antes de publicar (condición de liberación de R4).

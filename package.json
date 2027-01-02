@@ -1,6 +1,6 @@
 {
   "name": "monitor-regulatorio-mexico",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "description": "Monitor público de reformas y obligaciones regulatorias con impacto en 2027 (México). Herramienta informativa; no es asesoría.",
   "type": "module",

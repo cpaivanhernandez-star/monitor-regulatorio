@@ -264,6 +264,94 @@
       "tipo": "verificacion",
       "descripcion": "Pasa a verificada con el Acuerdo de la ANAM.",
       "motivo": "Textos oficiales del DOF del 24/09, 22/12, 30/12 y 31/12/2026."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "SEG-2026-001",
+      "tipo": "alta",
+      "descripcion": "Alta: IMSS: Aviso de Actualización en el ICSOE y Tarjeta de Identificación Patronal Digital.",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "VIV-2025-001",
+      "tipo": "alta",
+      "descripcion": "Alta: INFONAVIT: aportación de 5% y descuentos de crédito que no se suspenden por ausencias ni incapacidades.",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "DAT-2025-001",
+      "tipo": "alta",
+      "descripcion": "Alta: Protección de datos personales: obligaciones vigentes para empresas (ley de 2025).",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "ECO-2026-001",
+      "tipo": "alta",
+      "descripcion": "Alta: Ley de Inversión Extranjera: autorización por seguridad nacional para adquirir más de 49% en sectores sensibles.",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "FIN-2026-001",
+      "tipo": "alta",
+      "descripcion": "Alta: Banxico Circular 16/2026: reglas para suministrar información (fintech, transmisores de dinero y demás entidades).",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "FIN-2018-001",
+      "tipo": "alta",
+      "descripcion": "Alta: Fintech: recursos de clientes separados de los propios y registro por cliente (LRITF).",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "INT-2027-001",
+      "tipo": "alta",
+      "descripcion": "Alta: Partes relacionadas y precios de transferencia: calendario 2027 y reglas renumeradas.",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "FIS-2027-017",
+      "tipo": "alta",
+      "descripcion": "Alta: Estímulos de las regiones fronterizas norte y sur y de combustibles: vigentes hasta el 31/12/2027.",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "FIS-2026-001",
+      "tipo": "alta",
+      "descripcion": "Alta: Estímulo por el sorteo El Buen Fin: acreditamiento de premios contra ISR (vigente hasta el 31/12/2027).",
+      "motivo": "Barrido del índice oficial del DOF 2026 y lectura del texto oficial."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "FIS-2027-011",
+      "tipo": "verificacion",
+      "descripcion": "Decretos del 28/12/2026 sobre estímulos.",
+      "motivo": "Texto oficial del DOF."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.8.0",
+      "registro": "PLD-2026-005",
+      "tipo": "verificacion",
+      "descripcion": "Resolución para SOFOM no reguladas y asesores en inversiones.",
+      "motivo": "Texto oficial del DOF."
     }
   ]
 }

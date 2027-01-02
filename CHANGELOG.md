@@ -2,6 +2,13 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.8.0] — 2027-01-01 (barrido del DOF 2026 y temas sin investigar)
+
+- **Nuevos:** SEG-2026-001 (ICSOE y tarjeta patronal digital), VIV-2025-001 (INFONAVIT), DAT-2025-001 (datos personales), ECO-2026-001 (inversión extranjera), FIN-2026-001 (Circular 16/2026 de Banxico), FIN-2018-001 (segregación de recursos en fintech), INT-2027-001 (precios de transferencia), FIS-2027-017 (regiones fronterizas) y FIS-2026-001 (sorteo El Buen Fin).
+- **Complementos:** FIS-2027-011 (decretos del 28/12/2026) y PLD-2026-005 (SOFOM no reguladas).
+- **Cola:** incorporados PEN-DAT-001, PEN-ECO-001 y PEN-INT-001; parciales PEN-NOM-004 y PEN-USF-001; motivos actualizados con el barrido del índice del DOF.
+- Pruebas: `tests/regresion-v080.test.mjs`.
+
 ## [0.7.0] — 2027-01-01 (pagos digitales sectoriales, formatos PLD, IEPS y ANAM)
 
 - **PAG-2026-007 y PAG-2026-008 (nuevos):** pago digital en gasolineras (CNE) y en peajes federales (SICT), DOF 31/12/2026 vespertino. Actualizados PAG-2026-005 y PAG-2026-001-P3.

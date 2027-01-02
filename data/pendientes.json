@@ -104,13 +104,15 @@
       "materia": "VIV",
       "titulo": "UMI 2027 y parámetros INFONAVIT",
       "descripcion": "Valor de la UMI y efectos de la reforma a la Ley del INFONAVIT en descuentos y aportaciones.",
-      "motivo": "No investigado en esta versión.",
+      "motivo": "Obligaciones patronales de la Ley del INFONAVIT incorporadas en VIV-2025-001. No se localizó el valor de la UMI 2027.",
       "fuente_a_consultar": "https://portalmx.infonavit.org.mx/",
-      "esperado": "Sin fecha confirmada",
+      "esperado": "Falta el valor de la UMI 2027",
       "prioridad": "media",
-      "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
+      "relacionado": [
+        "VIV-2025-001"
+      ],
+      "estado_publicacion": "localizada",
+      "estado_analisis": "parcial",
       "incorporado_en": null
     },
     {
@@ -167,7 +169,7 @@
       "materia": "PAG",
       "titulo": "Disposiciones Banxico/CNBV sobre QR en terminales y homologación de apps",
       "descripcion": "Facultades del art. 19 de la Ley de Economía Digital.",
-      "motivo": "Sin plazo legal; no localizadas.",
+      "motivo": "Barrido del índice del DOF del 1/01/2026 al 1/01/2027: no se localizaron disposiciones de Banxico o CNBV que desarrollen el art. 19.",
       "fuente_a_consultar": "https://www.banxico.org.mx/",
       "esperado": "Sin fecha",
       "prioridad": "media",
@@ -199,12 +201,14 @@
       "materia": "FIN",
       "titulo": "Disposiciones CNBV para IFPE, transmisores de dinero y remesas con efecto en 2027",
       "descripcion": "Autorizaciones, reportes regulatorios, segregación de fondos.",
-      "motivo": "Incorporados los formatos de reporte por Lista de Personas Bloqueadas (DOF 30/12/2026, 5809922 y 5809921) en PLD-2026-005. Autorizaciones, reportes regulatorios y segregación de fondos de la CNBV siguen sin investigar.",
+      "motivo": "Incorporados: formatos PLD (PLD-2026-005), Circular 16/2026 de Banxico (FIN-2026-001) y segregación de recursos con el cambio de la CNBV de julio de 2026 (FIN-2018-001). Faltan las disposiciones completas de reportes regulatorios y capital, y el régimen propio de transmisores de dinero.",
       "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5809922",
-      "esperado": "Formatos PLD incorporados; lo demás sin investigar",
+      "esperado": "Falta el detalle de reportes regulatorios y capital",
       "prioridad": "media",
       "relacionado": [
-        "PLD-2026-005"
+        "PLD-2026-005",
+        "FIN-2026-001",
+        "FIN-2018-001"
       ],
       "estado_publicacion": "localizada",
       "estado_analisis": "parcial",
@@ -215,7 +219,7 @@
       "materia": "FIN",
       "titulo": "Activos virtuales y stablecoins",
       "descripcion": "Estado de la regulación de Banxico para operaciones con activos virtuales.",
-      "motivo": "No investigado en esta versión.",
+      "motivo": "Barrido del índice del DOF del 1/01/2026 al 1/01/2027: no se localizó una disposición de Banxico sobre activos virtuales. El régimen vigente de la LRITF no se ha analizado.",
       "fuente_a_consultar": "https://www.banxico.org.mx/",
       "esperado": "Sin fecha",
       "prioridad": "baja",
@@ -245,13 +249,13 @@
       "materia": "USF",
       "titulo": "Disposiciones CONDUSEF/PROFECO con efecto 2027",
       "descripcion": "Transparencia, contratos de adhesión, comercio electrónico.",
-      "motivo": "No investigado.",
-      "fuente_a_consultar": "https://www.condusef.gob.mx/",
-      "esperado": "Sin fecha",
+      "motivo": "Barrido del índice del DOF del 1/01/2026 al 1/01/2027: (1) PROFECO modificó el registro de contratos de adhesión (DOF 23/12/2026, 5808836) y unificó su formato, pero el DOF remite a una liga cuyo texto no se ha leído; (2) la reforma a la Ley Federal de Protección al Consumidor y a las leyes de seguros (DOF 23/12/2026, 5808800) se dirige a seguros de gastos médicos, fuera de los perfiles del monitor.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5808836",
+      "esperado": "Falta el texto de los lineamientos de PROFECO",
       "prioridad": "baja",
       "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
+      "estado_publicacion": "localizada",
+      "estado_analisis": "parcial",
       "incorporado_en": null
     },
     {
@@ -259,28 +263,28 @@
       "materia": "DAT",
       "titulo": "Protección de datos personales: obligaciones vigentes en 2027",
       "descripcion": "Ley aplicable, autoridad competente, avisos de privacidad, transferencias, biometría.",
-      "motivo": "No investigado.",
-      "fuente_a_consultar": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
-      "esperado": "Sin fecha",
+      "motivo": "Ley vigente leída e incorporada en DAT-2025-001. Reglamento nuevo no localizado.",
+      "fuente_a_consultar": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf",
+      "esperado": "Incorporado el 1/01/2027",
       "prioridad": "media",
       "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
-      "incorporado_en": null
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "DAT-2025-001"
     },
     {
       "id": "PEN-ECO-001",
       "materia": "ECO",
       "titulo": "Inversión extranjera y Secretaría de Economía",
       "descripcion": "Reformas a la LIE y registros con efecto en 2027.",
-      "motivo": "No investigado.",
-      "fuente_a_consultar": "https://www.gob.mx/se",
-      "esperado": "Sin fecha",
+      "motivo": "Decreto DOF 19/11/2026 incorporado en ECO-2026-001. Falta la resolución con el monto del art. 30 Bis.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5804310",
+      "esperado": "Incorporado el 1/01/2027",
       "prioridad": "baja",
       "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
-      "incorporado_en": null
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "ECO-2026-001"
     },
     {
       "id": "PEN-EST-001",
@@ -331,16 +335,16 @@
       "materia": "INT",
       "titulo": "Precios de transferencia y partes relacionadas 2027",
       "descripcion": "Cambios derivados del Paquete 2027 y de la RMF.",
-      "motivo": "No investigado.",
+      "motivo": "Arts. 76 y 76-A LISR y reglas 3.8.x de la RMF 2027 incorporados en INT-2027-001.",
       "fuente_a_consultar": "https://www.sat.gob.mx/",
-      "esperado": "Sin fecha",
+      "esperado": "Incorporado el 1/01/2027",
       "prioridad": "baja",
       "relacionado": [
         "FIS-2027-002"
       ],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
-      "incorporado_en": null
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "INT-2027-001"
     },
     {
       "id": "PEN-CNT-001",

@@ -639,6 +639,182 @@
       "fecha_consulta": "2027-01-01",
       "localizador": "Apartados A y B",
       "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5807551",
+      "emisor": "IMSS / DOF",
+      "titulo": "Acuerdo ACDO.AS2.HCT.241126/352.P.DIR: modificación a los Lineamientos del artículo 15 A de la Ley del Seguro Social (ICSOE)",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807551",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-14",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Punto Quinto; lineamientos 2, 4.2, 5.1 a 5.10, 8.1 y 11.1",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5798132",
+      "emisor": "IMSS / DOF",
+      "titulo": "Acuerdo ACDO.AS2.HCT.310826/238.P.DIR: Tarjeta de Identificación Patronal Digital en el Buzón IMSS",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5798132",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-09-08",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Puntos Primero, Segundo y Séptimo; Anexo I",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-CD-LINFONAVIT",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Ley del INFONAVIT (texto vigente; última reforma DOF 21-02-2025)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2025-02-21",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 29, 30 y 35",
+      "alcance_probatorio": "oficial_compilacion"
+    },
+    {
+      "id": "F-SIDOF-5786264",
+      "emisor": "INFONAVIT / DOF",
+      "titulo": "Aviso de ampliación de vigencia de las Reglas de la prueba piloto de plataformas digitales",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5786264",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-04-29",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Acuerdo Primero",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-CD-LFPDPPP",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Ley Federal de Protección de Datos Personales en Posesión de los Particulares (texto vigente; última reforma DOF 14-11-2025)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2025-03-20",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 7, 8, 14 a 19, 29, 31, 35, 36, 58 y 59",
+      "alcance_probatorio": "oficial_compilacion"
+    },
+    {
+      "id": "F-SIDOF-5804310",
+      "emisor": "DOF",
+      "titulo": "Decreto de reforma a la Ley de Inversión Extranjera (seguridad nacional)",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5804310",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-11-19",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 28, 30 Bis a 30 Sexies y 38; transitorios Primero a Cuarto",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5807956",
+      "emisor": "CNIE / DOF",
+      "titulo": "Resolución General: monto del valor total de los activos del artículo 9o. de la Ley de Inversión Extranjera",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807956",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-17",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Único; transitorios",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5807436",
+      "emisor": "Banco de México / DOF",
+      "titulo": "Circular 16/2026: Reglas para el Suministro de Información al Banco de México",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807436",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-11",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Reglas 1, 4.7 y 4.10; Anexo 1; transitorias Primera a Quinta",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-CD-LRITF",
+      "emisor": "Cámara de Diputados — Secretaría de Servicios Parlamentarios",
+      "titulo": "Ley para Regular las Instituciones de Tecnología Financiera (texto vigente; última reforma DOF 14-11-2025)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2018-03-09",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 11, 25, 29, 45 a 47, 54 y 57",
+      "alcance_probatorio": "oficial_compilacion"
+    },
+    {
+      "id": "F-SIDOF-5792667",
+      "emisor": "CNBV / DOF",
+      "titulo": "Resolución que modifica las Disposiciones aplicables a las instituciones de tecnología financiera",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5792667",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-07-06",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 15 y 15 Bis; Anexo 21; transitorios",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809123",
+      "emisor": "DOF",
+      "titulo": "Decreto que modifica los estímulos fiscales de las regiones fronterizas norte y sur y los de combustibles",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809123",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-28",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Artículos Primero a Quinto y transitorio Único (edición vespertina)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809119",
+      "emisor": "DOF",
+      "titulo": "Decreto que modifica los estímulos del Plan México, del Istmo de Tehuantepec y de Progreso I y Mérida I",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809119",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-28",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Artículos Primero a Tercero; transitorios (edición vespertina)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809117",
+      "emisor": "DOF",
+      "titulo": "Decreto que modifica los estímulos en los Polos de Desarrollo Económico para el Bienestar",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809117",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-28",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Artículo Único; transitorios (edición vespertina)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809118",
+      "emisor": "DOF",
+      "titulo": "Decreto de beneficios fiscales en los Polos de Desarrollo de Economía Circular para el Bienestar",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809118",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-28",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 1 a 9; transitorios (edición vespertina)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5799957",
+      "emisor": "DOF",
+      "titulo": "Decreto de estímulos fiscales para incentivar el uso de medios de pago electrónicos (sorteo El Buen Fin)",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5799957",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-09-30",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Artículos Primero a Octavo; transitorio Único",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809923",
+      "emisor": "UIF / DOF",
+      "titulo": "Resolución que reforma y adiciona el formato de reporte de las SOFOM no reguladas y los asesores en inversiones",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809923",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-30",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Art. 2, Anexo 3 y transitorios",
+      "alcance_probatorio": "oficial_texto_publicado"
     }
   ]
 }
