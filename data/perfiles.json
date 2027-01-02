@@ -298,6 +298,24 @@
       "nombre": "Está obligada u optó por dictaminar sus estados financieros (art. 32-A CFF)",
       "default": null,
       "tipo": "condicion"
+    },
+    {
+      "id": "permisionario_gasolinas",
+      "nombre": "Es titular de un permiso de expendio al público de gasolinas y diésel",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "concesionario_peaje",
+      "nombre": "Es concesionaria de un camino o puente federal con cobro de peaje",
+      "default": null,
+      "tipo": "condicion"
+    },
+    {
+      "id": "pld_reregistro",
+      "nombre": "Se registró antes del 1/02/2027 como agencia aduanal, despachante sin agente, fideicomiso u otra figura jurídica",
+      "default": null,
+      "tipo": "condicion"
     }
   ],
   "filtros_adicionales": {

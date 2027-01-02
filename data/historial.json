@@ -208,6 +208,62 @@
       "tipo": "verificacion",
       "descripcion": "Plazo de seis meses para garantizar en el recurso de revocación.",
       "motivo": "Texto literal de la LIF 2027, la RMF 2027 y sus anexos 2 y 5."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.7.0",
+      "registro": "PAG-2026-007",
+      "tipo": "alta",
+      "descripcion": "Alta: pago digital en gasolineras (CNE).",
+      "motivo": "Textos oficiales del DOF del 24/09, 22/12, 30/12 y 31/12/2026."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.7.0",
+      "registro": "PAG-2026-008",
+      "tipo": "alta",
+      "descripcion": "Alta: pago digital en peajes federales (SICT).",
+      "motivo": "Textos oficiales del DOF del 24/09, 22/12, 30/12 y 31/12/2026."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.7.0",
+      "registro": "PAG-2026-005",
+      "tipo": "verificacion",
+      "descripcion": "Disposiciones sectoriales emitidas; también en PAG-2026-001-P3.",
+      "motivo": "Textos oficiales del DOF del 24/09, 22/12, 30/12 y 31/12/2026."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.7.0",
+      "registro": "PLD-2026-004",
+      "tipo": "alta",
+      "descripcion": "Alta: formatos de la LFPIORPI; fechas en PLD-2026-002-P2 y PLD-2026-003-P11.",
+      "motivo": "Textos oficiales del DOF del 24/09, 22/12, 30/12 y 31/12/2026."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.7.0",
+      "registro": "PLD-2026-005",
+      "tipo": "alta",
+      "descripcion": "Alta: formatos por Lista de Personas Bloqueadas.",
+      "motivo": "Textos oficiales del DOF del 24/09, 22/12, 30/12 y 31/12/2026."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.7.0",
+      "registro": "FIS-2027-016",
+      "tipo": "alta",
+      "descripcion": "Alta: cuotas del IEPS 2027.",
+      "motivo": "Textos oficiales del DOF del 24/09, 22/12, 30/12 y 31/12/2026."
+    },
+    {
+      "fecha": "2027-01-01",
+      "version": "0.7.0",
+      "registro": "ADU-2026-001",
+      "tipo": "verificacion",
+      "descripcion": "Pasa a verificada con el Acuerdo de la ANAM.",
+      "motivo": "Textos oficiales del DOF del 24/09, 22/12, 30/12 y 31/12/2026."
     }
   ]
 }

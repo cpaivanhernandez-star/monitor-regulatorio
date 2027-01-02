@@ -14,10 +14,11 @@ test('v0.5.6: umbral vigente de 30% para actos del SAT, con la reforma del 31/12
   assert.ok(e.length >= 4 && e.every((x) => x.fuente === 'F-SIDOF-5809989'));
   assert.ok(!e.some((x) => /50%/.test(x.afirmacion)));
 });
-test('v0.5.6: ADU-2026-001 en revisión mientras falten las disposiciones de la ANAM', () => {
+test('v0.5.6: ADU-2026-001 solo se verifica con evidencia de la ANAM (v0.7.0)', () => {
   const r = R('ADU-2026-001');
-  assert.equal(r.estado_verificacion, 'requiere_revision');
-  assert.ok(r.elementos_pendientes.some((e) => e.alcance === 'sustantivo' && /ANAM/.test(e.descripcion)));
+  // v0.7.0: antes se exigía la revisión; ahora, que la verificación se apoye en el Acuerdo de la ANAM.
+  assert.equal(r.estado_verificacion, 'verificada');
+  assert.ok(r.evidencia.filter((e) => e.fuente === 'F-SIDOF-5810082').length >= 4);
 });
 test('v0.5.6: FIS-2027-001 incorpora las reglas 3.9.1 a 3.9.4 y ya no espera la RMF', () => {
   const r = R('FIS-2027-001');

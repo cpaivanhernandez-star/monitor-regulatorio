@@ -1,4 +1,4 @@
-# Hallazgos no resueltos por completo y motivos (v0.5.8)
+# Hallazgos no resueltos por completo y motivos (v0.7.0)
 
 No se rechazó ningún hallazgo. R5 (ronda integral final) dejó un bloqueante, R5-001, corregido en v0.5.1 y pendiente de su verificación focalizada. Quedan **cuatro** pendientes, todos clasificados por R5 como **no bloqueantes** (mejoras posteriores):
 
@@ -19,15 +19,14 @@ TEC-019, SEG-005, PRO-003 y QA-002: el auditor no tiene navegador, registro npm 
 
 ## Datos que siguen pendientes por publicaciones o cotejos externos
 
-- **ADU-2026-001 (en revisión):** las reglas para actos del SAT ya están cotejadas (regla 3.7.37 reformada, DOF 31/12/2026: 30%); faltan las disposiciones de la ANAM para sus propios actos, no localizadas al 31/12/2026.
 - **FIS-2027-002 y FIS-2027-005:** verificados en v0.5.3.
 - **Lineamientos de los estímulos fiscales (FIS-2027-011):** las autoridades tienen hasta el 31/01/2027 para emitirlos.
-- **UMA 2027 e ISN Nuevo León 2027:** sin publicación verificada; parámetros sin valor.
+- **UMA 2027 e ISN Nuevo León 2027:** sin publicación verificada; parámetros sin valor. Según prensa, el paquete estatal seguía sin publicarse al 31/12/2026.
 - **ISR de nómina 2027:** simulador habilitado con las tarifas del Anexo 8 y el subsidio para el empleo. Desde febrero depende de la UMA 2027, que captura el usuario hasta que el INEGI la publique. No cubre pagos catorcenales, exenciones ni ajuste anual.
-- **RMF 2027:** comparada regla por regla con la de 2026 en el alcance autorizado. Faltan los anexos distintos del 5 y del 8 y las fichas del Anexo 2 distintas de la 9/LIF.
-- **IEPS 2027:** acuerdo de cuotas publicado el 22/12/2026 (5808344) sin texto legible en SIDOF; no se incorporan montos.
+- **RMF 2027:** comparada regla por regla con la de 2026 en el alcance autorizado. Faltan los anexos distintos del 1, 5 y 8 y las fichas del Anexo 2 distintas de la 9/LIF.
+- **Pago digital en gasolineras y peajes (PAG-2026-007 y 008):** los acuerdos no fijan la fecha en que termina la transición.
 - **Mejoras a las NIF 2027:** promulgadas (carta del 11/12/2026); falta el texto definitivo del CINIF o el Libro NIF 2027.
 
 ## Cobertura temática
 
-Siguen sin cobertura suficiente: IMSS e INFONAVIT (más allá de CEAV), transmisores de dinero, IFPE, CONDUSEF y PROFECO, protección de datos y contribuciones estatales. La cola de investigación (15 líneas activas) lo señala; el titular debe aceptar expresamente este alcance antes de publicar (condición de liberación de R4).
+Siguen sin cobertura suficiente: IMSS e INFONAVIT (más allá de CEAV), transmisores de dinero, IFPE, CONDUSEF y PROFECO, protección de datos y contribuciones estatales. La cola de investigación (13 líneas activas) lo señala; el titular debe aceptar expresamente este alcance antes de publicar (condición de liberación de R4).

@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "generado": "2026-12-31T23:08:25.262Z",
+  "version": "0.7.0",
+  "generado": "2027-01-02T00:41:49.595Z",
   "node": "v22.23.5",
   "revision": false,
   "herramientas": {
@@ -10,15 +10,15 @@
   "ofuscado": true,
   "salida": {
     "archivo": "monitor-regulatorio-2027.html",
-    "sha256": "06a2e454c445e20dbf4f5ea808814bc6d7f6b074f6d968d0a6c5fcf3c9c23c80",
-    "bytes": 565327
+    "sha256": "3aa7b6cb8a5f111068b039ecedbe0db344e0de6bdf966f3bf03fa6d14cc58cac",
+    "bytes": 611421
   },
   "csp_script_src": [
-    "'sha256-33cqvLQBdi6569SCQKHOhgytVP4eBGwuXffF934SOA4='",
-    "'sha256-Xb42xgxnfQ7we6bi/RKWRa+nsqP45hQ7SO7Rk/nAZzI='"
+    "'sha256-Q6vzSdfriZIiaTKNOyX4N3JRF0MS1TMGWTb0QwWW9Lw='",
+    "'sha256-o67aGPbFXKU9CCrQBiFf/4wJv6q5MLvqqaZgbI0ZIko='"
   ],
   "fuentes": {
-    "index.html": "6bbd5dcec535ffd55cda7ae56aa294c9ef6a429818180bc2350b581cc0bdb406",
+    "index.html": "c61ba93b943b3d8aba0b84495a117698480afffdf4cacdab9cb4bd6902a0257b",
     "css/styles.css": "d6c667e1670cab5622b221b5673edfa282ad287c4fa4e4e7109a59e0429ce1be",
     "js/app.js": "adc77457a30fef43265db6bf2144291a9d01574d91af3083b282e81699d06b54",
     "js/calc.js": "e774d4f0727a7dec9657049cd4dfcd8d5a3ea1eb5437995f150c61c8712a7749",
@@ -30,11 +30,11 @@
     "js/simuladores.js": "8896e38ffb72adcb3973f8aa4c936cbfaf354d2471209e16941342849b0bc20d",
     "js/util.js": "3b4699bd1cf99c36b6373bd31be515195755354eb967d6d7b078575f368564f8",
     "js/vistas.js": "128f0c27f608b93639dd2f5968456d1a7e02c8e9521ca1a802b4de43dbc4e995",
-    "data/reformas.json": "2238a623d87a71e7898a084e639e8a4661be986ebe9e3854c139ce13128ed64c",
-    "data/pendientes.json": "b1869b86e9625a24a36049667c4efa03948402b22431e72563eb5fe6e4ee0818",
-    "data/fuentes.json": "11d84d7cc0f1f942c334b2992d6ff08cad2060597ee3bb6103af61e3d3394c51",
-    "data/perfiles.json": "93e53d17d498bb8e38564225bd5f5c000522574d3e80159458bb79fa5d94eb97",
-    "data/parametros.json": "8bc20bc7ba7bd0768d52b4041306085311678668928edd1bc339641f56a39194",
-    "data/historial.json": "1667b1b8763a430e42923d11ae1e093c97574835ed94180ac1c04adae31bae02"
+    "data/reformas.json": "07416b98a35919d996dd5af8a47594fa888c879fb4f41e56b967a03c90dc02e5",
+    "data/pendientes.json": "3722312b5477c8b54bb01b563e3723449d7b0f6e25b9327d1d5939b248381f0b",
+    "data/fuentes.json": "d52ae7710ae074852623d44291e0466cd3a26fc07954deddd3d363fed2d77df5",
+    "data/perfiles.json": "ce127917ee9f3015ea53a2089ed2a4933dbc982548bd7ad5cd373b006f21a04c",
+    "data/parametros.json": "81a784ffedddfbbd17a5bdbceb977a19cc290ad004be89ca9b3048f88efa481b",
+    "data/historial.json": "5a6893dfff6b719bf91974ab223046d2cf08141825f1dc841e83f35c6041cf53"
   }
 }

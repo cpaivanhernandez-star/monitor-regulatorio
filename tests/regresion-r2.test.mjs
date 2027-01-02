@@ -189,8 +189,8 @@ test('R2-001: FIS-2027-009 usa el texto legal ("parte efectivamente recibida u o
 });
 test('R2-002: ADU-2026-001 en revisión; el plazo de la autoridad no se asigna al importador; multas del art. 185 acotadas', () => {
   const r = R('ADU-2026-001');
-  // v0.5.6: vuelve a revisión (expectativa original): la regla 3.7.37 reformada remite a disposiciones de la ANAM no localizadas.
-  assert.equal(r.estado_verificacion, 'requiere_revision');
+  // v0.7.0: expectativa de revisión superada con el Acuerdo de la ANAM (DOF 31/12/2026, SIDOF 5810082).
+  assert.equal(r.estado_verificacion, 'verificada');
   const p1 = r.plazos.find((p) => p.id === 'ADU-2026-001-P1');
   assert.equal(p1.naturaleza, 'autoridad'); assert.deepEqual(p1.perfiles, []);
   assert.match(r.despues, /solo para hidrocarburos y petrolíferos/);

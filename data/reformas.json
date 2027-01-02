@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
-  "fecha_corte": "2026-12-31",
-  "fecha_cotejo": "2026-12-31",
+  "fecha_corte": "2027-01-01",
+  "fecha_cotejo": "2027-01-01",
   "reformas": [
     {
       "id": "ADU-2026-001",
@@ -34,7 +34,7 @@
           "id": "ADU-2026-001-P1",
           "tipo": "presentacion",
           "fecha": "2026-12-31",
-          "descripcion": "Autoridades aduaneras: publicar en el DOF las disposiciones de aplicación del art. 151 fr. VII",
+          "descripcion": "Autoridades aduaneras: publicar en el DOF las disposiciones de aplicación del art. 151 fr. VII. Cumplido: RGCE 2027 y su primera modificación (SAT) y Acuerdo de la ANAM (DOF 31/12/2026).",
           "fundamento": "Transitorio Segundo",
           "sujetos": "Autoridades aduaneras",
           "condicion": null,
@@ -63,14 +63,31 @@
           "naturaleza": "vigencia",
           "condiciones": [],
           "continua": false
+        },
+        {
+          "id": "ADU-2026-001-P3",
+          "tipo": "presentacion",
+          "fecha": null,
+          "descripcion": "Registrarse en el Buzón ANAM para recibir copia de los avisos del PRAC: 90 días naturales desde el 1/01/2027",
+          "fundamento": "Acuerdo de la ANAM, transitorio Tercero",
+          "sujetos": "Personas importadoras",
+          "condicion": "Plazo en días naturales; no se fija fecha exacta porque el texto no precisa el cómputo",
+          "fuente": "F-SIDOF-5810082",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Acuerdo de la ANAM, transitorio Tercero",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
         }
       ],
-      "estado_juridico": "publicada",
-      "estado_verificacion": "requiere_revision",
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
-      "despues": "Art. 144 fr. XII: comprobación de oficio si el valor declarado es menor al de transacción de mercancías idénticas o similares. Art. 151 fr. VII: embargo precautorio por esa diferencia (arts. 72 y 73), aplicable a las mercancías y conforme al procedimiento que determinen las autoridades aduaneras (transitorio Segundo). RGCE 2027, regla 3.7.37 (reformada, DOF 31/12/2026, vigente desde el 1/01/2027), actos del SAT: capítulos 50 a 64 de la TIGIE sin porcentaje mínimo; demás mercancías, cuando el valor declarado sea inferior en 30% o más (el texto original del 29/12/2026 decía 50%) al de transacción de mercancías idénticas o similares (arts. 72 y 73); antes del procedimiento de los arts. 150, 151 y 153 el SAT cuenta con diez días, desde el día siguiente a la notificación de la orden y salvo causas debidamente justificadas, para determinar el valor inferior; la autoridad aduanera debe certificar los documentos de donde obtuvo la información. Actos de la ANAM: se estará a las disposiciones que emita la ANAM (fracción II). Regla 3.7.36: la sustitución del embargo (mercancías no sujetas a precios estimados) se hace por depósito en cuentas aduaneras de garantía o en efectivo, con las fichas 150/LA o 151/LA del Anexo 2. Art. 154: si la diferencia es menor a 20% el embargo puede sustituirse por depósito en efectivo o en cuentas aduaneras de garantía; si es de 20% o más, solo por depósito en efectivo, en ambos casos en 10 días hábiles (mercancías no sujetas a precios estimados). Art. 177 fr. XII: infracción cuando, con facultades de comprobación, se detecta que quien importa bajo un régimen que permite determinar contribuciones sin pagarlas declaró un valor 20% o más inferior y omitió total o parcialmente impuestos al comercio exterior o cuotas compensatorias. Art. 185 fr. I a III: se añade, solo para hidrocarburos y petrolíferos, una multa de 50% a 100% del valor comercial en las infracciones de esas fracciones.",
-      "resumen": "Reforma publicada el 23/10/2026 (vespertina), vigente desde el 1/01/2027. Las disposiciones del art. 151 fr. VII que ordenaba el transitorio Segundo se publicaron, para los actos del SAT, en las RGCE 2027 (DOF 29/12/2026) y su Primera Resolución de Modificaciones (DOF 31/12/2026): el embargo por valor inferior procede para las mercancías de los capítulos 50 a 64 de la TIGIE sin porcentaje mínimo, y para las demás cuando el valor declarado sea inferior en 30% o más. Los actos de la ANAM se rigen por las disposiciones que esta emita, no localizadas al 31/12/2026. Las multas del art. 185 no son universales: aplican a las infracciones tipificadas en sus fracciones I a III y solo con hidrocarburos y petrolíferos.",
+      "despues": "Art. 144 fr. XII: comprobación de oficio si el valor declarado es menor al de transacción de mercancías idénticas o similares. Art. 151 fr. VII: embargo precautorio por esa diferencia (arts. 72 y 73), aplicable a las mercancías y conforme al procedimiento que determinen las autoridades aduaneras (transitorio Segundo). RGCE 2027, regla 3.7.37 (reformada, DOF 31/12/2026, vigente desde el 1/01/2027), actos del SAT: capítulos 50 a 64 de la TIGIE sin porcentaje mínimo; demás mercancías, cuando el valor declarado sea inferior en 30% o más (el texto original del 29/12/2026 decía 50%) al de transacción de mercancías idénticas o similares (arts. 72 y 73); antes del procedimiento de los arts. 150, 151 y 153 el SAT cuenta con diez días, desde el día siguiente a la notificación de la orden y salvo causas debidamente justificadas, para determinar el valor inferior; la autoridad aduanera debe certificar los documentos de donde obtuvo la información. Actos de la ANAM (Acuerdo DOF 31/12/2026, vigente desde el 1/01/2027): el embargo procede, sin porcentaje mínimo, para las fracciones de su Anexo I (capítulos 50 a 65 y fracciones de madera, muebles, llantas, cerámica, candados, bicicletas, cierres, lápices, encendedores y otras); para las demás, cuando el valor declarado sea inferior en 30% o más. Antes del embargo, la persona importadora puede regularizarse durante el reconocimiento aduanero con el PRAC: recibe un aviso por el Buzón ANAM, se adhiere por escrito, paga diferencias y multas (con las disminuciones del art. 199) y firma un acuerdo que concluye sin iniciar el procedimiento administrativo. Solo aplica a importación definitiva, depósito fiscal y rectificaciones, si no hay otra causal de embargo. La sustitución del embargo se pide por el Buzón ANAM en diez días hábiles desde la notificación del inicio; la autoridad tiene tres meses para resolver. Regla 3.7.36: la sustitución del embargo (mercancías no sujetas a precios estimados) se hace por depósito en cuentas aduaneras de garantía o en efectivo, con las fichas 150/LA o 151/LA del Anexo 2. Art. 154: si la diferencia es menor a 20% el embargo puede sustituirse por depósito en efectivo o en cuentas aduaneras de garantía; si es de 20% o más, solo por depósito en efectivo, en ambos casos en 10 días hábiles (mercancías no sujetas a precios estimados). Art. 177 fr. XII: infracción cuando, con facultades de comprobación, se detecta que quien importa bajo un régimen que permite determinar contribuciones sin pagarlas declaró un valor 20% o más inferior y omitió total o parcialmente impuestos al comercio exterior o cuotas compensatorias. Art. 185 fr. I a III: se añade, solo para hidrocarburos y petrolíferos, una multa de 50% a 100% del valor comercial en las infracciones de esas fracciones.",
+      "resumen": "Reforma publicada el 23/10/2026 (vespertina), vigente desde el 1/01/2027. Las disposiciones del art. 151 fr. VII que ordenaba el transitorio Segundo se publicaron, para los actos del SAT, en las RGCE 2027 (DOF 29/12/2026) y su Primera Resolución de Modificaciones (DOF 31/12/2026): el embargo por valor inferior procede para las mercancías de los capítulos 50 a 64 de la TIGIE sin porcentaje mínimo, y para las demás cuando el valor declarado sea inferior en 30% o más. Las disposiciones de la ANAM (DOF 31/12/2026, vespertina) usan el mismo umbral de 30%, con su propia lista de fracciones sin porcentaje mínimo, y crean un procedimiento voluntario de regularización previo al embargo (PRAC). Las multas del art. 185 no son universales: aplican a las infracciones tipificadas en sus fracciones I a III y solo con hidrocarburos y petrolíferos.",
       "sujetos": [
         "Importadores",
         "Operadores de comercio exterior"
@@ -103,8 +120,9 @@
       ],
       "acciones": [
         "Revisar soporte de valor en aduana",
-        "Comparar valores declarados contra el umbral de 30% (actos del SAT)",
-        "Vigilar las disposiciones que emita la ANAM"
+        "Comparar valores declarados contra el umbral de 30% y verificar si la fracción está en el Anexo I de la ANAM",
+        "Registrarse en el Buzón ANAM para recibir copia de los avisos",
+        "Definir con el agente aduanal quién decide la adhesión al PRAC: el agente no puede hacerlo por la importadora sin facultades"
       ],
       "responsables_sugeridos": [
         "Comercio exterior",
@@ -115,19 +133,15 @@
         "F-SIDOF-5802077",
         "F-CD-LADUA-2026",
         "F-SIDOF-5809155",
-        "F-SIDOF-5809989"
+        "F-SIDOF-5809989",
+        "F-SIDOF-5810082"
       ],
-      "fecha_ultima_verificacion": "2026-12-31",
-      "observaciones": "Art. 185 cotejado el 07/12/2026 contra el texto vigente (Cámara de Diputados). Regla 3.7.37 cotejada el 31/12/2026 en su texto original y en el reformado (SIDOF 5809989). Sigue en revisión porque la ANAM no ha emitido, o no se localizaron, sus disposiciones. La v0.5.5 mostró 50% por basarse en el texto original; corregido en v0.5.6.",
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Art. 185 cotejado el 07/12/2026 con el texto vigente. Regla 3.7.37 cotejada en su texto original y en el reformado. Acuerdo de la ANAM leído completo el 1/01/2027; su Anexo I no se transcribe: verificar cada fracción (y NICO en el apartado C). Los procedimientos iniciados hasta el 31/12/2026 siguen con las reglas anteriores.",
       "impacto": 3,
       "conflictos": [],
       "opinion": null,
-      "elementos_pendientes": [
-        {
-          "descripcion": "Disposiciones de la ANAM sobre el embargo del art. 151 fr. VII para sus propios actos (regla 3.7.37, fr. II; transitorio Segundo del decreto).",
-          "alcance": "sustantivo"
-        }
-      ],
+      "elementos_pendientes": [],
       "historial": [
         {
           "fecha": "2026-12-06",
@@ -153,6 +167,11 @@
           "fecha": "2026-12-31",
           "tipo": "correccion",
           "descripcion": "Umbral corregido de 50% a 30% por la reforma a la regla 3.7.37 (DOF 31/12/2026). Vuelve a revisión: faltan las disposiciones de la ANAM."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Acuerdo de la ANAM (DOF 31/12/2026, SIDOF 5810082) cotejado: se cierra el elemento sustantivo pendiente y pasa a verificada."
         }
       ],
       "evidencia": [
@@ -190,6 +209,31 @@
           "afirmacion": "Vigencia desde el 1/01/2027",
           "localizador": "Transitorio Único",
           "fuente": "F-SIDOF-5809989"
+        },
+        {
+          "afirmacion": "Embargo sin porcentaje mínimo para las fracciones del Anexo I",
+          "localizador": "Disposición Tercera",
+          "fuente": "F-SIDOF-5810082"
+        },
+        {
+          "afirmacion": "Demás mercancías: 30% o más",
+          "localizador": "Disposición Cuarta",
+          "fuente": "F-SIDOF-5810082"
+        },
+        {
+          "afirmacion": "PRAC: voluntario, durante el reconocimiento y antes de la orden de embargo",
+          "localizador": "Disposiciones Quinta a Vigésima",
+          "fuente": "F-SIDOF-5810082"
+        },
+        {
+          "afirmacion": "Sustitución del embargo: solicitud en diez días hábiles; resolución en tres meses",
+          "localizador": "Disposiciones Vigésima Tercera a Trigésima Novena",
+          "fuente": "F-SIDOF-5810082"
+        },
+        {
+          "afirmacion": "Vigencia 1/01/2027; procedimientos anteriores con reglas previas",
+          "localizador": "Transitorios Primero y Segundo",
+          "fuente": "F-SIDOF-5810082"
         }
       ]
     },
@@ -226,7 +270,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "norma_contable",
       "antes": "NIC 1 Presentación de estados financieros",
@@ -354,7 +398,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "norma_contable",
       "antes": null,
@@ -462,7 +506,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "norma_contable",
       "antes": "Segunda edición (2015) de la NIIF para las PYMES",
@@ -727,7 +771,7 @@
           "continua": true
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Sin límite global a las deducciones autorizadas del Título II ni a la amortización de pérdidas fiscales de ejercicios anteriores (salvo límites específicos de cada concepto).",
@@ -984,7 +1028,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
@@ -1221,7 +1265,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Régimen opcional para grupos de sociedades (arts. 59 a 71 LISR) con diferimiento de impuesto.",
@@ -1390,7 +1434,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "obligacion_recurrente",
       "antes": null,
@@ -1580,7 +1624,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
@@ -1708,7 +1752,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
@@ -1855,7 +1899,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
@@ -1984,7 +2028,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
@@ -2091,7 +2135,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
@@ -2224,7 +2268,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": null,
@@ -2386,7 +2430,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Estímulos similares en decretos del Ejecutivo: Istmo (05/06/2023), Progreso I y Mérida I (28/06/2024), Plan México (21/01/2025), Polos de Desarrollo Económico (22/05/2025) y economía circular (04/07/2025). Quien ya los aplica o inició trámites continúa con ellos hasta su conclusión (apartado C, fr. V a VIII).",
@@ -2633,7 +2677,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "RMF 2026 y sus modificaciones: sin plazo especial de balanza para quien dictamina; certificación de pasivos sin desglose de intereses e IVA; retención diaria opcional sobre intereses de 0.00247%.",
@@ -2688,9 +2732,10 @@
       "sanciones": [],
       "fuentes": [
         "F-SIDOF-5809324",
-        "F-SAT-RMF2026-COMP"
+        "F-SAT-RMF2026-COMP",
+        "F-SAT-RMF2027-A1"
       ],
-      "fecha_ultima_verificacion": "2026-12-31",
+      "fecha_ultima_verificacion": "2027-01-01",
       "observaciones": "Comparación automatizada del texto de 1,088 reglas (RMF 2026 compilada a su tercera modificación, más la cuarta y la quinta) y lectura directa de las reglas citadas. No sustituye la lectura de la RMF completa.",
       "impacto": 3,
       "conflictos": [],
@@ -2700,12 +2745,17 @@
           "fecha": "2026-12-31",
           "tipo": "alta",
           "descripcion": "Alta con la comparación RMF 2026 contra RMF 2027, en el alcance autorizado por el titular."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Revisado el Anexo 1 (formas oficiales)."
         }
       ],
       "vigencia_verificada": true,
       "elementos_pendientes": [
         {
-          "descripcion": "Anexos de la RMF 2027 distintos del 5 y del 8, y fichas del Anexo 2 distintas de la 9/LIF, sin analizar.",
+          "descripcion": "Anexos de la RMF 2027 distintos del 1, 5 y 8, y fichas del Anexo 2 distintas de la 9/LIF, sin analizar.",
           "alcance": "accesorio"
         }
       ],
@@ -2764,6 +2814,11 @@
           "afirmacion": "Texto anterior: tasa diaria de 0.00247%; sin plazo especial de balanza para quien dictamina; partes relacionadas en 3.9.x",
           "localizador": "Reglas 3.5.4, 2.8.1.6 y Capítulo 3.9 de la RMF 2026",
           "fuente": "F-SAT-RMF2026-COMP"
+        },
+        {
+          "afirmacion": "Formas oficiales aprobadas para 2027; no crea obligaciones nuevas",
+          "localizador": "Apartados A y B",
+          "fuente": "F-SAT-RMF2027-A1"
         }
       ]
     },
@@ -2858,7 +2913,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Programa equivalente en la LIF 2026 y el Capítulo 9.2 de la RMF 2026.",
@@ -3102,7 +3157,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "reforma_nueva",
       "antes": "Los recursos se gravan conforme a las reglas generales de la LISR.",
@@ -3264,7 +3319,7 @@
           "continua": false
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "parametro",
       "antes": "Cantidades del Anexo 5 de la RMF 2026.",
@@ -3437,6 +3492,134 @@
           "afirmacion": "Conductas que sanciona cada fracción",
           "localizador": "Arts. 81, 83, 84-M y 86-C",
           "fuente": "F-CD-CFF-2026"
+        }
+      ]
+    },
+    {
+      "id": "FIS-2027-016",
+      "titulo": "Cuotas del IEPS 2027: combustibles, bebidas saborizadas y cigarros (Acuerdo 189/2026)",
+      "materias": [
+        "FIS"
+      ],
+      "autoridades": [
+        "SHCP",
+        "SAT"
+      ],
+      "ordenamiento": "Ley del IEPS",
+      "articulos": [
+        "2o. fr. I, incisos C), D), G) y H)",
+        "2o.-A"
+      ],
+      "transitorios": [
+        "Único"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vigencia": "2027-01-01",
+      "plazos": [
+        {
+          "id": "FIS-2027-016-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-01-01",
+          "descripcion": "Entran en vigor las cuotas actualizadas del IEPS",
+          "fundamento": "Transitorio Único",
+          "sujetos": "Contribuyentes del IEPS",
+          "condicion": null,
+          "fuente": "F-SIDOF-5808625",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Único",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "vigente",
+      "estado_verificacion": "verificada",
+      "tipo": "parametro",
+      "antes": "Cuotas 2026 (acuerdo del 22/12/2025 y decreto del 7/11/2025).",
+      "despues": "Por litro: gasolina menor a 91 octanos $6.9593; de 91 octanos o más $5.8768; diésel $7.6483; combustibles no fósiles $5.8768; bebidas con azúcares añadidos $3.2010; con edulcorantes añadidos $1.5580. Cuotas del art. 2o.-A, en centavos por litro: 61.4276, 74.9531 y 50.9811, respectivamente para ambas gasolinas y diésel. Combustibles fósiles del inciso H): diez cuotas en el artículo Cuarto. Cigarros: $0.9197 por unidad en 2027.",
+      "resumen": "El factor de actualización para 2027 es 1.0387. Aplica a combustibles, bebidas saborizadas y cuotas para entidades federativas. La cuota de cigarros no se actualiza con ese factor: sigue el calendario del decreto de 2025.",
+      "sujetos": [
+        "Contribuyentes del IEPS por esos productos"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "comercio",
+          "tipo": "condicionada",
+          "condicion": "Solo si es contribuyente del IEPS por combustibles, bebidas saborizadas o tabacos",
+          "fundamento": "Acuerdo 189/2026",
+          "explicacion": "Para los demás es un componente del precio.",
+          "supuestos": []
+        },
+        {
+          "perfil": "pm_general",
+          "tipo": "condicionada",
+          "condicion": "Solo si es contribuyente del IEPS por esos productos",
+          "fundamento": "Acuerdo 189/2026",
+          "explicacion": "Verificar objeto y sujeto en la LIEPS.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Precio de combustibles y bebidas"
+      ],
+      "acciones": [
+        "Actualizar las cuotas en facturación y costos"
+      ],
+      "responsables_sugeridos": [
+        "Fiscal",
+        "Costos"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5808625"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Son cuotas sin el estímulo que la SHCP publica periódicamente para combustibles. SIDOF registra el acuerdo con el código 5808625. CFF, LIVA y LIEPS no tienen reforma de ley para 2027 según el listado de la Cámara de Diputados consultado el 31/12/2026.",
+      "impacto": 2,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura completa del Acuerdo 189/2026; cierra PEN-FIS-003."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Factor 1.0387",
+          "localizador": "Artículo Primero",
+          "fuente": "F-SIDOF-5808625"
+        },
+        {
+          "afirmacion": "Combustibles automotrices",
+          "localizador": "Artículo Segundo",
+          "fuente": "F-SIDOF-5808625"
+        },
+        {
+          "afirmacion": "Bebidas saborizadas: $3.2010 y $1.5580 por litro",
+          "localizador": "Artículo Tercero",
+          "fuente": "F-SIDOF-5808625"
+        },
+        {
+          "afirmacion": "Cuotas del art. 2o.-A",
+          "localizador": "Artículo Quinto",
+          "fuente": "F-SIDOF-5808625"
+        },
+        {
+          "afirmacion": "Cigarros 2027: $0.9197, sin actualización anual",
+          "localizador": "Considerando sexto",
+          "fuente": "F-SIDOF-5808625"
+        },
+        {
+          "afirmacion": "Vigencia 1/01/2027",
+          "localizador": "Transitorio Único",
+          "fuente": "F-SIDOF-5808625"
         }
       ]
     },
@@ -4176,7 +4359,7 @@
           "continua": true
         }
       ],
-      "estado_juridico": "publicada",
+      "estado_juridico": "vigente",
       "estado_verificacion": "verificada",
       "tipo": "parametro",
       "antes": "Subsidio de 15.02% de la UMA mensual con límite de ingresos mensuales de $11,492.66.",
@@ -4343,7 +4526,7 @@
           "id": "PAG-2026-001-P3",
           "tipo": "implementacion",
           "fecha": null,
-          "descripcion": "Autoridades sectoriales emiten disposiciones del art. 14 y, en su caso, plazos de transición (15 días hábiles desde la determinación de la SHCP)",
+          "descripcion": "Autoridades sectoriales emiten disposiciones del art. 14 y, en su caso, plazos de transición (15 días hábiles desde la determinación de la SHCP). Emitidas el 31/12/2026 para gasolinas y diésel (PAG-2026-007) y peajes federales (PAG-2026-008).",
           "fundamento": "Transitorio Cuarto; art. 14",
           "sujetos": "Autoridades sectoriales",
           "condicion": "Depende de la publicación de la SHCP",
@@ -4436,7 +4619,6 @@
         "Aceptación de QR en terminales"
       ],
       "acciones": [
-        "Vigilar la publicación de la SHCP sobre sectores estratégicos",
         "Vigilar disposiciones de Banxico/CNBV sobre QR en terminales",
         "Evaluar procesos de identificación con CURP Digital"
       ],
@@ -4450,11 +4632,11 @@
         "F-DOF-5803017",
         "F-SEC-GTLAW-LEDPDE"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
-      "observaciones": "La SHCP publicó la determinación de sectores el 27/11/2026 (Acuerdo 177/2026, ver PAG-2026-005).",
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "La SHCP publicó la determinación de sectores el 27/11/2026 (Acuerdo 177/2026, ver PAG-2026-005). Las disposiciones sectoriales del art. 14 se publicaron el 31/12/2026 (PAG-2026-007 y PAG-2026-008).",
       "impacto": 4,
       "conflictos": [],
-      "opinion": "El impacto real lo definirá la lista de sectores y las reglas sectoriales; conviene preparar la aceptación de QR y transferencias si el giro es de alto uso de efectivo.",
+      "opinion": "Los dos sectores determinados ya tienen calendario 2027. Quien da servicio de cobro a gasolineras o casetas debe prepararse para exigencias de disponibilidad y folios de incidente.",
       "historial": [
         {
           "fecha": "2026-12-06",
@@ -4465,6 +4647,11 @@
           "fecha": "2026-12-06",
           "tipo": "correccion",
           "descripcion": "JUR-012: vinculado con el Acuerdo 177/2026 (PAG-2026-005)."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Plazo P3 actualizado: disposiciones sectoriales emitidas el 31/12/2026."
         }
       ],
       "vigencia_verificada": true,
@@ -5202,7 +5389,7 @@
           "id": "PAG-2026-005-P2",
           "tipo": "implementacion",
           "fecha": null,
-          "descripcion": "Autoridades competentes de cada sector emiten disposiciones con condiciones, requisitos, obligaciones y plazos de transición (15 días hábiles desde la publicación)",
+          "descripcion": "Autoridades competentes de cada sector emiten disposiciones con condiciones, requisitos, obligaciones y plazos de transición (15 días hábiles desde la publicación). Emitidas el 31/12/2026: gasolinas y diésel (PAG-2026-007) y peajes federales (PAG-2026-008).",
           "fundamento": "Transitorio Segundo",
           "sujetos": "Autoridades sectoriales",
           "condicion": "Plazo en días hábiles; no se calcula fecha sin calendario oficial de días inhábiles",
@@ -5221,7 +5408,7 @@
       "tipo": "reforma_nueva",
       "antes": "Sin sectores determinados (Ley de Economía Digital, art. 13).",
       "despues": "Sectores donde la aceptación de pagos digitales podrá ser la única forma de pago: hidrocarburos (expendio al público de gasolinas y diésel) e infraestructura, comunicaciones y transportes (cobro de peajes).",
-      "resumen": "Determina dos sectores y actividades relevantes conforme al art. 13 de la Ley de Economía Digital: expendio al público de gasolinas y diésel, y cobro de peajes. Sujetos: proveedores de bienes o servicios que operen en ellos en todo el país, sean permisionarios, concesionarios, autorizados u otra figura. Las obligaciones específicas y los plazos de transición los fijarán las autoridades sectoriales (transitorio Segundo).",
+      "resumen": "Determina dos sectores y actividades relevantes conforme al art. 13 de la Ley de Economía Digital: expendio al público de gasolinas y diésel, y cobro de peajes. Sujetos: proveedores de bienes o servicios que operen en ellos en todo el país, sean permisionarios, concesionarios, autorizados u otra figura. Las obligaciones y plazos de transición están en las disposiciones de la CNE (PAG-2026-007) y de la SICT (PAG-2026-008), publicadas el 31/12/2026.",
       "sujetos": [
         "Proveedores de bienes o servicios en los sectores determinados"
       ],
@@ -5258,7 +5445,7 @@
         "Pago digital como posible única forma en gasolineras y casetas"
       ],
       "acciones": [
-        "Vigilar las disposiciones sectoriales del transitorio Segundo"
+        "Consultar las reglas de cada sector en PAG-2026-007 y PAG-2026-008"
       ],
       "responsables_sugeridos": [
         "Operaciones",
@@ -5266,16 +5453,18 @@
       ],
       "sanciones": [],
       "fuentes": [
-        "F-SIDOF-5805731"
+        "F-SIDOF-5805731",
+        "F-SIDOF-5810084",
+        "F-SIDOF-5810088"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
-      "observaciones": "Las obligaciones concretas dependen de las disposiciones sectoriales pendientes.",
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "Las disposiciones sectoriales del transitorio Segundo se publicaron el 31/12/2026 (edición vespertina).",
       "impacto": 3,
       "conflictos": [],
       "opinion": null,
       "elementos_pendientes": [
         {
-          "descripcion": "Disposiciones sectoriales del transitorio Segundo.",
+          "descripcion": "Disposiciones de las entidades federativas para carreteras estatales concesionadas.",
           "alcance": "accesorio"
         }
       ],
@@ -5284,6 +5473,11 @@
           "fecha": "2026-12-06",
           "tipo": "alta",
           "descripcion": "Alta por JUR-012 con fuente oficial (antes en cola PEN-PAG-001)."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Se incorporan las disposiciones sectoriales de la CNE y la SICT."
         }
       ],
       "evidencia": [
@@ -5296,6 +5490,16 @@
           "afirmacion": "Vigencia el día de su publicación",
           "localizador": "Transitorio Primero",
           "fuente": "F-SIDOF-5805731"
+        },
+        {
+          "afirmacion": "Disposiciones sectoriales de gasolinas y diésel emitidas",
+          "localizador": "Acuerdo, artículo Único",
+          "fuente": "F-SIDOF-5810084"
+        },
+        {
+          "afirmacion": "Disposiciones sectoriales de peajes federales emitidas",
+          "localizador": "Acuerdo, artículo Único",
+          "fuente": "F-SIDOF-5810088"
         }
       ]
     },
@@ -6106,6 +6310,447 @@
       ]
     },
     {
+      "id": "PAG-2026-007",
+      "titulo": "Gasolineras: pago digital obligatorio y transición a única forma de pago (CNE)",
+      "materias": [
+        "PAG"
+      ],
+      "autoridades": [
+        "CNE"
+      ],
+      "ordenamiento": "Ley de Economía Digital para Pagos Digitales y Electrónicos (arts. 13 y 14)",
+      "articulos": [
+        "5",
+        "7",
+        "9 a 13"
+      ],
+      "transitorios": [
+        "Primero a Octavo"
+      ],
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vigencia": "2027-01-05",
+      "plazos": [
+        {
+          "id": "PAG-2026-007-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-01-05",
+          "descripcion": "Entrada en vigor (día hábil siguiente a la publicación vespertina del 31/12/2026)",
+          "fundamento": "Transitorio Primero",
+          "sujetos": "Titulares de permiso de expendio al público de gasolinas y diésel",
+          "condicion": "Fecha derivada: el calendario de la CNE declara inhábiles del 23/12/2026 al 4/01/2027; el Acuerdo no indica qué calendario aplica y con días hábiles generales sería el 4/01/2027.",
+          "fuente": "F-SIDOF-5810084",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "PAG-2026-007-P2",
+          "tipo": "implementacion",
+          "fecha": "2027-06-30",
+          "descripcion": "Habilitar medios de pago digitales en el 100% de las islas de despacho de cada estación (durante el primer semestre de 2027)",
+          "fundamento": "Transitorio Tercero",
+          "sujetos": "Titulares de permiso de expendio al público de gasolinas y diésel",
+          "condicion": "Solo titulares de permiso de expendio al público de gasolinas y diésel",
+          "fuente": "F-SIDOF-5810084",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Tercero",
+          "perfiles": [
+            "comercio"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "permisionario_gasolinas"
+          ],
+          "continua": false
+        },
+        {
+          "id": "PAG-2026-007-P3",
+          "tipo": "implementacion",
+          "fecha": "2027-07-01",
+          "descripcion": "Implementar de forma gradual islas de despacho exclusivos para pago digital y reportar el avance (segundo semestre de 2027)",
+          "fundamento": "Transitorio Cuarto",
+          "sujetos": "Titulares de permiso de expendio al público de gasolinas y diésel",
+          "condicion": "El efectivo puede seguir recibiéndose donde aún no haya exclusividad",
+          "fuente": "F-SIDOF-5810084",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Cuarto",
+          "perfiles": [
+            "comercio"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "permisionario_gasolinas"
+          ],
+          "continua": true
+        },
+        {
+          "id": "PAG-2026-007-P4",
+          "tipo": "presentacion",
+          "fecha": null,
+          "descripcion": "Solicitar ampliación de plazos por falta de conectividad: 60 días naturales desde la entrada en vigor",
+          "fundamento": "Transitorio Octavo",
+          "sujetos": "Titulares de permiso de expendio al público de gasolinas y diésel",
+          "condicion": "Plazo en días naturales desde la vigencia; no se fija fecha exacta porque la vigencia es derivada",
+          "fuente": "F-SIDOF-5810084",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Octavo",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Sin reglas sectoriales; el Acuerdo 177/2026 solo había determinado el sector (PAG-2026-005).",
+      "despues": "Aceptar QR, NFC y tarjetas de débito y crédito con las especificaciones del Banco de México, sin monto mínimo ni cargos adicionales; mantener conectividad; capacitar al personal e informar los medios disponibles. Contingencias: reporte inmediato a la línea 079, aviso visible, efectivo permitido mientras dure, notificación a la autoridad dentro de las 24 horas siguientes a su conclusión y bitácora conservada cinco años. No son contingencia el adeudo o vencimiento de contrato con el proveedor, la falta de mantenimiento ni la falta de personal capacitado.",
+      "resumen": "La CNE ordena a las gasolineras aceptar pagos digitales en todas sus islas durante el primer semestre de 2027 y habilitar, en el segundo, islas exclusivas para pago digital. El objeto declarado es que sea la única forma de pago.",
+      "sujetos": [
+        "Titulares de permisos de la CNE o de la extinta CRE"
+      ],
+      "excepciones": [
+        "Contingencias que impidan el cobro digital en todas las islas.",
+        "Zonas sin conectividad: la CNE puede ampliar los plazos."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "comercio",
+          "tipo": "condicionada",
+          "condicion": "Solo si tiene permiso de expendio de gasolinas y diésel",
+          "fundamento": "Art. 2",
+          "explicacion": "Fuera de ese permiso no aplica.",
+          "supuestos": [
+            "sector_estrategico"
+          ]
+        },
+        {
+          "perfil": "adquirente",
+          "tipo": "indirecta",
+          "condicion": null,
+          "fundamento": "Arts. 7 y 10",
+          "explicacion": "No es destinatario; sus fallas pueden constituir una contingencia del permisionario, que debe documentar el reporte al proveedor.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "indirecta",
+          "condicion": null,
+          "fundamento": "Arts. 7 y 10",
+          "explicacion": "Mismo efecto: llega por el contrato con la estación.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Mayor volumen de pagos digitales en estaciones",
+        "Exigencia de folios de incidente y disponibilidad a los proveedores de pago"
+      ],
+      "acciones": [
+        "Inventariar islas sin aceptación digital",
+        "Revisar contratos y niveles de servicio con proveedores de pago",
+        "Preparar bitácora de contingencias",
+        "Solicitar ampliación si no hay conectividad"
+      ],
+      "responsables_sugeridos": [
+        "Operaciones",
+        "Cumplimiento"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5810084",
+        "F-SIDOF-5808224"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura completa del Acuerdo de la CNE (DOF 31/12/2026, edición vespertina)."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "El Acuerdo no fija la fecha en que el efectivo deja de aceptarse por completo; solo describe la transición de 2027.",
+          "alcance": "interpretacion"
+        },
+        {
+          "descripcion": "Plataforma y formatos de la CNE: 60 días naturales desde la entrada en vigor.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Obligaciones: habilitación, disponibilidad, sin mínimos ni cargos, punto de venta, bitácora por cinco años",
+          "localizador": "Art. 5",
+          "fuente": "F-SIDOF-5810084"
+        },
+        {
+          "afirmacion": "QR, NFC y tarjetas conforme a especificaciones del Banco de México",
+          "localizador": "Art. 7",
+          "fuente": "F-SIDOF-5810084"
+        },
+        {
+          "afirmacion": "Contingencias, reporte al 079 y notificación en 24 horas",
+          "localizador": "Arts. 9 a 13",
+          "fuente": "F-SIDOF-5810084"
+        },
+        {
+          "afirmacion": "Vigencia al día hábil siguiente",
+          "localizador": "Transitorio Primero",
+          "fuente": "F-SIDOF-5810084"
+        },
+        {
+          "afirmacion": "100% de las islas durante el primer semestre de 2027",
+          "localizador": "Transitorio Tercero",
+          "fuente": "F-SIDOF-5810084"
+        },
+        {
+          "afirmacion": "Islas exclusivas durante el segundo semestre de 2027; efectivo en las demás",
+          "localizador": "Transitorio Cuarto",
+          "fuente": "F-SIDOF-5810084"
+        },
+        {
+          "afirmacion": "Ampliación por falta de conectividad: solicitud en 60 días naturales",
+          "localizador": "Transitorio Octavo",
+          "fuente": "F-SIDOF-5810084"
+        },
+        {
+          "afirmacion": "Inhábiles en la CNE: 23/12/2026 a 4/01/2027",
+          "localizador": "Artículo Primero",
+          "fuente": "F-SIDOF-5808224"
+        }
+      ]
+    },
+    {
+      "id": "PAG-2026-008",
+      "titulo": "Peajes federales: pago digital obligatorio y transición a única forma de pago (SICT)",
+      "materias": [
+        "PAG"
+      ],
+      "autoridades": [
+        "SICT"
+      ],
+      "ordenamiento": "Ley de Economía Digital para Pagos Digitales y Electrónicos (arts. 13 y 14)",
+      "articulos": [
+        "6",
+        "8",
+        "10 a 16"
+      ],
+      "transitorios": [
+        "Primero a Décimo"
+      ],
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vigencia": "2027-01-04",
+      "plazos": [
+        {
+          "id": "PAG-2026-008-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-01-04",
+          "descripcion": "Entrada en vigor (día hábil siguiente a la publicación vespertina del 31/12/2026)",
+          "fundamento": "Transitorio Primero",
+          "sujetos": "Concesionarias de caminos y puentes federales con cobro de peaje",
+          "condicion": "Fecha derivada: primer día hábil general tras la publicación vespertina del jueves 31/12/2026; el Acuerdo no indica qué calendario aplica.",
+          "fuente": "F-SIDOF-5810088",
+          "verificado": true,
+          "derivado": true,
+          "localizador": "Transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "PAG-2026-008-P2",
+          "tipo": "implementacion",
+          "fecha": "2027-06-30",
+          "descripcion": "Habilitar medios de pago digitales en el 100% de las casetas de cada plaza de cobro (durante el primer semestre de 2027)",
+          "fundamento": "Transitorio Tercero",
+          "sujetos": "Concesionarias de caminos y puentes federales con cobro de peaje",
+          "condicion": "Solo concesionarias de caminos y puentes federales con cobro de peaje",
+          "fuente": "F-SIDOF-5810088",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Tercero",
+          "perfiles": [
+            "comercio"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "concesionario_peaje"
+          ],
+          "continua": false
+        },
+        {
+          "id": "PAG-2026-008-P3",
+          "tipo": "implementacion",
+          "fecha": "2027-07-01",
+          "descripcion": "Implementar de forma gradual carriles exclusivos para pago digital y reportar el avance (segundo semestre de 2027)",
+          "fundamento": "Transitorio Cuarto",
+          "sujetos": "Concesionarias de caminos y puentes federales con cobro de peaje",
+          "condicion": "El efectivo puede seguir recibiéndose donde aún no haya exclusividad",
+          "fuente": "F-SIDOF-5810088",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Cuarto",
+          "perfiles": [
+            "comercio"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "concesionario_peaje"
+          ],
+          "continua": true
+        },
+        {
+          "id": "PAG-2026-008-P4",
+          "tipo": "presentacion",
+          "fecha": null,
+          "descripcion": "Solicitar ampliación de plazos por falta de conectividad: 60 días naturales desde la entrada en vigor",
+          "fundamento": "Transitorio Noveno",
+          "sujetos": "Concesionarias de caminos y puentes federales con cobro de peaje",
+          "condicion": "Plazo en días naturales desde la vigencia; no se fija fecha exacta porque la vigencia es derivada",
+          "fuente": "F-SIDOF-5810088",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Noveno",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Sin reglas sectoriales; el Acuerdo 177/2026 solo había determinado el sector (PAG-2026-005).",
+      "despues": "Aceptar QR, NFC y tarjetas de débito y crédito con las especificaciones del Banco de México, sin monto mínimo ni cargos adicionales; mantener conectividad; capacitar al personal e informar los medios disponibles. Informar los medios de pago antes del ingreso a la caseta. La conversión de carriles va de derecha a izquierda. Contingencias: reporte inmediato a la línea 079, aviso visible, efectivo permitido mientras dure, notificación a la autoridad dentro de las 24 horas siguientes a su conclusión y bitácora conservada cinco años. No son contingencia el adeudo o vencimiento de contrato con el proveedor, la falta de mantenimiento ni la falta de personal capacitado.",
+      "resumen": "La SICT ordena a las concesionarias aceptar pagos digitales en todas las casetas durante el primer semestre de 2027 y habilitar, en el segundo, carriles exclusivos. Concluida la transición, el peaje solo podrá pagarse por medios digitales, salvo contingencia (art. 16).",
+      "sujetos": [
+        "Personas morales públicas o privadas con concesión federal de caminos y puentes"
+      ],
+      "excepciones": [
+        "Carreteras estatales concesionadas: las regulará cada entidad federativa (transitorio Décimo).",
+        "Contingencias que impidan el cobro digital en toda la plaza.",
+        "Zonas sin conectividad: la SICT puede ampliar los plazos."
+      ],
+      "aplicabilidad": [
+        {
+          "perfil": "comercio",
+          "tipo": "condicionada",
+          "condicion": "Solo si es concesionaria de caminos o puentes federales con peaje",
+          "fundamento": "Art. 2",
+          "explicacion": "Fuera de esa concesión no aplica.",
+          "supuestos": [
+            "sector_estrategico"
+          ]
+        },
+        {
+          "perfil": "adquirente",
+          "tipo": "indirecta",
+          "condicion": null,
+          "fundamento": "Arts. 8 y 11",
+          "explicacion": "No es destinatario; el efecto llega por el contrato con la concesionaria.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "indirecta",
+          "condicion": null,
+          "fundamento": "Arts. 8 y 11",
+          "explicacion": "Mismo efecto que para el adquirente.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Mayor volumen de pagos digitales en casetas"
+      ],
+      "acciones": [
+        "Inventariar casetas sin aceptación digital",
+        "Programar la conversión de carriles",
+        "Preparar bitácora de contingencias"
+      ],
+      "responsables_sugeridos": [
+        "Operaciones",
+        "Cumplimiento"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5810088"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta con lectura completa del Acuerdo de la SICT (DOF 31/12/2026, edición vespertina)."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "El Acuerdo no señala una fecha expresa de conclusión de la transición; solo describe los dos semestres de 2027.",
+          "alcance": "interpretacion"
+        },
+        {
+          "descripcion": "Plataforma y formatos de la SICT: 60 días naturales desde la entrada en vigor.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Obligaciones de las concesionarias",
+          "localizador": "Art. 6",
+          "fuente": "F-SIDOF-5810088"
+        },
+        {
+          "afirmacion": "QR, NFC y tarjetas conforme a especificaciones del Banco de México",
+          "localizador": "Art. 8",
+          "fuente": "F-SIDOF-5810088"
+        },
+        {
+          "afirmacion": "Contingencias, reporte al 079 y notificación en 24 horas",
+          "localizador": "Arts. 10 a 14",
+          "fuente": "F-SIDOF-5810088"
+        },
+        {
+          "afirmacion": "Concluida la transición, pago únicamente digital, salvo contingencia",
+          "localizador": "Art. 16",
+          "fuente": "F-SIDOF-5810088"
+        },
+        {
+          "afirmacion": "100% de las casetas durante el primer semestre de 2027",
+          "localizador": "Transitorio Tercero",
+          "fuente": "F-SIDOF-5810088"
+        },
+        {
+          "afirmacion": "Carriles exclusivos graduales durante el segundo semestre de 2027",
+          "localizador": "Transitorio Cuarto",
+          "fuente": "F-SIDOF-5810088"
+        },
+        {
+          "afirmacion": "Carreteras estatales: disposiciones de cada entidad",
+          "localizador": "Transitorio Décimo",
+          "fuente": "F-SIDOF-5810088"
+        }
+      ]
+    },
+    {
       "id": "PLD-2025-001",
       "titulo": "Reforma a la LFPIORPI (Ley antilavado) y al art. 400 Bis CPF",
       "materias": [
@@ -6392,11 +7037,11 @@
         {
           "id": "PLD-2026-002-P2",
           "tipo": "implementacion",
-          "fecha": null,
+          "fecha": "2027-06-01",
           "descripcion": "Aviso de 24 horas (art. 7 Bis del Reglamento): su presentación depende de la actualización de los Anexos de la resolución de 2013",
           "fundamento": "Transitorio Quinto",
           "sujetos": "Quienes realizan actividades vulnerables",
-          "condicion": "Publicación de los formatos actualizados",
+          "condicion": "Los formatos actualizados se publicaron el 24/09/2026 y los avisos se presentan desde el 1/06/2027 (ver PLD-2026-004).",
           "fuente": "F-SIDOF-5783547",
           "verificado": true,
           "derivado": false,
@@ -6452,9 +7097,10 @@
       "sanciones": [],
       "fuentes": [
         "F-SIDOF-5783547",
-        "F-CD-REGLFPIORPI-2026"
+        "F-CD-REGLFPIORPI-2026",
+        "F-SIDOF-5799445"
       ],
-      "fecha_ultima_verificacion": "2026-12-07",
+      "fecha_ultima_verificacion": "2027-01-01",
       "observaciones": "Articulado leído el 07/12/2026. La ficha resume las disposiciones principales; cada una indica su destinatario cuando no es general (art. 41: entidades colegiadas).",
       "impacto": 3,
       "conflictos": [],
@@ -6479,6 +7125,11 @@
           "fecha": "2026-12-07",
           "tipo": "correccion",
           "descripcion": "R4-004: el art. 41 fr. III se atribuye a las entidades colegiadas, no a todos los sujetos de actividades vulnerables; perfil y evidencia añadidos."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Plazo P2 con fecha: 1/06/2027."
         }
       ],
       "vigencia_verificada": true,
@@ -6528,6 +7179,11 @@
           "afirmacion": "El art. 41 se dirige a la entidad colegiada: capacitación anual del representante del art. 27 fr. IV de la Ley y, en la fr. III, procesos de selección y programas anuales de capacitación del personal que apoya la presentación de avisos de sus integrantes",
           "localizador": "Art. 41, párrafo primero y fr. III",
           "fuente": "F-SIDOF-5783547"
+        },
+        {
+          "afirmacion": "El aviso de 24 horas se presenta con los formatos nuevos desde el 1/06/2027",
+          "localizador": "Transitorio Quinto",
+          "fuente": "F-SIDOF-5799445"
         }
       ]
     },
@@ -6716,6 +7372,25 @@
           "continua": false
         },
         {
+          "id": "PLD-2026-003-P11",
+          "tipo": "implementacion",
+          "fecha": "2027-06-01",
+          "descripcion": "Pueden enviar los avisos de los arts. 26 Bis, 26 Bis 1, 26 Bis 2 y 27 segundo párrafo seis meses después de la entrada en vigor de la Resolución que modifique los formatos",
+          "fundamento": "Transitorio Quinto",
+          "sujetos": "Quienes realizan actividades vulnerables",
+          "condicion": "El plazo corre desde la entrada en vigor (no la publicación) de la Resolución de formatos, que para este efecto fue el 1/12/2026. El transitorio Quinto del Acuerdo dice \"podrán\"; la Resolución dispone que desde el 1/06/2027 se presentarán con los formatos nuevos (ver PLD-2026-004).",
+          "fuente": "F-DOF-5795797",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorio Quinto",
+          "perfiles": [
+            "actividad_vulnerable"
+          ],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        },
+        {
           "fuente": "F-DOF-5795797",
           "verificado": true,
           "perfiles": [],
@@ -6811,25 +7486,6 @@
           "condicion": null,
           "derivado": false,
           "naturaleza": "obligacion"
-        },
-        {
-          "id": "PLD-2026-003-P11",
-          "tipo": "implementacion",
-          "fecha": null,
-          "descripcion": "Pueden enviar los avisos de los arts. 26 Bis, 26 Bis 1, 26 Bis 2 y 27 segundo párrafo seis meses después de la entrada en vigor de la Resolución que modifique los formatos",
-          "fundamento": "Transitorio Quinto",
-          "sujetos": "Quienes realizan actividades vulnerables",
-          "condicion": "El plazo corre desde la entrada en vigor (no la publicación) de la Resolución de formatos, aún sin fecha. El texto usa \"podrán\".",
-          "fuente": "F-DOF-5795797",
-          "verificado": true,
-          "derivado": false,
-          "localizador": "Transitorio Quinto",
-          "perfiles": [
-            "actividad_vulnerable"
-          ],
-          "naturaleza": "facultad",
-          "condiciones": [],
-          "continua": false
         }
       ],
       "estado_juridico": "vigente",
@@ -6837,7 +7493,7 @@
       "tipo": "reforma_nueva",
       "antes": "Reglas de carácter general de 2013 y sus reformas.",
       "despues": "Reglas con enfoque basado en riesgo, mecanismos automatizados, selección de personal, capacitación y auditoría anuales, con calendario escalonado 2027-2028.",
-      "resumen": "Desarrolla en reglas las obligaciones de la reforma legal de 2025 y del Reglamento de 2026. Vigencia general: 30/11/2026, con plazos diferenciados: EBR y manual al 1/03/2027; mecanismos automatizados al 1/06/2027; capacitación en 2027 y auditoría en 2028. Los avisos de los arts. 26 Bis, 26 Bis 1, 26 Bis 2 y 27 dependen de una resolución de formatos aún sin fecha.",
+      "resumen": "Desarrolla en reglas las obligaciones de la reforma legal de 2025 y del Reglamento de 2026. Vigencia general: 30/11/2026, con plazos diferenciados: EBR y manual al 1/03/2027; mecanismos automatizados al 1/06/2027; capacitación en 2027 y auditoría en 2028. Los avisos de los arts. 26 Bis, 26 Bis 1, 26 Bis 2 y 27 se presentan con los formatos nuevos desde el 1/06/2027 (PLD-2026-004).",
       "sujetos": [
         "Quienes realizan actividades vulnerables"
       ],
@@ -6889,9 +7545,10 @@
       ],
       "sanciones": [],
       "fuentes": [
-        "F-DOF-5795797"
+        "F-DOF-5795797",
+        "F-SIDOF-5799445"
       ],
-      "fecha_ultima_verificacion": "2026-12-06",
+      "fecha_ultima_verificacion": "2027-01-01",
       "observaciones": "Las fechas marcadas como derivadas se calcularon a partir de 'X meses tras la vigencia' y no se exportan al ICS.",
       "impacto": 4,
       "conflictos": [],
@@ -6921,6 +7578,11 @@
           "fecha": "2026-12-07",
           "tipo": "correccion",
           "descripcion": "R4-004: P4 precisa que el manual debe existir desde el 01/03/2027 y que el requerimiento solo condiciona su puesta a disposición; se trata como obligación continua (R4-002)."
+        },
+        {
+          "fecha": "2027-01-01",
+          "tipo": "verificacion",
+          "descripcion": "Plazo P11 con fecha: 1/06/2027."
         }
       ],
       "vigencia_verificada": true,
@@ -6965,6 +7627,379 @@
           "afirmacion": "La SHCP implementa el sistema de notificaciones electrónicas del art. 6 dentro de ocho meses",
           "localizador": "Transitorio Décimo Primero",
           "fuente": "F-DOF-5795797"
+        },
+        {
+          "afirmacion": "Entrada en vigor el 1/12/2026 para efectos del transitorio Quinto; avisos desde el 1/06/2027",
+          "localizador": "Transitorio Quinto",
+          "fuente": "F-SIDOF-5799445"
+        }
+      ]
+    },
+    {
+      "id": "PLD-2026-004",
+      "titulo": "Formatos oficiales de la LFPIORPI: alta y registro (1/02/2027) y avisos e informes (1/06/2027)",
+      "materias": [
+        "PLD"
+      ],
+      "autoridades": [
+        "UIF",
+        "SAT"
+      ],
+      "ordenamiento": "Resoluciones de formatos oficiales de la LFPIORPI",
+      "articulos": [
+        "Alta: 1, 2, 2 Bis y 4; anexos A y B",
+        "Avisos: 1, 3, 3 Bis y 4 a 9"
+      ],
+      "transitorios": [
+        "Alta: Primero a Tercero",
+        "Avisos: Primero a Sexto"
+      ],
+      "fecha_publicacion": "2026-09-24",
+      "fecha_vigencia": "2027-02-01",
+      "plazos": [
+        {
+          "id": "PLD-2026-004-P1",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-02-01",
+          "descripcion": "Entra en vigor el nuevo formato de alta y registro",
+          "fundamento": "Resolución de alta, transitorio Primero",
+          "sujetos": "Quienes realizan actividades vulnerables",
+          "condicion": "Salvo personas facilitadoras (1/06/2027)",
+          "fuente": "F-SIDOF-5799444",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Resolución de alta, transitorio Primero",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "PLD-2026-004-P2",
+          "tipo": "cumplimiento",
+          "fecha": "2027-02-01",
+          "descripcion": "Dar de baja y volver a dar de alta el registro hecho antes del 1/02/2027, para identificar el carácter con que se actúa",
+          "fundamento": "Resolución de alta, transitorio Tercero",
+          "sujetos": "Agencias aduanales, quienes despachan sin agente o agencia, y quienes actúan por fideicomiso u otra figura jurídica",
+          "condicion": "Solo esos sujetos, si ya estaban registrados; el alta se hace de inmediato tras la baja",
+          "fuente": "F-SIDOF-5799444",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Resolución de alta, transitorio Tercero",
+          "perfiles": [
+            "actividad_vulnerable"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [
+            "pld_reregistro"
+          ],
+          "continua": true
+        },
+        {
+          "id": "PLD-2026-004-P3",
+          "tipo": "inicio_aplicacion",
+          "fecha": "2027-06-01",
+          "descripcion": "Usar los formatos electrónicos nuevos en todos los avisos e informes, aunque la operación sea anterior",
+          "fundamento": "Resolución de avisos, transitorios Primero y Segundo",
+          "sujetos": "Quienes realizan actividades vulnerables",
+          "condicion": null,
+          "fuente": "F-SIDOF-5799445",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Resolución de avisos, transitorios Primero y Segundo",
+          "perfiles": [
+            "actividad_vulnerable"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": true
+        },
+        {
+          "id": "PLD-2026-004-P4",
+          "tipo": "inicio_aplicacion",
+          "fecha": "2027-06-01",
+          "descripcion": "Presentar con los formatos nuevos los avisos de 24 horas y los de los arts. 26 Bis, 26 Bis 1, 26 Bis 2 y 27 de las Reglas",
+          "fundamento": "Resolución de avisos, transitorio Quinto",
+          "sujetos": "Quienes realizan actividades vulnerables",
+          "condicion": "Solo si se actualiza el supuesto del aviso",
+          "fuente": "F-SIDOF-5799445",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Resolución de avisos, transitorio Quinto",
+          "perfiles": [
+            "actividad_vulnerable"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": true
+        },
+        {
+          "id": "PLD-2026-004-P5",
+          "tipo": "entrada_vigor",
+          "fecha": "2027-06-01",
+          "descripcion": "Entra en vigor el formato de alta para personas facilitadoras públicas y privadas",
+          "fundamento": "Resolución de alta, transitorio Segundo",
+          "sujetos": "Personas facilitadoras (art. 17 fr. XII, apartado D)",
+          "condicion": null,
+          "fuente": "F-SIDOF-5799444",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Resolución de alta, transitorio Segundo",
+          "perfiles": [],
+          "naturaleza": "vigencia",
+          "condiciones": [],
+          "continua": false
+        },
+        {
+          "id": "PLD-2026-004-P6",
+          "tipo": "presentacion",
+          "fecha": "2027-06-30",
+          "descripcion": "Último día para presentar avisos modificatorios con los formatos anteriores",
+          "fundamento": "Resolución de avisos, transitorios Tercero y Cuarto",
+          "sujetos": "Quienes realizan actividades vulnerables",
+          "condicion": "Dentro de los 30 días naturales del art. 8; los formatos anteriores dejan de estar disponibles el 1/07/2027",
+          "fuente": "F-SIDOF-5799445",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Resolución de avisos, transitorios Tercero y Cuarto",
+          "perfiles": [],
+          "naturaleza": "facultad",
+          "condiciones": [],
+          "continua": false
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Formatos de 2013 y sus modificaciones, sin identificar fideicomisos, agencias aduanales ni facilitadores, y sin avisos de 24 horas.",
+      "despues": "El alta identifica fideicomisos, otras figuras jurídicas, personas facilitadoras y el carácter de quien despacha mercancías, y pide los datos de sus integrantes en archivo XML. La persona Representante Encargada de Cumplimiento completa su designación con el Anexo B. Los avisos incorporan beneficiario controlador y la modalidad de 24 horas. El informe de meses sin operaciones se presenta con el Anexo 14 (art. 3 Bis).",
+      "resumen": "Dos resoluciones de la UIF renuevan los formatos antilavado. El de alta y registro rige desde el 1/02/2027. Los de avisos e informes son obligatorios desde el 1/06/2027, fecha en que también arrancan los avisos de 24 horas.",
+      "sujetos": [
+        "Quienes realizan actividades vulnerables"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "actividad_vulnerable",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Resoluciones de formatos",
+          "explicacion": "Destinatario principal.",
+          "supuestos": [
+            "realiza_av"
+          ]
+        }
+      ],
+      "impactos": [
+        "Sistemas que generan los XML de avisos",
+        "Expedientes de beneficiario controlador"
+      ],
+      "acciones": [
+        "Revisar si el registro actual requiere baja y alta nueva",
+        "Actualizar el sistema que genera los avisos antes del 1/06/2027",
+        "Ensayar el flujo del aviso de 24 horas"
+      ],
+      "responsables_sugeridos": [
+        "Oficial de cumplimiento",
+        "Sistemas"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5799444",
+        "F-SIDOF-5799445"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": "El detalle campo por campo de los anexos no se transcribe. Para el transitorio Quinto de las Reglas, la resolución de avisos entró en vigor el 1/12/2026; de ahí corren los seis meses.",
+      "impacto": 4,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta al resolver PEN-PLD-001: lectura de las dos resoluciones del DOF 24/09/2026."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [],
+      "evidencia": [
+        {
+          "afirmacion": "Vigencia 1/02/2027; facilitadores 1/06/2027; baja y alta nueva",
+          "localizador": "Transitorios Primero a Tercero",
+          "fuente": "F-SIDOF-5799444"
+        },
+        {
+          "afirmacion": "Alta con anexos A y B; integrantes en XML",
+          "localizador": "Arts. 2 y 2 Bis",
+          "fuente": "F-SIDOF-5799444"
+        },
+        {
+          "afirmacion": "Vigencia general 1/06/2027; uso obligatorio aunque la operación sea anterior",
+          "localizador": "Transitorios Primero y Segundo",
+          "fuente": "F-SIDOF-5799445"
+        },
+        {
+          "afirmacion": "Modificatorios con formato anterior hasta el 30/06/2027; fuera de línea desde el 1/07/2027",
+          "localizador": "Transitorios Tercero y Cuarto",
+          "fuente": "F-SIDOF-5799445"
+        },
+        {
+          "afirmacion": "Vigencia al 1/12/2026 para efectos del transitorio Quinto de las Reglas; avisos desde el 1/06/2027",
+          "localizador": "Transitorio Quinto",
+          "fuente": "F-SIDOF-5799445"
+        }
+      ]
+    },
+    {
+      "id": "PLD-2026-005",
+      "titulo": "Reportes de 24 horas por Lista de Personas Bloqueadas: formatos nuevos para fintech, transmisores de dinero y sistema financiero",
+      "materias": [
+        "PLD",
+        "FIN"
+      ],
+      "autoridades": [
+        "UIF",
+        "CNBV",
+        "CNSF",
+        "CONSAR"
+      ],
+      "ordenamiento": "Resoluciones de formatos oficiales de reporte a la UIF",
+      "articulos": [
+        "ITF: art. 6 y Anexo D",
+        "Sistema financiero: art. 1, Anexo 1 y Anexo 5"
+      ],
+      "transitorios": [
+        "Primero a Tercero (ITF)",
+        "Primero a Quinto (sistema financiero)"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vigencia": "2027-12-01",
+      "plazos": [
+        {
+          "id": "PLD-2026-005-P1",
+          "tipo": "inicio_aplicacion",
+          "fecha": "2027-12-01",
+          "descripcion": "Remitir, junto con el reporte de operación inusual de 24 horas que derive de la Lista de Personas Bloqueadas, el formato adicional (Anexo D o Anexo 5)",
+          "fundamento": "Transitorios Primero y Tercero de ambas resoluciones",
+          "sujetos": "Instituciones de tecnología financiera, transmisores de dinero y demás entidades enumeradas",
+          "condicion": "Solo cuando el reporte derive de la Lista de Personas Bloqueadas; se envía por conducto de la CNBV, la CNSF o la CONSAR",
+          "fuente": "F-SIDOF-5809922",
+          "verificado": true,
+          "derivado": false,
+          "localizador": "Transitorios Primero y Tercero de ambas resoluciones",
+          "perfiles": [
+            "ifpe",
+            "transmisor_dinero"
+          ],
+          "naturaleza": "obligacion",
+          "condiciones": [],
+          "continua": true
+        }
+      ],
+      "estado_juridico": "publicada",
+      "estado_verificacion": "verificada",
+      "tipo": "reforma_nueva",
+      "antes": "Formatos de 2020 (tecnología financiera) y de 2004, reformados en 2013 (sistema financiero), sin anexo específico.",
+      "despues": "Tecnología financiera: clave de operación 06 y Anexo D, además del Anexo A. Sistema financiero: tipo de reporte 2, clave de operación 38 y Anexo 5. La resolución del sistema financiero cita las disposiciones de los transmisores de dinero del art. 81-A Bis LGOAAC, además de las de bancos, fondos de inversión, valores, centros cambiarios, casas de cambio, ahorro y crédito popular, uniones de crédito, cooperativas, Afores y seguros. La UIF entregará los catálogos por conducto del supervisor.",
+      "resumen": "Desde el 1/12/2027, el reporte de 24 horas por una persona incluida en la Lista de Personas Bloqueadas se acompaña de un formato adicional. Aplica a instituciones de tecnología financiera (Anexo D) y, por mención expresa, a transmisores de dinero y otras entidades financieras (Anexo 5).",
+      "sujetos": [
+        "Instituciones de tecnología financiera, transmisores de dinero y demás entidades enumeradas"
+      ],
+      "excepciones": [],
+      "aplicabilidad": [
+        {
+          "perfil": "ifpe",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Resolución del art. 58 LRITF",
+          "explicacion": "Usa el Anexo D.",
+          "supuestos": []
+        },
+        {
+          "perfil": "transmisor_dinero",
+          "tipo": "directa",
+          "condicion": null,
+          "fundamento": "Disposiciones del art. 95 Bis LGOAAC aplicables a transmisores de dinero",
+          "explicacion": "Usa el Anexo 5.",
+          "supuestos": []
+        },
+        {
+          "perfil": "remesas",
+          "tipo": "condicionada",
+          "condicion": "Solo si está registrado como transmisor de dinero",
+          "fundamento": "Art. 81-A Bis LGOAAC",
+          "explicacion": "El texto no menciona remesas como figura separada.",
+          "supuestos": []
+        },
+        {
+          "perfil": "agregador",
+          "tipo": "no_aplicable",
+          "condicion": null,
+          "fundamento": "Ambas resoluciones",
+          "explicacion": "No aparece entre los sujetos enumerados.",
+          "supuestos": []
+        }
+      ],
+      "impactos": [
+        "Sistema de monitoreo y generación de reportes"
+      ],
+      "acciones": [
+        "Solicitar los catálogos por conducto del supervisor cuando se publiquen",
+        "Presupuestar el ajuste del sistema de reportes en 2027"
+      ],
+      "responsables_sugeridos": [
+        "Oficial de cumplimiento",
+        "Sistemas"
+      ],
+      "sanciones": [],
+      "fuentes": [
+        "F-SIDOF-5809922",
+        "F-SIDOF-5809921"
+      ],
+      "fecha_ultima_verificacion": "2027-01-01",
+      "observaciones": null,
+      "impacto": 3,
+      "conflictos": [],
+      "opinion": null,
+      "historial": [
+        {
+          "fecha": "2027-01-01",
+          "tipo": "alta",
+          "descripcion": "Alta al cotejar las dos resoluciones de la UIF del DOF 30/12/2026."
+        }
+      ],
+      "vigencia_verificada": true,
+      "elementos_pendientes": [
+        {
+          "descripcion": "Catálogos y versión electrónica de los anexos D y 5, que la UIF entregará por conducto de los supervisores.",
+          "alcance": "accesorio"
+        }
+      ],
+      "evidencia": [
+        {
+          "afirmacion": "Reporte de 24 horas por Lista de Personas Bloqueadas: clave 06 y Anexo D adicional al Anexo A",
+          "localizador": "Art. 6, inciso a), y Anexo D",
+          "fuente": "F-SIDOF-5809922"
+        },
+        {
+          "afirmacion": "Vigencia 1/12/2027",
+          "localizador": "Transitorios Primero y Tercero",
+          "fuente": "F-SIDOF-5809922"
+        },
+        {
+          "afirmacion": "Incluye a los transmisores de dinero del art. 81-A Bis LGOAAC",
+          "localizador": "Preámbulo",
+          "fuente": "F-SIDOF-5809921"
+        },
+        {
+          "afirmacion": "Anexo 5 cuando corresponda; tipo de operación 38",
+          "localizador": "Art. 1 y Anexo 1",
+          "fuente": "F-SIDOF-5809921"
+        },
+        {
+          "afirmacion": "Vigencia 1/12/2027",
+          "localizador": "Transitorios Primero y Tercero",
+          "fuente": "F-SIDOF-5809921"
         }
       ]
     },

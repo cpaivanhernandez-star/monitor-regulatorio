@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0.0",
-  "fecha_corte": "2026-12-31",
+  "fecha_corte": "2027-01-01",
   "fuentes": [
     {
       "id": "F-DOF-5803758",
@@ -529,6 +529,116 @@
       "fecha_consulta": "2026-12-31",
       "localizador": "Arts. 81, 83, 84-M, 86-C y 144",
       "alcance_probatorio": "oficial_compilacion"
+    },
+    {
+      "id": "F-SIDOF-5810084",
+      "emisor": "CNE / DOF",
+      "titulo": "Acuerdo de la Comisión Nacional de Energía: disposiciones para la recepción de medios de pago digitales y electrónicos en el expendio al público de gasolinas y diésel",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5810084",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-31",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 1 a 13; transitorios Primero a Octavo (edición vespertina)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5808224",
+      "emisor": "CNE / DOF",
+      "titulo": "Acuerdo por el que se dan a conocer los días inhábiles en la Comisión Nacional de Energía, diciembre de 2026 y año 2027",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808224",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-18",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Artículos Primero a Tercero",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5810088",
+      "emisor": "SICT / DOF",
+      "titulo": "Acuerdo de la SICT: disposiciones para la implementación de cobro de peaje a través de medios de pago digitales y electrónicos en caminos y puentes federales concesionados",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5810088",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-31",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Arts. 1 a 17; transitorios Primero a Décimo (edición vespertina)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5810082",
+      "emisor": "ANAM / DOF",
+      "titulo": "Acuerdo de la ANAM: disposiciones para la aplicación de los artículos 151, fracción VII, y 154, párrafo segundo, fracciones I y II, de la Ley Aduanera",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5810082",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-31",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Disposiciones Primera a Trigésima Novena; transitorios; Anexo I (edición vespertina)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5799444",
+      "emisor": "UIF / DOF",
+      "titulo": "Resolución que modifica el formato oficial para el alta y registro de quienes realicen actividades vulnerables",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5799444",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-09-24",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Artículos 1 a 4; transitorios Primero a Tercero",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5799445",
+      "emisor": "UIF / DOF",
+      "titulo": "Resolución que modifica los formatos oficiales de los avisos e informes de quienes realicen actividades vulnerables",
+      "url": "https://sidof.segob.gob.mx/notas/5799445",
+      "url_alterna": "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/329825",
+      "fecha_publicacion": "2026-09-24",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Transitorios Primero a Sexto (edición matutina, páginas 28 a 259)",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809922",
+      "emisor": "UIF / DOF",
+      "titulo": "Resolución que reforma y adiciona los formatos oficiales de reporte de las instituciones de tecnología financiera (art. 58 LRITF)",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809922",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-30",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Art. 6, Anexo D y transitorios",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5809921",
+      "emisor": "UIF / DOF",
+      "titulo": "Resolución que reforma y adiciona el formato oficial para el reporte de operaciones relevantes, inusuales y preocupantes del sistema financiero",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809921",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-30",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Preámbulo, art. 1, Anexo 5 y transitorios",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SIDOF-5808625",
+      "emisor": "SHCP / DOF",
+      "titulo": "Acuerdo 189/2026 por el que se actualizan las cuotas del impuesto especial sobre producción y servicios para 2027",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808625",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-22",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Artículos Primero a Quinto y transitorio Único",
+      "alcance_probatorio": "oficial_texto_publicado"
+    },
+    {
+      "id": "F-SAT-RMF2027-A1",
+      "emisor": "SAT / DOF",
+      "titulo": "Anexo 1 de la RMF 2027: formas oficiales fiscales",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo1_RMF2027_DOF-30122026.pdf",
+      "url_alterna": null,
+      "fecha_publicacion": "2026-12-30",
+      "fecha_consulta": "2027-01-01",
+      "localizador": "Apartados A y B",
+      "alcance_probatorio": "oficial_texto_publicado"
     }
   ]
 }

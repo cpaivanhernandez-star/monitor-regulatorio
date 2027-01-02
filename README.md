@@ -7,7 +7,7 @@ Monitor público, estático e informativo de reformas y obligaciones fiscales, l
 > **Aviso.** Herramienta informativa. No es asesoría legal, fiscal ni financiera individualizada. Cada ficha indica su fuente, su estado de verificación y su fecha de última verificación. Verifica el texto oficial antes de decidir.
 
 - **Fecha de corte:** 6 de diciembre de 2026
-- **Versión:** 0.6.0 (regularización fiscal, retorno de recursos y multas 2027). R5-001 cerrado por la verificación focalizada; publicación autorizada por el titular el 07/12/2026. Pendientes no bloqueantes: TEC-004, QA-004, R5-002 y R5-003.
+- **Versión:** 0.7.0 (pagos digitales en gasolineras y peajes, formatos PLD, IEPS y ANAM). R5-001 cerrado por la verificación focalizada; publicación autorizada por el titular el 07/12/2026. Pendientes no bloqueantes: TEC-004, QA-004, R5-002 y R5-003.
 - **Cobertura:** 30 registros (29 verificados con fuente oficial; 1 requiere revisión), 17 líneas activas en la cola de investigación y 7 ya incorporadas. No es un inventario exhaustivo: la cobertura y los pendientes se muestran dentro de la aplicación.
 
 ## Qué incluye

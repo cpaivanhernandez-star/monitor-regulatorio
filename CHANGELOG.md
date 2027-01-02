@@ -2,6 +2,16 @@
 
 Formato basado en "Keep a Changelog". Versionado semántico para el esquema de datos y la aplicación.
 
+## [0.7.0] — 2027-01-01 (pagos digitales sectoriales, formatos PLD, IEPS y ANAM)
+
+- **PAG-2026-007 y PAG-2026-008 (nuevos):** pago digital en gasolineras (CNE) y en peajes federales (SICT), DOF 31/12/2026 vespertino. Actualizados PAG-2026-005 y PAG-2026-001-P3.
+- **PLD-2026-004 (nuevo):** formatos de la LFPIORPI, alta desde el 1/02/2027 y avisos desde el 1/06/2027. Con fecha PLD-2026-002-P2 y PLD-2026-003-P11. PEN-PLD-001 incorporado.
+- **PLD-2026-005 (nuevo):** reportes por Lista de Personas Bloqueadas desde el 1/12/2027, para tecnología financiera y transmisores de dinero. PEN-FIN-001 parcial.
+- **FIS-2027-016 (nuevo):** cuotas del IEPS 2027 (código SIDOF 5808625). PEN-FIS-003 incorporado.
+- **ADU-2026-001:** pasa a verificada con el Acuerdo de la ANAM (DOF 31/12/2026).
+- Anexo 1 de la RMF revisado; nota de prensa sobre el paquete fiscal de Nuevo León; registros con vigencia al 1/01/2027 pasan de "publicada" a "vigente".
+- Pruebas: `tests/regresion-v070.test.mjs`; expectativas superadas, ajustadas y comentadas.
+
 ## [0.6.0] — 2026-12-31 (regularización fiscal, retorno de recursos y multas 2027)
 
 - **FIS-2027-013 (nuevo):** programa de regularización fiscal (LIF 2027, transitorio Vigésimo Primero; RMF, Capítulo 9.2; ficha 9/LIF).

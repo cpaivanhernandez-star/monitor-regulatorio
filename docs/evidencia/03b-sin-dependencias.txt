@@ -1,10 +1,10 @@
-# Ejecutado: 2026-12-31 17:08 CST · SIN node_modules y sin npm ci (simula el entorno de R2 sin acceso al registro npm)
+# Ejecutado: 2027-01-01 18:41 CST · SIN node_modules y sin npm ci (simula el entorno de R2 sin acceso al registro npm)
 ## npm run validate
 
-> monitor-regulatorio-mexico@0.6.0 validate
+> monitor-regulatorio-mexico@0.7.0 validate
 > node scripts/validate-data.mjs
 
-Registros: 35 (verificados 34, en revisión 1); cola activa: 15 (+9 incorporados); fuentes: 48; parámetros: 42
+Registros: 40 (verificados 40, en revisión 0); cola activa: 13 (+11 incorporados); fuentes: 58; parámetros: 42
 Términos privados cargados: 0
 Validación OK
 exit 0
@@ -267,8 +267,8 @@ ok 127 - R5-001 (validador): perfil exceptuado inexistente o que también es des
 ok 128 - v0.5.3: FIS-2027-005 (LFD) verificado con vigencia del transitorio Primero y evidencia del decreto
 # Subtest: v0.5.3: FIS-2027-002 (LISR) verificado; cada artículo de la ficha tiene evidencia
 ok 129 - v0.5.3: FIS-2027-002 (LISR) verificado; cada artículo de la ficha tiene evidencia
-# Subtest: v0.5.3: ADU-2026-001 completa el art. 185 pero sigue en revisión por el transitorio Segundo
-ok 130 - v0.5.3: ADU-2026-001 completa el art. 185 pero sigue en revisión por el transitorio Segundo
+# Subtest: v0.5.3: ADU-2026-001 completa el art. 185; v0.7.0: verificada con el Acuerdo de la ANAM
+ok 130 - v0.5.3: ADU-2026-001 completa el art. 185; v0.7.0: verificada con el Acuerdo de la ANAM
 # Subtest: v0.5.3/v0.5.8: los estímulos del Artículo Tercero del decreto LISR se incorporan solo con registro propio y evidencia
 ok 131 - v0.5.3/v0.5.8: los estímulos del Artículo Tercero del decreto LISR se incorporan solo con registro propio y evidencia
 # Subtest: v0.5.4: P-SM-2027-GENERAL = 348.12 verificado con la resolución DOF 21/12/2026
@@ -289,8 +289,8 @@ ok 138 - v0.5.5: el plazo de la autoridad (31/12/2026) sigue sin asignarse al im
 ok 139 - v0.5.5: la RMF 2027 está registrada con su publicación del 29/12/2026
 # Subtest: v0.5.6: umbral vigente de 30% para actos del SAT, con la reforma del 31/12/2026 como fuente
 ok 140 - v0.5.6: umbral vigente de 30% para actos del SAT, con la reforma del 31/12/2026 como fuente
-# Subtest: v0.5.6: ADU-2026-001 en revisión mientras falten las disposiciones de la ANAM
-ok 141 - v0.5.6: ADU-2026-001 en revisión mientras falten las disposiciones de la ANAM
+# Subtest: v0.5.6: ADU-2026-001 solo se verifica con evidencia de la ANAM (v0.7.0)
+ok 141 - v0.5.6: ADU-2026-001 solo se verifica con evidencia de la ANAM (v0.7.0)
 # Subtest: v0.5.6: FIS-2027-001 incorpora las reglas 3.9.1 a 3.9.4 y ya no espera la RMF
 ok 142 - v0.5.6: FIS-2027-001 incorpora las reglas 3.9.1 a 3.9.4 y ya no espera la RMF
 # Subtest: v0.5.6: recargos por mora 2.07%, distintos de los de prórroga
@@ -335,91 +335,103 @@ ok 161 - v0.6.0: retorno de recursos — 7.5%, condicionado y con avisos en 2028
 ok 162 - v0.6.0: multas CFF 2027 con mínimo menor que máximo y fundamento
 # Subtest: v0.6.0: cada registro nuevo cita ley y regla oficiales
 ok 163 - v0.6.0: cada registro nuevo cita ley y regla oficiales
+# Subtest: v0.7.0: gasolineras y peajes — plazos por semestre condicionados y vigencia derivada
+ok 164 - v0.7.0: gasolineras y peajes — plazos por semestre condicionados y vigencia derivada
+# Subtest: v0.7.0: formatos LFPIORPI — 1/02/2027 alta, 1/06/2027 avisos
+ok 165 - v0.7.0: formatos LFPIORPI — 1/02/2027 alta, 1/06/2027 avisos
+# Subtest: v0.7.0: Lista de Personas Bloqueadas — incluye transmisores de dinero; remesas solo condicionada
+ok 166 - v0.7.0: Lista de Personas Bloqueadas — incluye transmisores de dinero; remesas solo condicionada
+# Subtest: v0.7.0: cuotas IEPS = cuotas 2026 por el factor 1.0387 (bebidas) y cigarros sin factor
+ok 167 - v0.7.0: cuotas IEPS = cuotas 2026 por el factor 1.0387 (bebidas) y cigarros sin factor
+# Subtest: v0.7.0: ANAM — 30%, PRAC previo al embargo y Anexo I sin transcribir
+ok 168 - v0.7.0: ANAM — 30%, PRAC previo al embargo y Anexo I sin transcribir
+# Subtest: v0.7.0: Nuevo León sigue sin tasa y la cola de CNBV no se da por cerrada
+ok 169 - v0.7.0: Nuevo León sigue sin tasa y la cola de CNBV no se da por cerrada
 # Subtest: safeUrl: solo https sin credenciales y anclas internas simples
-ok 164 - safeUrl: solo https sin credenciales y anclas internas simples
+ok 170 - safeUrl: solo https sin credenciales y anclas internas simples
 # Subtest: h: los atributos on* en texto se descartan; solo se aceptan funciones como listener
-ok 165 - h: los atributos on* en texto se descartan; solo se aceptan funciones como listener
+ok 171 - h: los atributos on* en texto se descartan; solo se aceptan funciones como listener
 # Subtest: h: bloquea srcdoc, formaction, action, src, xlink:href; filtra href y style peligrosos
-ok 166 - h: bloquea srcdoc, formaction, action, src, xlink:href; filtra href y style peligrosos
+ok 172 - h: bloquea srcdoc, formaction, action, src, xlink:href; filtra href y style peligrosos
 # Subtest: h: el contenido de datos entra como nodo de texto, nunca como HTML
-ok 167 - h: el contenido de datos entra como nodo de texto, nunca como HTML
+ok 173 - h: el contenido de datos entra como nodo de texto, nunca como HTML
 # Subtest: hostOficial: coincidencia exacta o subdominio; rechaza suplantaciones
-ok 168 - hostOficial: coincidencia exacta o subdominio; rechaza suplantaciones
+ok 174 - hostOficial: coincidencia exacta o subdominio; rechaza suplantaciones
 # Subtest: almacenamiento: sin "Recordar" no se guardan datos; el tema sí
-ok 169 - almacenamiento: sin "Recordar" no se guardan datos; el tema sí
+ok 175 - almacenamiento: sin "Recordar" no se guardan datos; el tema sí
 # Subtest: almacenamiento: con "Recordar" se guardan; al desactivarlo se borran de inmediato salvo el tema
-ok 170 - almacenamiento: con "Recordar" se guardan; al desactivarlo se borran de inmediato salvo el tema
+ok 176 - almacenamiento: con "Recordar" se guardan; al desactivarlo se borran de inmediato salvo el tema
 # Subtest: almacenamiento: "Borrar datos locales" elimina todo, incluido el tema
-ok 171 - almacenamiento: "Borrar datos locales" elimina todo, incluido el tema
+ok 177 - almacenamiento: "Borrar datos locales" elimina todo, incluido el tema
 # Subtest: almacenamiento: no toca claves ajenas al prefijo de la herramienta
-ok 172 - almacenamiento: no toca claves ajenas al prefijo de la herramienta
+ok 178 - almacenamiento: no toca claves ajenas al prefijo de la herramienta
 # Subtest: hostAutorizado: coincidencia exacta; ya no acepta cualquier subdominio de github.io
-ok 173 - hostAutorizado: coincidencia exacta; ya no acepta cualquier subdominio de github.io
+ok 179 - hostAutorizado: coincidencia exacta; ya no acepta cualquier subdominio de github.io
 # Subtest: hostAutorizado: hosts de revisión del titular por sufijo de dominio y no por subcadena (build de revisión)
-ok 174 - hostAutorizado: hosts de revisión del titular por sufijo de dominio y no por subcadena (build de revisión)
+ok 180 - hostAutorizado: hosts de revisión del titular por sufijo de dominio y no por subcadena (build de revisión)
 # Subtest: PRO-002 (R3): la build de publicación NO acepta hosts de revisión de Claude
-ok 175 - PRO-002 (R3): la build de publicación NO acepta hosts de revisión de Claude
+ok 181 - PRO-002 (R3): la build de publicación NO acepta hosts de revisión de Claude
 # Subtest: index.html: CSP restrictiva y sin scripts en línea
-ok 176 - index.html: CSP restrictiva y sin scripts en línea
+ok 182 - index.html: CSP restrictiva y sin scripts en línea
 # Subtest: proteccion.js: declara expresamente que no proporciona confidencialidad (PRO-001)
-ok 177 - proteccion.js: declara expresamente que no proporciona confidencialidad (PRO-001)
+ok 183 - proteccion.js: declara expresamente que no proporciona confidencialidad (PRO-001)
 # Subtest: datos reales: sin errores
-ok 178 - datos reales: sin errores
+ok 184 - datos reales: sin errores
 # Subtest: esquema: campo obligatorio ausente y enumeración inválida
-ok 179 - esquema: campo obligatorio ausente y enumeración inválida
+ok 185 - esquema: campo obligatorio ausente y enumeración inválida
 # Subtest: DAT-006: fechas imposibles y posteriores al corte
-ok 180 - DAT-006: fechas imposibles y posteriores al corte
+ok 186 - DAT-006: fechas imposibles y posteriores al corte
 # Subtest: referencias: fuente, perfil y supuesto inexistentes
-ok 181 - referencias: fuente, perfil y supuesto inexistentes
+ok 187 - referencias: fuente, perfil y supuesto inexistentes
 # Subtest: DAT-003: fuente oficial con dominio no oficial; URL con credenciales o http
-ok 182 - DAT-003: fuente oficial con dominio no oficial; URL con credenciales o http
+ok 188 - DAT-003: fuente oficial con dominio no oficial; URL con credenciales o http
 # Subtest: DAT-001: registro verificado con vigencia no verificada o con plazo sin verificar
-ok 183 - DAT-001: registro verificado con vigencia no verificada o con plazo sin verificar
+ok 189 - DAT-001: registro verificado con vigencia no verificada o con plazo sin verificar
 # Subtest: DAT-002: plazo verificado sin localizador
-ok 184 - DAT-002: plazo verificado sin localizador
+ok 190 - DAT-002: plazo verificado sin localizador
 # Subtest: DAT-005: aplicabilidad duplicada, plazo anterior a publicación e historial desordenado
-ok 185 - DAT-005: aplicabilidad duplicada, plazo anterior a publicación e historial desordenado
+ok 191 - DAT-005: aplicabilidad duplicada, plazo anterior a publicación e historial desordenado
 # Subtest: IDs duplicados de registros y plazos
-ok 186 - IDs duplicados de registros y plazos
+ok 192 - IDs duplicados de registros y plazos
 # Subtest: DAT-004: tipo de valor incoherente con la unidad; pendiente con valor inventado
-ok 187 - DAT-004: tipo de valor incoherente con la unidad; pendiente con valor inventado
+ok 193 - DAT-004: tipo de valor incoherente con la unidad; pendiente con valor inventado
 # Subtest: cola de pendientes: incorporado sin destino válido
-ok 188 - cola de pendientes: incorporado sin destino válido
+ok 194 - cola de pendientes: incorporado sin destino válido
 # Subtest: SEG-005: el escaneo detecta correos y términos privados en un repositorio de prueba
-ok 189 - SEG-005: el escaneo detecta correos y términos privados en un repositorio de prueba
+ok 195 - SEG-005: el escaneo detecta correos y términos privados en un repositorio de prueba
 # Subtest: DAT-001 (R2): un registro verificado no puede tener un pendiente sustantivo
-ok 190 - DAT-001 (R2): un registro verificado no puede tener un pendiente sustantivo
+ok 196 - DAT-001 (R2): un registro verificado no puede tener un pendiente sustantivo
 # Subtest: DAT-001 (R2): un registro en revisión debe declarar qué elemento sustantivo falta
-ok 191 - DAT-001 (R2): un registro en revisión debe declarar qué elemento sustantivo falta
+ok 197 - DAT-001 (R2): un registro en revisión debe declarar qué elemento sustantivo falta
 # Subtest: DAT-002 (R2): verificado sin evidencia por afirmación, evidencia con fuente ajena o no oficial
-ok 192 - DAT-002 (R2): verificado sin evidencia por afirmación, evidencia con fuente ajena o no oficial
+ok 198 - DAT-002 (R2): verificado sin evidencia por afirmación, evidencia con fuente ajena o no oficial
 # Subtest: DAT-004 (R2): filas de tabla mal formadas, rangos traslapados, límites no crecientes y efecto desconocido
-ok 193 - DAT-004 (R2): filas de tabla mal formadas, rangos traslapados, límites no crecientes y efecto desconocido
+ok 199 - DAT-004 (R2): filas de tabla mal formadas, rangos traslapados, límites no crecientes y efecto desconocido
 # Subtest: DAT-006 (R2): fechas imposibles en historiales y fecha de corte inconsistente
-ok 194 - DAT-006 (R2): fechas imposibles en historiales y fecha de corte inconsistente
+ok 200 - DAT-006 (R2): fechas imposibles en historiales y fecha de corte inconsistente
 # Subtest: JUR-021 (R2): plazo con perfil inexistente, plazo de autoridad asignado a particulares y fecha derivada sin explicación
-ok 195 - JUR-021 (R2): plazo con perfil inexistente, plazo de autoridad asignado a particulares y fecha derivada sin explicación
+ok 201 - JUR-021 (R2): plazo con perfil inexistente, plazo de autoridad asignado a particulares y fecha derivada sin explicación
 # Subtest: SEG-005 (R2): el escaneo cubre package-lock.json, .py, .jsonl y cualquier archivo de texto
-ok 196 - SEG-005 (R2): el escaneo cubre package-lock.json, .py, .jsonl y cualquier archivo de texto
+ok 202 - SEG-005 (R2): el escaneo cubre package-lock.json, .py, .jsonl y cualquier archivo de texto
 # Subtest: vendor/ajv2020.mjs coincide con el SHA-256 declarado en vendor/README.md
-ok 197 - vendor/ajv2020.mjs coincide con el SHA-256 declarado en vendor/README.md
+ok 203 - vendor/ajv2020.mjs coincide con el SHA-256 declarado en vendor/README.md
 # Subtest: la versión incluida es la misma que fija package-lock.json
-ok 198 - la versión incluida es la misma que fija package-lock.json
+ok 204 - la versión incluida es la misma que fija package-lock.json
 # Subtest: Ajv incluido compila y valida un esquema 2020-12
-ok 199 - Ajv incluido compila y valida un esquema 2020-12
+ok 205 - Ajv incluido compila y valida un esquema 2020-12
 # Subtest: si node_modules está instalado, su ajv es la misma versión
-ok 200 - si node_modules está instalado, su ajv es la misma versión # SKIP node_modules no instalado
-# tests 200
+ok 206 - si node_modules está instalado, su ajv es la misma versión # SKIP node_modules no instalado
+# tests 206
 # suites 0
-# pass 198
+# pass 204
 # fail 0
 # cancelled 0
 # skipped 2
 # todo 0
-# duration_ms 3160.450487
+# duration_ms 3127.13492
 ## npm run verify:standalone
 
-> monitor-regulatorio-mexico@0.6.0 verify:standalone
+> monitor-regulatorio-mexico@0.7.0 verify:standalone
 > node scripts/verificar-build.mjs
 
 OK: SHA-256 del HTML coincide con el manifiesto
@@ -430,8 +442,8 @@ OK: Datos incrustados idénticos a data/ (6 archivos)
 OK: Contiene autoría
 OK: Contiene LinkedIn
 OK: Contiene aviso de derechos
-OK: Contiene versión 0.6.0
-Build 0.6.0 generada 2026-12-31T23:08:25.262Z con node v22.23.5, esbuild 0.28.2, ofuscada: true
+OK: Contiene versión 0.7.0
+Build 0.7.0 generada 2027-01-02T00:41:49.595Z con node v22.23.5, esbuild 0.28.2, ofuscada: true
 Verificación de la build OK
 exit 0
 ## npm run build:standalone (se espera fallo: requiere esbuild)

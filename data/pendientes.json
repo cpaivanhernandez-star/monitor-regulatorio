@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0.0",
-  "fecha_corte": "2026-12-31",
+  "fecha_corte": "2027-01-01",
   "nota": "Cola de investigación. Ningún elemento de esta lista se cuenta como reforma verificada ni tiene fecha o valor confirmado.",
   "pendientes": [
     {
@@ -8,7 +8,7 @@
       "materia": "FIS",
       "titulo": "Resolución Miscelánea Fiscal 2027 y anexos",
       "descripcion": "Incluye reglas del art. 78-F LISR (Capítulo X), actualización de cuotas LFD y facilidades.",
-      "motivo": "La RMF 2027 se comparó regla por regla con la de 2026 y lo aplicable a los perfiles del monitor está en FIS-2027-001 a 015. Leídos los anexos 5 y 8 y la ficha 9/LIF del Anexo 2; faltan los demás anexos y fichas. Fuera de alcance: hidrocarburos, donatarias, sector primario, seguros, tabacos y estímulos sectoriales.",
+      "motivo": "La RMF 2027 se comparó regla por regla con la de 2026 y lo aplicable a los perfiles del monitor está en FIS-2027-001 a 015. Leídos los anexos 1 (formas oficiales, sin obligaciones nuevas), 5 y 8 y la ficha 9/LIF del Anexo 2; faltan los demás anexos y fichas. Fuera de alcance: hidrocarburos, donatarias, sector primario, seguros, tabacos y estímulos sectoriales.",
       "fuente_a_consultar": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/rmf/RMF_2027-DOF-29122026.pdf",
       "esperado": "Reglas comparadas en el alcance autorizado; faltan anexos",
       "prioridad": "alta",
@@ -42,14 +42,14 @@
       "materia": "FIS",
       "titulo": "Código Fiscal de la Federación, LIVA y LIEPS 2027",
       "descripcion": "Confirmar si el Paquete Económico 2027 incluyó reformas a CFF, LIVA o LIEPS.",
-      "motivo": "El listado de la Cámara de Diputados (consultado el 31/12/2026) muestra como últimas reformas CFF 09/04/2026, LIVA 12/11/2021 y LIEPS 22/12/2025: ninguna para 2027. Los cambios de IVA e IEPS para 2027 están en la Ley de Ingresos. Las cuotas del IEPS se actualizaron por acuerdo publicado el 22/12/2026 (5808344); su texto no pudo leerse en SIDOF y no se incorporan montos.",
-      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/5808344",
-      "esperado": "Sin reforma de ley para 2027; cuotas del IEPS por cotejar",
+      "motivo": "Sin reforma de ley para 2027 a CFF, LIVA ni LIEPS según el listado de la Cámara de Diputados. Las cuotas del IEPS se leyeron en el Acuerdo 189/2026 (código SIDOF 5808625) y están en FIS-2027-016.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5808625",
+      "esperado": "Cotejado el 1/01/2027",
       "prioridad": "media",
       "relacionado": [],
       "estado_publicacion": "localizada",
-      "estado_analisis": "parcial",
-      "incorporado_en": null
+      "estado_analisis": "incorporado",
+      "incorporado_en": "FIS-2027-016"
     },
     {
       "id": "PEN-NOM-001",
@@ -199,13 +199,15 @@
       "materia": "FIN",
       "titulo": "Disposiciones CNBV para IFPE, transmisores de dinero y remesas con efecto en 2027",
       "descripcion": "Autorizaciones, reportes regulatorios, segregación de fondos.",
-      "motivo": "No investigado en esta versión.",
-      "fuente_a_consultar": "https://www.gob.mx/cnbv",
-      "esperado": "Sin fecha",
+      "motivo": "Incorporados los formatos de reporte por Lista de Personas Bloqueadas (DOF 30/12/2026, 5809922 y 5809921) en PLD-2026-005. Autorizaciones, reportes regulatorios y segregación de fondos de la CNBV siguen sin investigar.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5809922",
+      "esperado": "Formatos PLD incorporados; lo demás sin investigar",
       "prioridad": "media",
-      "relacionado": [],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
+      "relacionado": [
+        "PLD-2026-005"
+      ],
+      "estado_publicacion": "localizada",
+      "estado_analisis": "parcial",
       "incorporado_en": null
     },
     {
@@ -227,16 +229,16 @@
       "materia": "PLD",
       "titulo": "Resolución de formatos oficiales de avisos LFPIORPI",
       "descripcion": "Condiciona los avisos de los arts. 26 Bis, 26 Bis 1, 26 Bis 2 y 27 (transitorio Quinto del Acuerdo 115/2026).",
-      "motivo": "Sin fecha de publicación.",
-      "fuente_a_consultar": "https://sppld.sat.gob.mx/",
-      "esperado": "Sin fecha",
+      "motivo": "Las dos resoluciones se leyeron en el DOF del 24/09/2026 (5799444 y 5799445): alta desde el 1/02/2027 y avisos desde el 1/06/2027.",
+      "fuente_a_consultar": "https://sidof.segob.gob.mx/notas/docFuente/5799444",
+      "esperado": "Publicadas el 24/09/2026",
       "prioridad": "media",
       "relacionado": [
         "PLD-2026-003"
       ],
-      "estado_publicacion": "no_localizada",
-      "estado_analisis": "sin_analizar",
-      "incorporado_en": null
+      "estado_publicacion": "localizada",
+      "estado_analisis": "incorporado",
+      "incorporado_en": "PLD-2026-004"
     },
     {
       "id": "PEN-USF-001",
@@ -285,9 +287,9 @@
       "materia": "EST",
       "titulo": "Impuesto sobre nóminas Nuevo León 2027",
       "descripcion": "Tasa, base, exenciones y estímulos según Paquete Fiscal 2027 del Estado.",
-      "motivo": "Paquete fiscal estatal 2027 no verificado en fuente oficial.",
+      "motivo": "Según prensa del 31/12/2026, el paquete fiscal 2027 aprobado por el Congreso del Estado seguía sin publicarse en el Periódico Oficial. No se carga tasa sin texto oficial.",
       "fuente_a_consultar": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/paquete_fiscal/",
-      "esperado": "Diciembre de 2026 (sin fecha confirmada)",
+      "esperado": "Aprobado por el Congreso el 15/12/2026; sin publicación localizada",
       "prioridad": "alta",
       "relacionado": [],
       "estado_publicacion": "no_localizada",

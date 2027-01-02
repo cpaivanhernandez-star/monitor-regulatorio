@@ -1,6 +1,6 @@
-# Reporte de QA — v0.6.0
+# Reporte de QA — v0.7.0
 
-**Fecha:** 31 de diciembre de 2026 · **Entorno de Claude:** Node 22, npm, Google Chrome sin interfaz vía Playwright, axe-core 4.10.2.
+**Fecha:** 1 de enero de 2027 · **Entorno de Claude:** Node 22, npm, Google Chrome sin interfaz vía Playwright, axe-core 4.10.2.
 
 Este reporte separa (QA-003):
 - **A. Ejecutado por Claude con registro crudo:** el resultado está en `docs/evidencia/` y puede repetirse con los comandos indicados.
@@ -13,18 +13,18 @@ Son corridas de Claude, no de la verificación focalizada posterior a R5. R5 rep
 
 | Prueba | Comando | Resultado | Registro |
 |---|---|---|---|
-| Validación de esquemas, integridad y reglas de evidencia | `npm run validate` | OK: 35 registros (34 verificados, 1 en revisión), 15 pendientes activos y 9 incorporados, 48 fuentes, 42 parámetros | `01-validacion-datos.txt` |
+| Validación de esquemas, integridad y reglas de evidencia | `npm run validate` | OK: 40 registros (40 verificados, 0 en revisión), 13 pendientes activos y 11 incorporados, 58 fuentes, 42 parámetros | `01-validacion-datos.txt` |
 | Escaneo de privacidad de **todo** el proyecto con la lista del titular (69 términos por variable de entorno, ampliada el 07/12/2026), ejecutado al final | `PRIVACY_TERMS=… npm run validate` | 0 coincidencias; sin RFC, CURP ni correos fuera de la excepción de licencia documentada | `02-escaneo-privacidad.txt` |
-| Suite completa con dependencias instaladas | `npm test` | **200 pruebas: 200 aprobadas, 0 fallidas, 0 omitidas** | `03-pruebas.txt` |
-| Suite completa **sin `node_modules` ni `npm ci`** (entorno del auditor) | `npm run validate`, `npm test`, `npm run verify:standalone` | Validación OK. **200 pruebas: 198 aprobadas, 0 fallidas, 2 omitidas con su motivo** (requieren esbuild y Ajv de `node_modules`). Verificación OK. `build:standalone` falla como se espera sin esbuild. | `03b-sin-dependencias.txt` |
+| Suite completa con dependencias instaladas | `npm test` | **206 pruebas: 206 aprobadas, 0 fallidas, 0 omitidas** | `03-pruebas.txt` |
+| Suite completa **sin `node_modules` ni `npm ci`** (entorno del auditor) | `npm run validate`, `npm test`, `npm run verify:standalone` | Validación OK. **206 pruebas: 204 aprobadas, 0 fallidas, 2 omitidas con su motivo** (requieren esbuild y Ajv de `node_modules`). Verificación OK. `build:standalone` falla como se espera sin esbuild. | `03b-sin-dependencias.txt` |
 | Navegador, versión modular: 15 módulos, escritorio claro (1280×900) y móvil oscuro (390×844) | `python3 docs/evidencia/scripts/e2e_v051.py <url> <carpeta>` | 30 cargas; 0 errores o advertencias de consola; 0 violaciones de CSP; 0 desbordes; 0 violaciones axe (WCAG 2.0/2.1/2.2 A y AA) | `04-navegador-modular.json` |
 | Navegador, archivo único (build de publicación) | ídem | Mismos resultados | `05-navegador-build-autocontenida.json` |
 | CSP negativa, copia con atribución y host no autorizado | `csp_neg.py` | El script inyectado no se ejecuta y se reporta el bloqueo; al copiar se añade la atribución; en un host no autorizado aparece "Copia no autorizada" | `06-csp-y-proteccion.json` |
-| Build frente a fuentes | `npm run verify:standalone` | 18 archivos fuente idénticos (SHA-256); CSP con 2 hashes exactos; datos idénticos; **build de publicación (no acepta hosts de Claude)**; versión 0.6.0 | `07-verificar-build.txt` |
+| Build frente a fuentes | `npm run verify:standalone` | 18 archivos fuente idénticos (SHA-256); CSP con 2 hashes exactos; datos idénticos; **build de publicación (no acepta hosts de Claude)**; versión 0.7.0 | `07-verificar-build.txt` |
 | Dependencias | `npm audit` | 0 vulnerabilidades | `08-npm-audit.txt` |
 | Hosts autorizados, build de publicación (PRO-002) | `prot.py` | Bloquea `evil-copia.example.com`, `otro-usuario.github.io`, `cpaivanhernandez-star.github.io.evil.example`, `abc123.claudeusercontent.com` y `claude.ai`; permite solo el dominio del titular | `09-dominios-autorizados.jsonl` |
 
-### Desglose de pruebas hasta v0.5.3 (las posteriores están en `tests/regresion-v054` a `v060`)
+### Desglose de pruebas hasta v0.5.3 (las posteriores están en `tests/regresion-v054` a `v070`)
 
 | Archivo | Pruebas | Cubre |
 |---|---:|---|

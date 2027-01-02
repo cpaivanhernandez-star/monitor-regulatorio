@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0.0",
-  "fecha_corte": "2026-12-31",
+  "fecha_corte": "2027-01-01",
   "nota": "null significa valor desconocido o no verificado. Nunca se usa 0 para representar un valor desconocido.",
   "parametros": [
     {

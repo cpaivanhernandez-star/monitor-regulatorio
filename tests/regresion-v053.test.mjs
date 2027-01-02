@@ -27,13 +27,12 @@ test('v0.5.3: FIS-2027-002 (LISR) verificado; cada artículo de la ficha tiene e
   assert.doesNotMatch(r.acciones.join(' '), /RESICO|pagos al extranjero/, 'las acciones ya no mezclan temas de otras fichas');
 });
 
-test('v0.5.3: ADU-2026-001 completa el art. 185 pero sigue en revisión por el transitorio Segundo', () => {
+test('v0.5.3: ADU-2026-001 completa el art. 185; v0.7.0: verificada con el Acuerdo de la ANAM', () => {
   const r = R('ADU-2026-001');
-  // v0.5.6: expectativa original restaurada; lo pendiente son las disposiciones de la ANAM.
-  assert.equal(r.estado_verificacion, 'requiere_revision');
+  // v0.7.0: expectativa de revisión superada; las disposiciones de la ANAM se cotejaron (SIDOF 5810082).
+  assert.equal(r.estado_verificacion, 'verificada');
   assert.ok(r.evidencia.some((e) => /185/.test(e.localizador) && /50% al 100% del valor comercial/.test(e.afirmacion)));
   assert.ok(!r.elementos_pendientes.some((e) => /art\. 185/.test(e.descripcion)));
-  assert.ok(r.elementos_pendientes.some((e) => e.alcance === 'sustantivo' && /transitorio Segundo/.test(e.descripcion)));
 });
 
 // v0.5.8: el análisis se completó; la expectativa original (sin_analizar) queda superada.

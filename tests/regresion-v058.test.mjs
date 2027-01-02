@@ -30,7 +30,7 @@ test('v0.5.8: balanza de cierre — 20 de abril general y 31 de mayo solo si dic
   assert.deepEqual(p.find((x) => x.fecha === '2027-05-31').condiciones, ['dictamina_ef']);
 });
 test('v0.5.8: las cuotas del IEPS no se incorporan sin cotejo oficial y la cola declara alcance', () => {
-  const e = P.find((x) => x.id === 'PEN-FIS-003'); assert.equal(e.estado_analisis, 'parcial'); assert.match(e.motivo, /no se incorporan montos/);
+  const e = P.find((x) => x.id === 'PEN-FIS-003'); assert.equal(e.incorporado_en, 'FIS-2027-016'); // v0.7.0: cotejado con el texto oficial (SIDOF 5808625)
   assert.ok(!J('parametros').parametros.some((x) => /IEPS/i.test(x.id)));
   assert.match(P.find((x) => x.id === 'PEN-FIS-001').motivo, /Fuera de alcance/);
 });
